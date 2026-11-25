@@ -1,0 +1,10 @@
+﻿AdventurersA1CorinsFollowers
+AdventurersB1CorinsFollowers
+BasiltonShop
+BefrShop
+HangingBridge
+HeimanShop 1
+MangaShop
+MyrllShop
+SaqiShop
+WildwoodBridge

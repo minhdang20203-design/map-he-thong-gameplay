@@ -1,0 +1,6 @@
+﻿Brawler
+Builder
+Bulwark
+Magician
+Shadow
+Shaman

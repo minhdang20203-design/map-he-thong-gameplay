@@ -1,0 +1,17 @@
+﻿Alacrity
+Bleeding
+Burning
+Chill
+CrossbowSwap
+DoubleStrike
+Frostbound
+Innoculation
+Kindled
+Poison
+Rage
+Shock
+SwordSwap
+TemporalEcho
+TemporalSurge
+TreantBurning
+VersatileWarrior

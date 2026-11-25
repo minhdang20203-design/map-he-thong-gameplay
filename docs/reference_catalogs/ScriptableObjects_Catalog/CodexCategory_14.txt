@@ -1,0 +1,14 @@
+﻿Cat_building
+Cat_crafting
+Cat_damage-types
+Cat_defence
+Cat_effects
+Cat_empowerments
+Cat_equipment-sets
+Cat_monsters
+Cat_npcs
+Cat_offence
+Cat_spells
+Cat_timed-effects
+Cat_utility
+Cat_vitals

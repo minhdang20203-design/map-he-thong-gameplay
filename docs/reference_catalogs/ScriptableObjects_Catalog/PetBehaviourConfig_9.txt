@@ -1,0 +1,9 @@
+﻿BlightCrowConfig
+DogConfig
+EmberHoundConfig
+FangraCubConfig
+FrostOwlConfig
+MoonCatConfig
+ParrotConfig
+SilverCatConfig
+WarCatConfig

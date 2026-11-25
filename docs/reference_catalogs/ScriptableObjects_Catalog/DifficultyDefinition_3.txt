@@ -1,0 +1,3 @@
+﻿DifficultyEasy
+DifficultyHard
+DifficultyModerate

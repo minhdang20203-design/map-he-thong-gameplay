@@ -1,0 +1,7 @@
+﻿ChickenCoop
+Copper Quarry
+DroopFarm
+HeartOakMill
+PinewoodMill
+StoneQuarry
+WaterWell
