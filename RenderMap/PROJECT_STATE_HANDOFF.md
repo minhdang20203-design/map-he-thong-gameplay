@@ -1,8 +1,9 @@
 # PROJECT STATE HANDOFF — RenderMap (Unity 6.6 Action-Farming RPG Co-op 8 Người)
 
+> **Vị trí trên GitHub:** Repo `https://github.com/minhdang20203-design/map-he-thong-gameplay` → thư mục riêng **`RenderMap/`** *(tách biệt hoàn toàn với `Assets/RPGCore/` và `docs/` của hệ thống chiến đấu/gameplay; mọi đường dẫn tương đối bên dưới tính từ thư mục gốc `RenderMap/`)*.  
 > **Câu mở đầu copy-paste cho phiên chat mới (ngày mai ở trường):**  
-> *"Đọc kỹ `PROJECT_STATE_HANDOFF.md` trước, xem `PREVIEW_25`, `PREVIEW_28` và `PREVIEW_29` để nắm đúng bản đồ `448×320` đã chốt và trọn bộ 320 texture `Pack_Overworld_01A_32px` (đã đổi màu chuẩn `01A` + chiều cao vách `72px/102px`), rồi ta làm tiếp bước tiếp theo."*  
-> **Cập nhật lần cuối:** `2026-11-26 00:55` | **Unity `Assets/`:** **CHƯA đụng vào Unity** (toàn bộ art & map hiện ở vùng staging ngoài Unity để chuẩn bị sạch trước khi đóng gói vào Unity 6).
+> *"Đọc kỹ `RenderMap/PROJECT_STATE_HANDOFF.md` trong repo `map-he-thong-gameplay` trước, xem `PREVIEW_25`, `PREVIEW_28` và `PREVIEW_29` để nắm đúng bản đồ `448×320` đã chốt và trọn bộ 320 texture `Pack_Overworld_01A_32px` (đã đổi màu chuẩn `01A` + chiều cao vách `72px/102px`), rồi ta làm tiếp bước tiếp theo."*  
+> **Cập nhật lần cuối:** `2026-11-26 01:08` | **Unity `Assets/`:** **CHƯA đụng vào Unity** (toàn bộ art & map hiện ở thư mục riêng `RenderMap/` để chuẩn bị sạch trước khi đóng gói vào Unity 6).
 
 ---
 
