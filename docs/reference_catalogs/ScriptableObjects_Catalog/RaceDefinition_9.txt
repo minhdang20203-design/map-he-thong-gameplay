@@ -1,0 +1,9 @@
+﻿Centaur
+Dwarf
+Elf
+Fairy
+Golem
+Griffon
+Human
+Minotaur
+Troll

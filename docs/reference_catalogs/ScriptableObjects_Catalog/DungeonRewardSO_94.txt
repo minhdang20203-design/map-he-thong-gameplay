@@ -1,0 +1,94 @@
+﻿CorruptedTreant
+FarmlandsChestA
+FarmlandsChestB
+FarmlandsChestC
+FarmlandsChestD
+FarmlandsChestE
+FarmlandsChestF
+FarmlandsChestG
+FarmlandsChestH
+FarmlandsChestI
+FarmlandsChestJ
+FarmlandsChestK
+FarmlandsChestL
+FarmlandsChestM
+FarmlandsChestN
+FarmlandsChestO
+FarmlandsChestP
+FarmlandsChestQ
+FoodTutorialChest
+GCChest1 2
+GCChest10 2
+GCChest11 2
+GCChest12 2
+GCChest13 2
+GCChest14 2
+GCChest15 2
+GCChest2 2
+GCChest3 2
+GCChest4 2
+GCChest5 2
+GCChest6 2
+GCChest7 2
+GCChest8 2
+GCChest9 2
+LostCavernsChest1
+LostCavernsChestPotions
+LostCaverns-CrystalCavernsChest
+LostCaverns-RuinsChest1
+LostCaverns-RuinsChest2
+WildwoodForest-CenterGrove
+WildwoodForest-CenterGroveNorth
+WildwoodForest-CorruptedMainPath
+WildwoodForest-CorruptedSidePath
+WildwoodForest-CorruptedZone3
+WildwoodForest-EastPath1
+WildwoodForest-EastPath2
+WildwoodForest-ElvenRuins
+WildwoodForest-NextToBanner
+WildwoodForest-NextToRiver
+WildwoodForest-NextToRivercaller
+WildwoodForest-NorthCorner
+WildwoodForest-OffMainRoad
+WildwoodForest-OldOnesRuins
+WildwoodForest-Part1NorthCorner
+WildwoodForestPart5-0 2
+WildwoodForestPart5-1 2
+WildwoodForestPart5-10 2
+WildwoodForestPart5-11 2
+WildwoodForestPart5-12 2
+WildwoodForestPart5-2 2
+WildwoodForestPart5-3 2
+WildwoodForestPart5-4 2
+WildwoodForestPart5-5 2
+WildwoodForestPart5-6 2
+WildwoodForestPart5-7 2
+WildwoodForestPart5-8 2
+WildwoodForestPart5-9 2
+WildwoodForest-PoolOfRemembrance
+WildwoodForest-SouthEastPath
+WildwoodForest-SouthNearRiver
+WildwoodForest-ThreeSisterGrove
+WWp2 ChestA 2
+WWp2 ChestB 2
+WWp2 ChestC 2
+WWp2 ChestD 2
+WWp2 ChestE 2
+WWp2 ChestF 2
+WWp2ChestH 2
+WWp2ChestI 2
+WWp2ChestJ 2
+WWp2ChestK 2
+WWp2ChestL 2
+WWp2ChestM 2
+WWp4Chest1 2
+WWp4Chest10 2
+WWp4Chest11 2
+WWp4Chest2 2
+WWp4Chest3 2
+WWp4Chest4 2
+WWp4Chest5 2
+WWp4Chest6 2
+WWp4Chest7 2
+WWp4Chest8 2
+WWp4Chest9 2

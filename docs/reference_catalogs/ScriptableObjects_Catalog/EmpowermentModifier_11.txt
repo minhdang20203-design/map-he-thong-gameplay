@@ -1,0 +1,11 @@
+﻿ArcaneShielded
+Blighted
+Brutal
+Flamecaller
+Frostbound
+Mortar
+Spiteful
+StormAura
+Swift
+Unyielding
+Venomous
