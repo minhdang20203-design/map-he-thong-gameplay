@@ -1,0 +1,22 @@
+{
+    "name": "Game.UI",
+    "rootNamespace": "RenderMap.UI",
+    "references": [
+        "Game.Core",
+        "Game.Data",
+        "Game.Networking",
+        "Game.Gameplay",
+        "Game.Presentation",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
