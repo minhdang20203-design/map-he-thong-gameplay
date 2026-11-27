@@ -1,0 +1,274 @@
+ASSET wildernessObjectsCliffOutcroppings1.png           32x 32
+ASSET wildernessObjectsCliffOutcroppings10.png          64x 64
+ASSET wildernessObjectsCliffOutcroppings11.png          64x 64
+ASSET wildernessObjectsCliffOutcroppings2.png           32x 32
+ASSET wildernessObjectsCliffOutcroppings3.png           32x 32
+ASSET wildernessObjectsCliffOutcroppings4.png           32x 32
+ASSET wildernessObjectsCliffOutcroppings5.png           32x 64
+ASSET wildernessObjectsCliffOutcroppings6.png           64x 32
+ASSET wildernessObjectsCliffOutcroppings7.png           32x 64
+ASSET wildernessObjectsCliffOutcroppings8.png           32x 64
+ASSET wildernessObjectsCliffOutcroppings9.png           32x 64
+ASSET wildernessObjectsCliffOutcroppingsLargeGroundS1.png 160x 64
+ASSET wildernessObjectsCliffOutcroppingsLargeGroundSE1.png 128x 96
+ASSET wildernessObjectsCliffOutcroppingsLargeGroundSW1.png 128x 96
+ASSET wildernessObjectsCliffOutcroppingsLargeS1.png     96x 64
+ASSET wildernessObjectsCliffOutcroppingsLargeSE1.png    96x 96
+ASSET wildernessObjectsCliffOutcroppingsLargeSE2.png    96x 64
+ASSET wildernessObjectsCliffOutcroppingsLargeSW1.png    96x 96
+ASSET wildernessObjectsCliffOutcroppingsLargeSW2.png    96x 96
+ASSET wildernessObjectsCliffOutcroppingsMediumS1.png    64x 96
+ASSET wildernessObjectsCliffOutcroppingsMediumS2.png    96x 64
+ASSET wildernessObjectsCliffOutcroppingsMediumSE1.png   64x 64
+ASSET wildernessObjectsCliffOutcroppingsMediumSW1.png   64x 64
+ASSET wildernessObjectsRocks00.png                      64x 64
+ASSET wildernessObjectsRocks00Shadow.png                64x 64
+ASSET wildernessObjectsRocks01.png                      64x 64
+ASSET wildernessObjectsRocks01Shadow.png                64x 64
+ASSET wildernessObjectsRocks02.png                      64x 64
+ASSET wildernessObjectsRocks02Shadow.png                64x 64
+ASSET wildernessObjectsRocks03.png                      64x 64
+ASSET wildernessObjectsRocks03Shadow.png                64x 64
+ASSET wildernessObjectsRocks04.png                      64x 32
+ASSET wildernessObjectsRocks04Shadow.png                64x 32
+ASSET wildernessObjectsRocks05.png                      64x 32
+ASSET wildernessObjectsRocks05Shadow.png                64x 32
+ASSET wildernessObjectsRocks06.png                      32x 32
+ASSET wildernessObjectsRocks06Shadow.png                32x 32
+ASSET wildernessObjectsRocks07.png                      32x 32
+ASSET wildernessObjectsRocks07Shadow.png                32x 32
+ASSET wildernessObjectsRocks08.png                      32x 32
+ASSET wildernessObjectsRocks08Shadow.png                32x 32
+ASSET wildernessObjectsRocks09.png                      32x 32
+ASSET wildernessObjectsRocks09Shadow.png                32x 32
+ASSET wildernessObjectsRocks10.png                      32x 32
+ASSET wildernessObjectsRocks10Shadow.png                32x 32
+ASSET wildernessObjectsRocks11.png                      32x 32
+ASSET wildernessObjectsRocks11Shadow.png                32x 32
+ASSET wildernessRockWater03a.png                        64x 96
+ASSET wildernessRockWater03b.png                        64x 96
+ASSET wildernessRockWater03c.png                        64x 96
+ASSET wildernessRockWater03d.png                        64x 96
+ASSET wildernessRockWater04a.png                        64x 64
+ASSET wildernessRockWater04b.png                        64x 64
+ASSET wildernessRockWater04c.png                        64x 64
+ASSET wildernessRockWater04d.png                        64x 64
+ASSET wildernessRockWater05a.png                        64x 96
+ASSET wildernessRockWater05b.png                        64x 96
+ASSET wildernessRockWater05c.png                        64x 96
+ASSET wildernessRockWater05d.png                        64x 96
+ASSET wildernessRockWater11a.png                        32x 64
+ASSET wildernessRockWater11b.png                        32x 64
+ASSET wildernessRockWater11c.png                        32x 64
+ASSET wildernessRockWater11d.png                        32x 64
+=== forestPathCaveEntrance/Grid/Ground/Grass ===
+          0     1     2     3     4     5     6     7     8     9    10    11    12    13    14    15    16    17    18    19    20    21
+  -1:     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L
+  -2:     L     L     L     L     L     L     L     L     L     L     L     L     L     L   6,4   8,4   7,4   1,3   1,3   8,4   2,3   8,4
+  -3:     L     L     L     L     L     L     L     L     L     L     L     L     L     L   6,7   1,0   8,7   2,0   2,0   8,7   7,7   1,0
+  -4:     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L
+  -5:     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L
+  -6:     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L
+  -7:     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L
+  -8:   6,4   7,3   9,4     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L
+  -9:  11,8   2,5  10,8   9,4     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L
+ -10:   4,7  11,7   4,3  10,8   1,3   9,4     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L     L
+ -11:   4,8   3,2     .     .  10,7   9,7     L     L   6,4   2,3   2,4   9,4     L     L     L     L     L     L     L     L   6,4   8,4
+ -12:   6,3   8,3   9,3     .   0,2     L     L     L   6,7   7,0  11,7  10,8     L     L     L     L   6,4   9,4     L     L   6,7   1,0
+ -13:     .     .     .     .   4,2   5,2   6,2   7,2   7,2     L   6,7  11,7  10,8   9,4     L     L   6,7   9,7   1,4   2,4   3,4   4,4
+ -14:     .     .     .     .   4,3   5,3   6,3   7,3   7,3   9,4     L   6,7   3,8   9,7     L     L     L   6,4   1,5   2,5   3,5   4,5
+ -15:     .     .     .     .     .     .     .     .     .   4,2   5,2   6,2   7,2     L   7,2   8,2   9,2  10,2     .     .   2,5   3,5
+ -16:     .     .     .     .     .     .     .     .     .   4,3   5,3   6,3   7,3   7,3   7,3   8,3   9,3  10,3     .     .     .     .
+=== forestPathCaveEntrance/Grid/Ground/GrassDetail ===
+          0     1     2     3     4     5     6     7     8     9    10    11    12    13    14    15    16    17    18    19    20    21
+  -1:     .     .     .     .     .  16,0  17,0  18,0  24,7  23,7  17,0  17,0  19,0     .     .     .     .     .     .     .     .     .
+  -2:  24,7  17,0  18,0  19,0     .  16,3  25,4     S     S     S     S     S  22,7  19,0     .     .     .     .     .     .     .     .
+  -3:     S     S     S  22,7  17,0  23,7  25,7  27,0  28,0     S  27,0  28,0     S  19,2     .     .     .     .     .     .     .     .
+  -4:  25,4  27,0  28,0  27,0  28,0     S     S  29,0  22,4  17,3  18,3  23,4  25,4  22,7  24,7  19,0     .     .     .     .     .     .
+  -5:  27,0  28,0  22,4  19,4  25,4     S     S  22,4  19,3     .  11,0  12,0  16,3  17,3  17,3  19,3  26,7  27,7     .  19,0  26,7  23,7
+  -6:  25,7  22,4  27,8  12,1  16,3  18,3  18,3  19,3     .  11,0  12,0     .     .     .     .     .  16,1  22,7  23,7  18,0  25,7     S
+  -7:  17,3  27,8  13,1  14,1     .  15,0     .  13,1  14,1     .  11,1  12,1     .  13,1  14,1     .  26,8  23,3  25,4     S     S     S
+  -8:     .     .     .  11,0  12,0     .     .  11,0  12,0  13,1  26,7  27,7  14,1     .  11,0  12,0  20,0  26,7  25,7     S  22,4  23,3
+  -9:     .     .     .     .     .  13,1  14,1  13,1  14,1  26,7  25,7  19,2  14,1  14,1  13,1  14,1  20,1  25,5     S     S  19,1     .
+ -10:     .     .     .     .     .     .     .  26,7  23,0  25,7     S  22,7  27,7  12,0     .     .  26,7  25,7     S     S  22,7  27,7
+ -11:     .  15,0     .     .     .  16,0     .  21,6     S     S     S  22,4  27,8     .  26,7  24,7  25,7     S     S     S     S  22,6
+ -12:     .     .     .     .  15,0  16,1     .  26,8  25,4     S  22,4  27,8     .     .  21,6     S     S     S     S  22,4  18,3  27,8
+ -13:     .     .     .     .     .  16,3  21,2  22,2     S  21,4  21,4     .     .     .  25,6     S     S  22,4  23,4  27,8     .     .
+ -14:     .     .     .     .     .     .  21,3  22,3  24,4  25,4  22,2  18,0  17,0  24,7  25,7     S  22,4  27,8     .     .     .     .
+ -15:     .     .     .     .     .     .     .     .     .  21,3  22,3  21,2  22,2  23,2  22,4  17,3  27,8     .     .     .     .     .
+ -16:     .     .     .     .     .     .     .     .     .     .  20,3  21,3  22,3  23,3  27,8     .     .     .     .     .     .     .
+=== forestPathCaveEntrance/Grid/Height_0/CliffGrassDetail ===
+          0     1     2     3     4     5     6     7     8     9    10    11    12    13    14
+  -1:     S     S     S  22,4  25,4     S  19,1     .     .     .     .     .     .     .     .
+  -2:     S  22,4  19,4  27,8  26,8  25,4  19,1     .     .     .     .     .     .     .     .
+  -3:  22,4  27,8     .     .     .  26,8  27,8     .     .     .     .     .     .     .     .
+  -4:  27,8     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+  -5:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+  -6:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+  -7:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+  -8:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+  -9:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+ -10:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+ -11:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+ -12:     .     .     .     .     .     .     .     .     .     .     .     .  11,0  12,0  13,1
+ -13:     .     .     .     .     .     .     .     .     .     .     .     .     .  11,0  12,0
+=== forestPathShadyGlenSecret/Grid/Height0/Grass0 ===
+          6     7     8     9    10    11    12    13
+ -20:     .  10,0     .     .     .     .     .     .
+ -21:     .     .     .     .     .     .     .     .
+ -22:     .     .     .     .     .     .     .     .
+ -23:     .     .     .     .     .     .     .     .
+ -24:     .     .     .     .     .     .     .     .
+ -25:     .     .     .     .     .     .     .     .
+ -26:     .     .     .     .     .     .     .     .
+ -27:     .     .     .     .     .     .     .     .
+ -28:     .     .     .     .     .     .     .     .
+ -29:     .     .     .     .     .     .     .     .
+ -30:     .     .     .     .     .     .     .     .
+ -31:     L     L     L     L     L     L     L     L
+ -32:     L     L     L     L     L     L     L     L
+ -33:     L     L     L     L     L     L     L     L
+ -34:     .     .     .     L     L     L     L     .
+=== forestPathShadyGlenSecret/Grid/Height0/GrassShadow0 ===
+          2     3     4     5     6     7     8     9    10    11    12    13
+ -13:     .     .     .     .     .     .     .     .     S  27,0  28,0     .
+ -14:     .     .     .     .     .     .     .     .  18,4  19,4  20,4     .
+ -15:     .     .     .  26,7  27,0  28,0  27,7     .     .     .     .     .
+ -16:     .     .     .  25,6  29,0  22,4  27,8     .     .     .     .     .
+ -17:     .     .     .  25,6     S  19,1     .     .     .     .     .     .
+ -18:     .     .  26,7  27,0  29,0  19,2     .     .     .     .     .     .
+ -19:     .  26,7  27,0  29,0  25,2  27,8     .     .     .     .     .     .
+ -20:  26,7  25,7  23,3  24,3  25,3  26,3     .     .     .     .     .     .
+ -21:  26,8  23,4     .     .     .     .     .     .     .     .     .     .
+ -22:     .     .     .     .     .     .     .     .     .     .     .     .
+ -23:     .     .     .     .     .     .     .     .     .     .     .     .
+ -24:     .     .     .     .     .     .     .     .     .     .     .     .
+ -25:     .     .     .     .     .     .     .     .     .     .     .     .
+ -26:     .     .     .     .     .     .     .     .     .     .     .     .
+ -27:     .     .     .     .     .     .     .  21,2  22,2  23,2  24,2  25,2
+ -28:     .     .     .     .     .     .     .     S  22,3  23,3  24,3  25,3
+ -29:     .     .     .     .     .     .     .  18,3     .     .     .     .
+ -30:     .     .     .     .     .     .     .     .     .     .     .     .
+ -31:     .     .     .     .     S     S     S  27,0  28,0     S     .     .
+ -32:     .     .     .     .     S     S  16,4  17,4  20,4  27,0  28,0     .
+ -33:     .     .     .     .     S     S  16,5  17,5  20,5  21,5     S     .
+ -34:     .     .     .     .     .     .     .  19,6  20,6  21,6     .     .
+=== forestPathShadyGlenSecret/Grid/Height1/Grass1 ===
+          9    10    11    12    13    14    15    16    17    18
+ -16:     .     .     .   7,1   6,4   7,4   8,4   9,4     .     .
+ -17:     .     .   6,4   8,3   9,3     .     .   5,3   6,3   9,4
+ -18:   6,4   8,3   9,3     .     .     .     .   5,0   6,0   9,7
+ -19:   6,7   8,0   9,0     .     .     .   0,0   5,1     .     .
+ -20:     .     .   9,1   8,0   9,0     .   0,1   7,1     .     .
+ -21:     .     .     .     .   9,1   2,0   5,1     .     .     .
+ -22:     .     .     .     .     .     .     .     .     .     .
+ -23:     .     .     .     .     .     .     .     .     .     .
+ -24:   0,4   1,4   3,4   4,4   5,4     .     .     .     .     .
+ -25:   0,5   1,5   2,5   4,5   5,5     .     .     .     .     .
+=== forestPathShadyGlenSecret/Grid/Height1/GrassShadow1 ===
+          6     7     8     9    10    11    12    13    14    15    16    17    18    19    20    21    22    23
+ -12:     .     .     .     .     .     .     .  26,7  26,7  24,7     .     .     .     .     .     .     .     .
+ -13:     .     .     .     .     .     .     .  25,6  25,6     S     .     .     .     .     .     .     .     .
+ -14:     .     .     .     .     .     .     .  21,6  21,6     S  23,0  27,7     .     .     .     .     .     .
+ -15:     .     .     .     .     .     .     .  26,8  26,8  25,4  22,2  23,2  18,0  27,7     .     .     .     .
+ -16:     .     .     .     .     .     .     .     .     .  21,3  22,3  21,5  21,5  22,7  27,7     .     .     .
+ -17:     .     .     .     .     .     .     .     .     .     .     .  21,3  25,5     S  19,1     .     .     .
+ -18:     .     .     .     .     .     .     .     .     .     .     .     .  26,8  25,4  22,7  18,8  27,7     .
+ -19:     .     .     .     .     .     .     .     .     .     .     .     .     .  26,8  23,4  25,4  22,6     .
+ -20:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .  21,3  22,3  23,3
+ -21:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .  27,8     .
+ -22:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+ -23:  18,0  24,0  25,0  26,0     .     .     .  26,7  18,0  23,7  27,7     .     .     .     .     .     .     .
+ -24:     S  24,1  25,1  19,0     .     .     .  25,5     S  22,4  27,8     .     .     .     .     .     .     .
+ -25:     S     .     .  19,1     .     .     .  16,3     .     .     .     .     .     .     .     .     .     .
+ -26:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+ -27:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+ -28:     .     .     .     .  17,4     .     .     .     .     .     .     .     .     .     .     .     .     .
+ -29:     .     .     .     .  27,8     .     .     .     .     .     .     .     .     .     .     .     .     .
+=== forestPathShadyGlenSecret/Grid/Height2/Grass2 ===
+         16    17    18    19    20    21    22    23    24    25    26    27    28    29
+ -11:   0,1     L     L     L     .     .     .     .     .     .     .     .     .     .
+ -12:   4,2   5,2   6,2   9,2  10,2     .     .     .     .     .     .     .     .     .
+ -13:   4,3   5,3   2,3   3,3  10,3     .     .     .     .     .     .     .     .     .
+ -14:     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+ -15:     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+ -16:     .     .     .     .     .     .     .   4,1   5,1     .     .     .     .     .
+ -17:     .     .     .     .     .     .     .   0,1     L   6,2   8,2   8,2   9,2  10,2
+ -18:     .     .     .     .     .     .     .   4,2   5,2   6,2   8,2   8,2     L     L
+ -19:     .     .     .     .     .     .     .   4,3   5,3   6,3   2,3   8,3   2,3   2,3
+ -20:     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+ -21:     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+ -22:     .     .     .   0,7   1,7   2,7     .     .     .     .     .     .     .     .
+ -23:     .     .     .   0,8   1,8   2,8     .     .     .     .     .     .     .     .
+ -24:     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+ -25:     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+ -26:     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+ -27:     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+ -28:     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+ -29:     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+ -30:     .     .     .     .     .   7,1   6,4   7,4   2,4   9,4   6,1   5,4     .     .
+ -31:     .     .     .     .     .   8,3   9,3     .     .   4,2   5,2   6,2   7,2     .
+ -32:     .     .     .     .     .     .     .     .     .   4,3   5,3   6,3   7,3     .
+=== forestPathShadyGlenSecret/Grid/Height2/GrassShadow2 ===
+         13    14    15    16    17    18    19    20    21    22    23    24    25    26    27    28    29    30    31    32    33    34
+ -11:     .     .  22,2  23,2  24,2  25,2  17,0  27,7     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+ -12:     .     .  26,8  23,3  24,3  25,4  29,0  27,0  28,0  25,2     .     .     .     .     .     .     .     .     .     .     .     .
+ -13:     .     .     .     .     .  21,3  22,3  23,3  25,4     S     .     .     .     .     .     .     .     .     .     .     .     .
+ -14:     .     .     .     .     .     .     .     .  20,2  25,4     S     .     .     .     .     .     .     .     .     .     .     .
+ -15:     .     .     .     .     .     .     .     .  20,3     .     S     .     .     .     .     .     .     .     .     .     .     .
+ -16:     .     .     .     .     .     .     .     .     .     .  16,2     S     .     .     .     .     .     .     .     .     .     .
+ -17:     .     .     .     .     .     .     .     .     .     .  26,8  21,2  23,2  23,2  23,2  24,2     .     .     .     .     .     .
+ -18:     .     .     .     .     .     .     .     .     .  20,3  20,3  21,3  22,3  23,3  23,3  20,4  21,4     .     .     .     .     .
+ -19:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .  20,5  21,5  21,4     .     .     .     .
+ -20:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+ -21:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+ -22:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+ -23:     .     .     .  26,7  18,0  23,0  23,7  27,7     .     .     .     .  29,0     .     .     .     .     .     .     .     .     .
+ -24:     .  26,7  24,7  25,7     S  29,0  22,4  27,8     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+ -25:     .  20,2  21,2  22,2  23,2     S  22,6     .     .  26,7  27,7     .     .     .     .     .     .     .     .     .     .     .
+ -26:     .  20,3  21,3  22,3  23,3  18,4  27,8     .     .  25,6  19,2     .     .     .     .     .     .     .     .     .     .     .
+ -27:     .     .     .     .     .     .     .     .     .  25,6  22,7  19,8  27,7     .     .     .  23,2  23,2  23,2  23,2  23,2     .
+ -28:  20,0  21,0  22,0  22,0  24,0  25,0  26,0     .     .  26,8  21,2  22,2  23,2  23,7  24,7  23,2  23,2  23,2  23,2  23,2  23,2  23,2
+ -29:  20,1  21,1  22,1  22,1  24,1  25,1  26,1  27,7     .  20,3  21,3  22,3  23,3  25,4  27,0  28,0  23,2  23,2  23,2  23,2  23,2  23,2
+ -30:     .     .     .     .  26,8  23,3  23,4  27,8     .     .     .     .     .  26,8  25,4     S  23,2  23,2  23,2  23,2  23,2  23,2
+ -31:     .     .     .     .     .     .     .     .     .     .     .     .     .     .  26,8  24,4  23,2  23,2  23,2  23,2     .     .
+=== forestPathShadyGlenSecret/Grid/Height3/Grass3 ===
+          5
+ -13:     L
+=== forestPathShadyGlenSecret/Grid/Height3/GrassShadow3 ===
+          0     1     2     3     4     5     6     7     8     9    10    11    12    13    14    15    16    17    18    19    20    21    22    23    24    25    26    27    28    29    30    31    32    33    34    35    36
+  -1:     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S
+  -2:     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S
+  -3:     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S
+  -4:  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5  25,5     S     S     S
+  -5:  26,8  25,4     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S     S  22,4  25,4     S  22,6     .  21,6     S     S     S     S     S     S
+  -6:     .  16,1     S  22,4  25,4     S     S     S     S     S  22,4  18,3  18,3  25,4     S     S     S  22,4  18,4  25,4     S     S     S     S     S  19,1  16,1     S  19,1     .  25,5  22,4  25,4     S     S     S     S
+  -7:     .  16,1     S  22,5  16,1     S     S     S  22,4  19,4  27,8     .     .  26,8  19,4  23,3  18,4  27,8     .  26,8  18,3  25,4     S     S     S  22,7  25,7     S  22,7  27,7  25,5  22,7  25,7     S     S     S     S
+  -8:     .  16,1     S  22,7  25,7     S     S     S  22,6     .     .     .     .     .     .     .     .     .     .     .     .  26,8  24,4  25,4     S     S     S     S     S  22,7  25,7     S     S     S     S     S     S
+  -9:     .  16,1     S     S     S     S  22,4  18,4  27,8     .     .     .     .     .     .     .     .     .     .     .     .     .     .  26,8  25,4     S     S  22,4  19,4  25,4     S     S     S     S     S     S     S
+ -10:  26,7  25,7     S     S     S  22,4  27,8     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .  26,8  25,4     S  22,7  19,8  25,7     S     S     S     S     S     S     S
+ -11:  25,5     S     S     S     S  19,2     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .  26,8  25,4     S     S     S     S     S     S     S     S     S  22,4
+ -12:  25,5     S  22,4  25,4     S  22,5     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .  20,2  21,2  22,2  23,2     S     S     S     S     S     S  22,6
+ -13:  16,2  25,4     S     S     S  16,6     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .  20,3  21,3  22,3  23,3  23,3  20,4  21,4     S     S  22,4  27,8
+ -14:  26,8  25,6     S     S  22,4  27,8     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .  20,3     .     .     .  20,2  21,2     S  22,4  27,8     .
+ -15:     .  21,6     S  22,4  27,8     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .  20,3  20,3  21,3  25,4  22,7  27,7     .
+ -16:     .  26,8  24,4  27,8     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .  24,5  25,5     S  22,5     .
+ -17:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .  21,6     S  22,5  26,7
+ -18:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .  25,5     S  22,7  25,7
+ -19:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .  26,7  25,7     S     S     S
+ -20:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .  25,5  22,4  25,4     S     S
+ -21:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .  26,7  17,0  25,7  22,5  21,6     S     S
+ -22:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .  26,7  27,7     .     .     .     .  25,6     S     S  19,2  16,2     S     S
+ -23:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .  26,7  25,7  22,7  27,7     .     .     .  26,8  25,4     S  22,7  25,7     S     S
+ -24:     .     .     .     .     .  26,7  23,7  23,0  27,7     .     .     .     .     .     .     .     .     .     .     .     .     .     .  26,8  19,4  18,3  27,8     .     .     .     .  26,8  23,4  25,4     S     S     S
+ -25:     .     .     .  26,7  17,0  25,7     S     S  19,2     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .  26,8  23,4  25,4     S
+ -26:     .     .     .  16,1     S     S     S  22,4  27,8     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .  16,2     S
+ -27:     .     .     .  16,2     S  22,4  24,4  27,8     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .  26,8  25,4
+ -28:     .     .  26,7  25,7  22,4  27,8     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .  26,7  27,7  16,2
+ -29:     .     .  25,5     S  16,6     .     .     .     .     .     .     .     .  26,7  17,0  23,0  24,0  25,0     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .  16,2  19,1  25,6
+ -30:     .     .  26,8  25,4  19,2     .     .     .     .     .     .     .     .  25,5     S     S  24,1  25,1  27,7     .     .     .     .     .     .     .     .     .     .     .     .     .  26,7  17,0  25,7  16,6  16,1
+ -31:     .     .     .  21,6  16,6     .     .     .     .     .     .     .     .  26,8  23,4  23,4  25,4     S  22,7  27,7     .     .     .     .     .     .     .     .     .     .     .  26,7  25,7     S     S  22,7  25,7
+ -32:     .     .     .  16,2  19,1     .     .     .     .     .     .     .     .     .     .  26,7  25,7     S     S  22,7  19,8  27,7     .     .     .     .  26,7  18,8  23,0  18,0  23,0  25,7     S     S     S     S     S
+ -33:     .     .     .  25,5  19,1     .     .     .     .     .     .     .     .     .     .  26,8  25,4     S     S     S     S  19,2     .     .     .     .  16,1     S     S     S     S     S     S  22,4  25,4     S     S
+ -34:     .     .     .  26,8  27,8     .     .     .     .     .     .     .     .     .     .  26,7  25,7     S  22,4  19,4  23,4  27,8     .     .     .     .  26,8  23,4  23,4  19,4  18,4  23,4  18,4  27,8  26,8  18,3  19,4
+ -35:     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .  18,4  18,4  27,8     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .

@@ -1,0 +1,33 @@
+barbarianForest                    | PathID=   56407 | layers= 6 | wildTiles=     0/   304 | bounds=0x0
+benPractice                        | PathID=   50804 | layers= 6 | wildTiles=     0/  1184 | bounds=0x0
+benSwamp                           | PathID=   49664 | layers= 9 | wildTiles=     0/  1481 | bounds=0x0
+bufo                               | PathID=   55968 | layers= 7 | wildTiles=   187/   213 | bounds=17x11
+bullshotWorldMap2                  | PathID=   50245 | layers= 8 | wildTiles=     0/ 13971 | bounds=0x0
+debugDepthSorting                  | PathID=   48543 | layers=16 | wildTiles=  1320/  1327 | bounds=25x22
+debugMain                          | PathID=   51278 | layers= 8 | wildTiles=   793/   796 | bounds=20x15
+debugMapInteractions               | PathID=   50141 | layers=22 | wildTiles= 11759/ 12257 | bounds=92x66
+fiorasHouse1F                      | PathID=   58675 | layers=11 | wildTiles=     0/   608 | bounds=0x0
+fiorasHouse2F                      | PathID=   53769 | layers= 7 | wildTiles=     0/   604 | bounds=0x0
+fiorasWorkshop                     | PathID=   47015 | layers=14 | wildTiles=     0/   989 | bounds=0x0
+fireShips                          | PathID=   55569 | layers= 9 | wildTiles=     0/  5916 | bounds=0x0
+forestPathCaveEntrance             | PathID=   51891 | layers=15 | wildTiles=  1220/  1227 | bounds=22x18
+forestPathLakeside                 | PathID=   48195 | layers=29 | wildTiles= 18051/ 18129 | bounds=87x71
+forestPathPanorama                 | PathID=   58045 | layers=26 | wildTiles=  1123/  3288 | bounds=36x19
+forestPathRiverBend                | PathID=   52994 | layers=20 | wildTiles=  7070/  7072 | bounds=60x46
+forestPathRiverCrossing            | PathID=   55870 | layers=23 | wildTiles=  4800/  4839 | bounds=36x35
+forestPathShadyGlen                | PathID=   50251 | layers=38 | wildTiles= 16857/ 16943 | bounds=64x69
+forestPathShadyGlenSecret          | PathID=   56126 | layers=31 | wildTiles=  2854/  2865 | bounds=37x35
+forestPathWestEntrance             | PathID=   48284 | layers=31 | wildTiles= 12861/ 12876 | bounds=60x65
+Imperial palace                    | PathID=   53061 | layers= 4 | wildTiles=     0/   641 | bounds=0x0
+nibarosPass                        | PathID=   50501 | layers= 7 | wildTiles=     0/   279 | bounds=0x0
+seren                              | PathID=   50280 | layers=14 | wildTiles=     0/   945 | bounds=0x0
+seren2                             | PathID=   45895 | layers=11 | wildTiles=     0/   399 | bounds=0x0
+serenLandscape                     | PathID=   54124 | layers= 7 | wildTiles=     0/  1592 | bounds=0x0
+tiletest                           | PathID=   52318 | layers=13 | wildTiles=     0/ 35814 | bounds=0x0
+trothsCave1F                       | PathID=   57631 | layers=41 | wildTiles=     0/ 13500 | bounds=0x0
+trothsCave2F                       | PathID=   58566 | layers=16 | wildTiles=     0/  5883 | bounds=0x0
+trothsCaveAlcove                   | PathID=   50315 | layers=20 | wildTiles=     0/  2427 | bounds=0x0
+trothsCaveB1                       | PathID=   58353 | layers=17 | wildTiles=     0/ 22679 | bounds=0x0
+trothsCaveB1Revamp                 | PathID=   48542 | layers=46 | wildTiles=     0/ 12100 | bounds=0x0
+trothsCaveBossRoom                 | PathID=   46579 | layers=16 | wildTiles=     0/  1202 | bounds=0x0
+workshop                           | PathID=   48396 | layers=19 | wildTiles= 12415/ 12424 | bounds=100x100

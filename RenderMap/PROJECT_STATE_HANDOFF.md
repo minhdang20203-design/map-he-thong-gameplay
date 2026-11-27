@@ -1,5 +1,10 @@
 # PROJECT STATE HANDOFF — RenderMap (Unity 6.6 Action-Farming RPG Co-op 8 Người)
 
+> [!IMPORTANT]
+> **BẢN TỔNG HỢP MỚI NHẤT (`2026-11-27` — DỮ LIỆU GỐC `FORGE OF THE FAE`, QUY TẮC XẾP 20 LỚP, TEXTURE `VALLEY V2` & ĐỘT PHÁ VÁCH ĐA GÓC ĐỘ `V10`):**
+> - Đọc ngay tài liệu tổng hợp đầy đủ tại: **[`./TONG_HOP_MAP_FORGE_OF_THE_FAE.md`](./TONG_HOP_MAP_FORGE_OF_THE_FAE.md)**
+> - Mở kho tài nguyên đã đóng gói sạch (Atlas tọa độ, JSON 20 lớp, 24 map gốc `1:1`, gói Texture `Valley V2 + Đá Xám Granite`, ảnh render Unity 6 đã duyệt & catalog vách núi `V10`): **[`./ForgeOfTheFae_Complete_Handoff/`](./ForgeOfTheFae_Complete_Handoff/)**
+
 > **Vị trí trên GitHub:** Repo `https://github.com/minhdang20203-design/map-he-thong-gameplay` → thư mục riêng **`RenderMap/`** *(tách biệt hoàn toàn với `Assets/RPGCore/` và `docs/` của hệ thống chiến đấu/gameplay; mọi đường dẫn tương đối bên dưới tính từ thư mục gốc `RenderMap/`)*.  
 > **Câu mở đầu copy-paste khi lên PC kéo repo về làm tiếp:**  
 > *"Pull repo `map-he-thong-gameplay`, đọc kỹ `RenderMap/PROJECT_STATE_HANDOFF.md` và xem các ảnh kiểm duyệt mới nhất trong `RenderMap/ArtSource/CleanSlate_V2/UnityV2_Shots/` (`UNITY_SHOT_01`..`06`) cùng `PREVIEW_30` & `PREVIEW_31`. Giữ nguyên tuyệt đối `Assets/RPGCore/` và `docs/`. Phần nền cỏ Dual-Grid 3 sắc độ + đất cuốc Stardew Valley nối khít đã ổn, hôm nay lên PC ta xử lý tiếp phần vách đá núi `45°`/góc lõm mượt hơn và bước tiếp theo nhé!"*  
