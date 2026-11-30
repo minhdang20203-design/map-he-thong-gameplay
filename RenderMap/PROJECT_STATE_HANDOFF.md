@@ -1,14 +1,26 @@
 # PROJECT STATE HANDOFF — RenderMap (Unity 6.6 Action-Farming RPG Co-op 8 Người)
 
+> [!CAUTION]
+> **CẬP NHẬT MỚI NHẤT (`2026-11-30` — ĐÃ RENDER MAP ĐỒNG BẰNG `448×320 LAYER-1` VÀO UNITY 6 URP 2D + GHI NHẬN 2 LỖI PLAYTEST CẦN FIX!):**
+> - **ĐỌC FILE NÀY ĐẦU TIÊN TRƯỚC KHI LÀM BẤT KỲ VIỆC GÌ VỀ MAP:** **[`./LAYER1_OVERWORLD_HANDOFF_AND_KNOWN_ISSUES.md`](./LAYER1_OVERWORLD_HANDOFF_AND_KNOWN_ISSUES.md)**
+> - **QUY TẮC PHỦ CỎ MÉP ĐÁ BẮT BUỘC (CHO CẢ LAYER-1 & MỌI VÁCH ĐÁ LAYER-2+ SAU NÀY):** **[`./ArtSource/Approved_V1_SunlitEarth_WB_Water/CLIFF_AND_SHORE_GRASS_RULE.md`](./ArtSource/Approved_V1_SunlitEarth_WB_Water/CLIFF_AND_SHORE_GRASS_RULE.md)**
+> - **Tiêu chuẩn màu mới đã khóa cứng (thay thế đất cát & nước Sapphire cũ):**
+>   - Đất **`V1` Sunlit Valley Earth (`#C28E44`)** + 16 ô chi tiết hố lõm/sỏi kem/đá dăm + shader world-space không lặp gạch (`SH_Layer1EarthV1_URP.shader`)
+>   - Nước **`W-B` Ngọc Lam (`#36BCC2 → #20A2AA → #188C98`)** + sóng nắng ngang động + bóng cầu (`SH_Layer1WaterWB_URP.shader`)
+>   - Giữ **100% Pack Cỏ Gốc** (không đổi sang cỏ Valley), bỏ ô đất cuốc demo đặt sẵn ở Starter Farm, cỏ phủ >90% sát mép đá Granite chỉ chừa nhúm đất `2–5px`.
+> - **2 lỗi playtest cần fix dần (đã có ảnh chụp + chẩn đoán dòng code chính xác trong file trên):**
+>   1. `BUG_01` (`ChunkStreamingController.cs`): đi sát biên chunk mới chịu load chunk tiếp theo.
+>   2. `BUG_02` (`build_overworld448_layer1_base.swift` → `compileWaterLayer()`): các góc nhô vách đá bờ nước bị cắt thẳng chưa được bo cong vào.
+
 > [!IMPORTANT]
-> **BẢN TỔNG HỢP MỚI NHẤT (`2026-11-27` — DỮ LIỆU GỐC `FORGE OF THE FAE`, QUY TẮC XẾP 20 LỚP, TEXTURE `VALLEY V2` & ĐỘT PHÁ VÁCH ĐA GÓC ĐỘ `V10`):**
-> - Đọc ngay tài liệu tổng hợp đầy đủ tại: **[`./TONG_HOP_MAP_FORGE_OF_THE_FAE.md`](./TONG_HOP_MAP_FORGE_OF_THE_FAE.md)**
-> - Mở kho tài nguyên đã đóng gói sạch (Atlas tọa độ, JSON 20 lớp, 24 map gốc `1:1`, gói Texture `Valley V2 + Đá Xám Granite`, ảnh render Unity 6 đã duyệt & catalog vách núi `V10`): **[`./ForgeOfTheFae_Complete_Handoff/`](./ForgeOfTheFae_Complete_Handoff/)**
+> **TƯ LIỆU THAM KHẢO GỐC `FORGE OF THE FAE` (`2026-11-27` — 20 LỚP NGỮ PHÁP, 24 MAP GỐC, TEXTURE BACKUP & CATALOG VÁCH `V10`):**
+> - Tài liệu tổng hợp: **[`./TONG_HOP_MAP_FORGE_OF_THE_FAE.md`](./TONG_HOP_MAP_FORGE_OF_THE_FAE.md)**
+> - Kho tài nguyên gốc (giữ nguyên làm backup): **[`./ForgeOfTheFae_Complete_Handoff/`](./ForgeOfTheFae_Complete_Handoff/)**
 
 > **Vị trí trên GitHub:** Repo `https://github.com/minhdang20203-design/map-he-thong-gameplay` → thư mục riêng **`RenderMap/`** *(tách biệt hoàn toàn với `Assets/RPGCore/` và `docs/` của hệ thống chiến đấu/gameplay; mọi đường dẫn tương đối bên dưới tính từ thư mục gốc `RenderMap/`)*.  
-> **Câu mở đầu copy-paste khi lên PC kéo repo về làm tiếp:**  
-> *"Pull repo `map-he-thong-gameplay`, đọc kỹ `RenderMap/PROJECT_STATE_HANDOFF.md` và xem các ảnh kiểm duyệt mới nhất trong `RenderMap/ArtSource/CleanSlate_V2/UnityV2_Shots/` (`UNITY_SHOT_01`..`06`) cùng `PREVIEW_30` & `PREVIEW_31`. Giữ nguyên tuyệt đối `Assets/RPGCore/` và `docs/`. Phần nền cỏ Dual-Grid 3 sắc độ + đất cuốc Stardew Valley nối khít đã ổn, hôm nay lên PC ta xử lý tiếp phần vách đá núi `45°`/góc lõm mượt hơn và bước tiếp theo nhé!"*  
-> **Cập nhật lần cuối:** `2026-11-26 11:38` | **Trạng thái Unity:** Đã dựng & kiểm chứng **V2 Map Thô `448×320` (`35` Chunk `64×64`, chưa trồng cây)** chạy **0 lỗi** trong Unity `6000.6.9f1` (trọn bộ script C# nằm sẵn trong `RenderMap/Assets/_Project/Scripts/`).
+> **Câu mở đầu copy-paste khi mở phiên AI mới:**  
+> *"Pull repo `map-he-thong-gameplay`, đọc kỹ `RenderMap/LAYER1_OVERWORLD_HANDOFF_AND_KNOWN_ISSUES.md` và `RenderMap/ArtSource/Approved_V1_SunlitEarth_WB_Water/CLIFF_AND_SHORE_GRASS_RULE.md` đầu tiên, rồi xem 2 ảnh lỗi trong `RenderMap/ArtSource/Overworld_448x320_Layer1_Base/Known_Issues_Playtest_2026_11_30/`. Giữ nguyên tuyệt đối `Assets/RPGCore/` và `docs/`. Hôm nay ta fix dần Lỗi #1 (ChunkStreamingController load trễ), Lỗi #2 (bo góc các vách đá bờ nước không bị cắt thẳng), rồi chuẩn bị lên Layer-2 nhé!"*  
+> **Cập nhật lần cuối:** `2026-11-30` | **Trạng thái Unity:** Đã dựng & kiểm chứng **Map Đồng Bằng `448×320 Layer-1` (`01_Overworld_448x320_Layer1.unity`, 35 Chunk, 0 lỗi compile/shader)** trong Unity `6000.6.9f1`, có đủ bộ Builder C# (`Overworld448Layer1SceneBuilder.cs`), Shader HLSL & Bundle nhị phân `5.4 MB` trong `RenderMap/Assets/_Project/`.
 
 ---
 

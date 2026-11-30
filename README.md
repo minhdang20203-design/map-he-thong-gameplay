@@ -5,7 +5,7 @@ Kho lưu trữ hợp nhất 2 mục độc lập, tách thư mục rõ ràng đ�
 | Mục | Thư mục riêng | File Handoff đọc đầu tiên | Trạng thái |
 |---|---|---|---|
 | **1. Hệ thống Chiến đấu & Gameplay (`RPGCore`)** | `Assets/RPGCore/` + `docs/` | **[`HANDOFF_SUMMARY.md`](./HANDOFF_SUMMARY.md)** | Giữ nguyên 100% (4 module C# & HLSL sạch) |
-| **2. Bản đồ Thế giới & Bộ Texture `32×32` (`RenderMap`)** | **[`RenderMap/`](./RenderMap/)** *(mục mới riêng biệt)* | **[`RenderMap/PROJECT_STATE_HANDOFF.md`](./RenderMap/PROJECT_STATE_HANDOFF.md)** | Chốt bản đồ `448×320` + 320 texture `01A/Option C` + 813 file gốc (chưa đổ vào Unity `Assets/`) |
+| **2. Bản đồ Thế giới & Bộ Texture `32×32` (`RenderMap`)** | **[`RenderMap/`](./RenderMap/)** *(mục mới riêng biệt)* | **[`RenderMap/LAYER1_OVERWORLD_HANDOFF_AND_KNOWN_ISSUES.md`](./RenderMap/LAYER1_OVERWORLD_HANDOFF_AND_KNOWN_ISSUES.md)** *(mới nhất `2026-11-30`)* & [`RenderMap/PROJECT_STATE_HANDOFF.md`](./RenderMap/PROJECT_STATE_HANDOFF.md) | Đã render **Map Đồng Bằng `448×320` Layer-1** vào Unity 6 URP 2D (`V1` Earth `#C28E44` + Nước `W-B` Ngọc Lam + Pack Cỏ Gốc + Valley Grass-Lip) + ghi nhận **2 lỗi playtest cần fix** |
 
 > **Lưu ý quan trọng:** Repo này được thiết kế để đặt ở chế độ **Private**. Toàn bộ phần Map & Texture nằm gọn trong thư mục riêng **`RenderMap/`**, tách biệt hoàn toàn với **`Assets/RPGCore/`** và **`docs/`** của hệ thống chiến đấu/gameplay.
 
@@ -51,15 +51,12 @@ map-he-thong-gameplay/
 
 ---
 
-## 1. Phần Bản đồ & Texture (`RenderMap/` — Chốt `2026-11-26`)
+## 1. Phần Bản đồ & Texture (`RenderMap/` — Cập nhật mới nhất `2026-11-30`)
 
-- **Bản đồ Overworld đã chốt:** **`448 × 320` ô** (`7 × 5 = 35` Chunk `64×64`, bỏ biển sang Map Biển riêng qua cửa Nam, có **Hồ & Đảo Cây Thế Giới 2 tầng**, Hẻm Thác 3 Bậc Tây Bắc, **`90.8%`** đất chơi & xây tự do).
-  - Preview chính thức: `RenderMap/ArtSource/CleanSlate_V2/WorldMap_448x320/PREVIEW_25_WorldMap_448x320_NoOcean_WorldTree.png`
-  - Master Data Mask (`1px = 1 ô`): `RenderMap/ArtSource/CleanSlate_V2/WorldMap_448x320/WorldData_448x320_MasterMask.png`
-- **Bộ Texture chính thức đã đổi màu chuẩn `01A` (`Option B`) + bonus `Option C` (Boss):** **320 file `32×32 px`** (Indexed Exact-Hex 1-đổi-1, 0% blur/halo, alpha cứng `0/255`, kèm vách cao chuẩn `~72px` / núi cao `~102px` & cầu thang đá modular 5/7 bậc).
-  - Thư mục chính thức: `RenderMap/ArtSource/CleanSlate_V2/Pack_Overworld_01A_32px/`
-  - Ảnh kiểm duyệt: `PREVIEW_26`, `PREVIEW_28` (test chiều cao vách `2x` cùng Chí Tham), `PREVIEW_29` (full atlas 320 file).
-- **Trọn bộ 3 gói texture gốc (`813` files):** `RenderMap/ArtSource/ExternalPack_Raw/`.
+- **Tài liệu bàn giao mới nhất (ĐỌC ĐẦU TIÊN):** [`RenderMap/LAYER1_OVERWORLD_HANDOFF_AND_KNOWN_ISSUES.md`](./RenderMap/LAYER1_OVERWORLD_HANDOFF_AND_KNOWN_ISSUES.md) *(gồm đầy đủ bảng màu đã chốt, kiến trúc Unity 6 URP 2D, ảnh chụp 1:1 thật từ Camera Unity và chẩn đoán chi tiết **2 lỗi playtest cần fix**: Chunk Streaming load trễ & góc vách đá bờ nước bị cắt thẳng)*.
+- **Quy tắc phủ cỏ mép đá bắt buộc (Layer-1 & mọi vách đá Layer-2+ sau này):** [`RenderMap/ArtSource/Approved_V1_SunlitEarth_WB_Water/CLIFF_AND_SHORE_GRASS_RULE.md`](./RenderMap/ArtSource/Approved_V1_SunlitEarth_WB_Water/CLIFF_AND_SHORE_GRASS_RULE.md).
+- **Bộ Pack đã duyệt (`V1` Earth `#C28E44` + Nước `W-B` Ngọc Lam + Pack Cỏ Gốc + Valley Grass-Lip):** `RenderMap/ArtSource/Approved_V1_SunlitEarth_WB_Water/` + Script/Shader/Data Unity 6 trong `RenderMap/Assets/_Project/` (`Overworld448Layer1SceneBuilder.cs`, `SH_Layer1EarthV1_URP.shader`, `SH_Layer1WaterWB_URP.shader`, `Layer1_448x320_UnityBundle.bytes`).
+- **Kho tư liệu gốc & lịch sử trước đó:** `RenderMap/ForgeOfTheFae_Complete_Handoff/`, `RenderMap/ArtSource/CleanSlate_V2/`, `RenderMap/ArtSource/ExternalPack_Raw/`.
 
 ---
 
@@ -82,5 +79,5 @@ Bộ framework nền tảng **Action-RPG 2D** viết mới hoàn toàn (**100% c
 
 ## 3. Tiếp nối công việc khi mở phiên AI mới
 
-- **Nếu làm tiếp phần Bản đồ / Texture / Import Tilemap Unity:** bảo AI đọc **[`RenderMap/PROJECT_STATE_HANDOFF.md`](./RenderMap/PROJECT_STATE_HANDOFF.md)** và **[`RenderMap/Documentation/PROJECT_FOUNDATION_BIBLE.md`](./RenderMap/Documentation/PROJECT_FOUNDATION_BIBLE.md)** đầu tiên.
+- **Nếu làm tiếp phần Bản đồ / Texture / Unity Tilemap:** bảo AI đọc **[`RenderMap/LAYER1_OVERWORLD_HANDOFF_AND_KNOWN_ISSUES.md`](./RenderMap/LAYER1_OVERWORLD_HANDOFF_AND_KNOWN_ISSUES.md)**, **[`RenderMap/ArtSource/Approved_V1_SunlitEarth_WB_Water/CLIFF_AND_SHORE_GRASS_RULE.md`](./RenderMap/ArtSource/Approved_V1_SunlitEarth_WB_Water/CLIFF_AND_SHORE_GRASS_RULE.md)** và **[`RenderMap/PROJECT_STATE_HANDOFF.md`](./RenderMap/PROJECT_STATE_HANDOFF.md)** đầu tiên.
 - **Nếu làm tiếp phần Hệ thống Chiến đấu / Gameplay (`RPGCore`):** bảo AI đọc **[`HANDOFF_SUMMARY.md`](./HANDOFF_SUMMARY.md)** và **[`docs/UNITY_RPG_BLUEPRINT.md`](./docs/UNITY_RPG_BLUEPRINT.md)** đầu tiên.
