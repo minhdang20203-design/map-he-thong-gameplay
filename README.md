@@ -5,7 +5,7 @@ Kho lưu trữ hợp nhất 2 mục độc lập, tách thư mục rõ ràng đ�
 | Mục | Thư mục riêng | File Handoff đọc đầu tiên | Trạng thái |
 |---|---|---|---|
 | **1. Hệ thống Chiến đấu & Gameplay (`RPGCore`)** | `Assets/RPGCore/` + `docs/` | **[`HANDOFF_SUMMARY.md`](./HANDOFF_SUMMARY.md)** | Giữ nguyên 100% (4 module C# & HLSL sạch) |
-| **2. Bản đồ Thế giới & Bộ Texture `32×32` (`RenderMap`)** | **[`RenderMap/`](./RenderMap/)** *(mục mới riêng biệt)* | **[`RenderMap/LAYER1_OVERWORLD_HANDOFF_AND_KNOWN_ISSUES.md`](./RenderMap/LAYER1_OVERWORLD_HANDOFF_AND_KNOWN_ISSUES.md)** *(mới nhất `2026-11-30`)* & [`RenderMap/PROJECT_STATE_HANDOFF.md`](./RenderMap/PROJECT_STATE_HANDOFF.md) | Đã render **Map Đồng Bằng `448×320` Layer-1** vào Unity 6 URP 2D (`V1` Earth `#C28E44` + Nước `W-B` Ngọc Lam + Pack Cỏ Gốc + Valley Grass-Lip) + ghi nhận **2 lỗi playtest cần fix** |
+| **2. Bản đồ Thế giới & Bộ Texture `32×32` (`RenderMap`)** | **[`RenderMap/`](./RenderMap/)** *(mục mới riêng biệt)* | **[`RenderMap/LAYER1_OVERWORLD_HANDOFF_AND_KNOWN_ISSUES.md`](./RenderMap/LAYER1_OVERWORLD_HANDOFF_AND_KNOWN_ISSUES.md)** *(mới nhất `2026-12-01`)* & [`RenderMap/PROJECT_STATE_HANDOFF.md`](./RenderMap/PROJECT_STATE_HANDOFF.md) | Đã render **Map Đồng Bằng `448×320` Layer-1** vào Unity 6 URP 2D + **đã fix xong cả 2 lỗi playtest** (`BUG_01` chunk preload & `BUG_02` bo tròn góc vách đá bờ sông) |
 
 > **Lưu ý quan trọng:** Repo này được thiết kế để đặt ở chế độ **Private**. Toàn bộ phần Map & Texture nằm gọn trong thư mục riêng **`RenderMap/`**, tách biệt hoàn toàn với **`Assets/RPGCore/`** và **`docs/`** của hệ thống chiến đấu/gameplay.
 

@@ -1,16 +1,16 @@
 # PROJECT STATE HANDOFF — RenderMap (Unity 6.6 Action-Farming RPG Co-op 8 Người)
 
 > [!CAUTION]
-> **CẬP NHẬT MỚI NHẤT (`2026-11-30` — ĐÃ RENDER MAP ĐỒNG BẰNG `448×320 LAYER-1` VÀO UNITY 6 URP 2D + GHI NHẬN 2 LỖI PLAYTEST CẦN FIX!):**
+> **CẬP NHẬT MỚI NHẤT (`2026-12-01` — MAP ĐỒNG BẰNG `448×320 LAYER-1` UNITY 6 URP 2D ĐÃ FIX XONG CẢ 2 LỖI PLAYTEST!):**
 > - **ĐỌC FILE NÀY ĐẦU TIÊN TRƯỚC KHI LÀM BẤT KỲ VIỆC GÌ VỀ MAP:** **[`./LAYER1_OVERWORLD_HANDOFF_AND_KNOWN_ISSUES.md`](./LAYER1_OVERWORLD_HANDOFF_AND_KNOWN_ISSUES.md)**
 > - **QUY TẮC PHỦ CỎ MÉP ĐÁ BẮT BUỘC (CHO CẢ LAYER-1 & MỌI VÁCH ĐÁ LAYER-2+ SAU NÀY):** **[`./ArtSource/Approved_V1_SunlitEarth_WB_Water/CLIFF_AND_SHORE_GRASS_RULE.md`](./ArtSource/Approved_V1_SunlitEarth_WB_Water/CLIFF_AND_SHORE_GRASS_RULE.md)**
 > - **Tiêu chuẩn màu mới đã khóa cứng (thay thế đất cát & nước Sapphire cũ):**
 >   - Đất **`V1` Sunlit Valley Earth (`#C28E44`)** + 16 ô chi tiết hố lõm/sỏi kem/đá dăm + shader world-space không lặp gạch (`SH_Layer1EarthV1_URP.shader`)
 >   - Nước **`W-B` Ngọc Lam (`#36BCC2 → #20A2AA → #188C98`)** + sóng nắng ngang động + bóng cầu (`SH_Layer1WaterWB_URP.shader`)
 >   - Giữ **100% Pack Cỏ Gốc** (không đổi sang cỏ Valley), bỏ ô đất cuốc demo đặt sẵn ở Starter Farm, cỏ phủ >90% sát mép đá Granite chỉ chừa nhúm đất `2–5px`.
-> - **2 lỗi playtest cần fix dần (đã có ảnh chụp + chẩn đoán dòng code chính xác trong file trên):**
->   1. `BUG_01` (`ChunkStreamingController.cs`): đi sát biên chunk mới chịu load chunk tiếp theo.
->   2. `BUG_02` (`build_overworld448_layer1_base.swift` → `compileWaterLayer()`): các góc nhô vách đá bờ nước bị cắt thẳng chưa được bo cong vào.
+> - **Trạng thái 2 lỗi playtest:**
+>   1. ✅ `BUG_01` (`ChunkStreamingController.cs`): **ĐÃ FIX & PASS test tự động** (giữ sẵn 3×3 chunk quanh nhân vật + re-eval mỗi 2 ô di chuyển → 0% pop-in ở biên chunk).
+>   2. ✅ `BUG_02` (`build_overworld448_layer1_base.swift` → `compileWaterLayer()`): **ĐÃ FIX & kiểm chứng 1:1 trong Unity** (`UNITY_C09`, `UNITY_C10`, `UNITY_C02`, `UNITY_C05`, `UNITY_C07` — toàn bộ ~600 góc nhô & khúc sông giật cấp đều bo tròn mượt chuẩn Forge of the Fae).
 
 > [!IMPORTANT]
 > **TƯ LIỆU THAM KHẢO GỐC `FORGE OF THE FAE` (`2026-11-27` — 20 LỚP NGỮ PHÁP, 24 MAP GỐC, TEXTURE BACKUP & CATALOG VÁCH `V10`):**

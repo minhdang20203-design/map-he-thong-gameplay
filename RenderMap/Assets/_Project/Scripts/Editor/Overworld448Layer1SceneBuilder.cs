@@ -323,8 +323,9 @@ namespace RenderMap.Editor
             AddSceneToBuildSettings(ScenePath);
             AssetDatabase.SaveAssets();
 
-            // 13. Run automated FarmSoilRuleTile check + capture 9 real Unity URP 2D Camera screenshots!
+            // 13. Run automated FarmSoilRuleTile + ChunkStreaming no-pop-in checks + capture 11 real Unity URP 2D Camera screenshots!
             VerifyFarmSoilRuleTile(lib);
+            VerifyChunkStreamingNoPopIn(streamer, playerGo, mainCam, chunkEntries);
 
             if (captureScreenshots && !string.IsNullOrEmpty(screenshotOutDir))
             {
@@ -893,8 +894,8 @@ namespace RenderMap.Editor
                         {
                             if (lib.waterAnim.TryGetValue((tc, tr), out var wa))
                                 tmWaterBanks[cIdx].SetTile(cell, wa);
-                            // Only bank/corner tiles (rows 0..5, NOT rapids/waterfalls rows 6..8) carry V1 dirt that may need 45° grass bevels!
-                            if (tr < 6)
+                            // All bank/corner/islet tiles carry V1 dirt that may need 45° grass bevels; exclude only waterfalls/rapids (c=0..5, r=6..8)!
+                            if (!(tc <= 5 && tr >= 6))
                             {
                                 hasDirtWaterBank = true;
                                 wbCol = tc; wbRow = tr;
@@ -1296,8 +1297,46 @@ namespace RenderMap.Editor
             }
         }
 
+        private static void VerifyChunkStreamingNoPopIn(
+            ChunkStreamingController streamer, GameObject player, Camera cam, ChunkStreamingController.ChunkEntry[] entries)
+        {
+            var so = new SerializedObject(streamer);
+            var showAllProp = so.FindProperty("showAllChunksInEditMode");
+            Vector3 origPlayerPos = player.transform.position;
+            Vector3 origCamPos = cam.transform.position;
+            try
+            {
+                showAllProp.boolValue = false;
+                so.ApplyModifiedPropertiesWithoutUndo();
+
+                // Start in center of Chunk (2, 2) [x:128..192, y:128..192]
+                player.transform.position = new Vector3(160f, 160f, 0f);
+                cam.transform.position = new Vector3(160f, 160f, -10f);
+                streamer.RefreshActiveChunks(force: true);
+
+                // Walk north inside Chunk (2, 2) up to y=191.5 (0.5 tiles before Chunk (2, 3) border) WITHOUT calling force=true!
+                player.transform.position = new Vector3(160f, 191.5f, 0f);
+                cam.transform.position = new Vector3(160f, 191.5f, -10f);
+                streamer.RefreshActiveChunks(force: false);
+
+                bool CheckActive(int cx, int cy) => entries[cy * ChunksX + cx].root.activeSelf;
+                if (!CheckActive(2, 3) || !CheckActive(3, 2) || !CheckActive(2, 1) || !CheckActive(1, 2))
+                    throw new InvalidOperationException("[Overworld448_Layer1] ChunkStreaming no-pop-in check FAILED! Adjacent chunk was NOT preloaded!");
+
+                Debug.Log($"[Overworld448_Layer1] ChunkStreaming BUG_01 regression check PASS (activeChunks={streamer.ActiveChunkCount}, all 4 border neighbors preloaded BEFORE crossing!)");
+            }
+            finally
+            {
+                player.transform.position = origPlayerPos;
+                cam.transform.position = origCamPos;
+                showAllProp.boolValue = true;
+                so.ApplyModifiedPropertiesWithoutUndo();
+                streamer.RefreshActiveChunks(force: true);
+            }
+        }
+
         // =========================================================================
-        // 7. REAL UNITY URP 2D CAMERA VERIFICATION SCREENSHOTS (EXACT 1:1 C01..C08 + OVERVIEW!)
+        // 7. REAL UNITY URP 2D CAMERA VERIFICATION SCREENSHOTS (EXACT 1:1 C01..C10 + OVERVIEW!)
         // =========================================================================
         private static void CaptureVerificationShots(
             Camera cam, PixelPerfectCamera ppCam, ChunkStreamingController streamer, GameObject player, string outDir)
@@ -1331,15 +1370,17 @@ namespace RenderMap.Editor
                 Debug.Log("[Overworld448_Layer1] Captured " + Path.Combine(outDir, fileName));
             }
 
-            // Exact 1:1 pixel match to our 8 approved C01..C08 close-ups (36 x 24 tiles = 1152 x 768 @ ortho=12)!
-            Snap("UNITY_C01_StarterFarm_ChiTham.png",    112f + 18f, 155f + 12f, 12f, 1152, 768);
-            Snap("UNITY_C02_CentralIsland_Arch.png",     182f + 18f, 154f + 12f, 12f, 1152, 768);
-            Snap("UNITY_C03_EastIsland_Plank.png",       244f + 18f, 154f + 12f, 12f, 1152, 768);
-            Snap("UNITY_C04_FarmSouth_VertBridge.png",   128f + 18f, 118f + 12f, 12f, 1152, 768);
-            Snap("UNITY_C05_NorthRapids_Arch.png",       184f + 18f, 234f + 12f, 12f, 1152, 768);
-            Snap("UNITY_C06_WestLake_Islets.png",         74f + 18f, 138f + 12f, 12f, 1152, 768);
-            Snap("UNITY_C07_EastStrait_VertBridge.png",  284f + 18f, 127f + 12f, 12f, 1152, 768);
-            Snap("UNITY_C08_SouthRapids_Arch.png",       208f + 18f,  39f + 12f, 12f, 1152, 768);
+            // Exact 1:1 pixel match to our 8 approved C01..C08 close-ups + 2 dedicated BUG_02 winding-river corner audits!
+            Snap("UNITY_C01_StarterFarm_ChiTham.png",       112f + 18f, 155f + 12f, 12f, 1152, 768);
+            Snap("UNITY_C02_CentralIsland_Arch.png",        182f + 18f, 154f + 12f, 12f, 1152, 768);
+            Snap("UNITY_C03_EastIsland_Plank.png",          244f + 18f, 154f + 12f, 12f, 1152, 768);
+            Snap("UNITY_C04_FarmSouth_VertBridge.png",      128f + 18f, 118f + 12f, 12f, 1152, 768);
+            Snap("UNITY_C05_NorthRapids_Arch.png",          184f + 18f, 234f + 12f, 12f, 1152, 768);
+            Snap("UNITY_C06_WestLake_Islets.png",            74f + 18f, 138f + 12f, 12f, 1152, 768);
+            Snap("UNITY_C07_EastStrait_VertBridge.png",     284f + 18f, 127f + 12f, 12f, 1152, 768);
+            Snap("UNITY_C08_SouthRapids_Arch.png",          208f + 18f,  39f + 12f, 12f, 1152, 768);
+            Snap("UNITY_C09_WestRiver_RoundedCorners.png",   62f + 18f, 210f + 12f, 12f, 1152, 768);
+            Snap("UNITY_C10_SouthRiver_RoundedCorners.png", 212f + 18f,  85f + 12f, 12f, 1152, 768);
 
             // Full 448 x 320 World Overview!
             Snap("UNITY_00_FullMap_448x320_Overview.png", MapW * 0.5f, MapH * 0.5f, MapH * 0.5f, 1792, 1280);

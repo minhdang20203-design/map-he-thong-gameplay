@@ -890,8 +890,11 @@ func compileWaterLayer() {
         }
     }
 
-    // Pass 4: PIXEL-ALIGNED Convex Land Headland / Island Corners (Cols 15..20, Rows 0..4!)
-    // Requires BOTH adjacent edges to be true open straight coasts so it NEVER collides with 2:1 diagonals!
+    // Pass 4: PIXEL-ALIGNED Convex Land Headland & 1-Macro-Step Jog Corners (Exact Forge of the Fae Alignment!)
+    // - Wide headlands (horizontal coast >= 2 macro-cols): Full 3-col Large Islet curves (15..17 / 18..20)
+    // - 1-macro-col jogs (2-tile river step, e.g. BUG_02):
+    //     * SW/SE: 2-col Large Islet curves (15..16, 2..4) & (19..20, 2..4) flowing directly into Pass 3 (4..5, 0..1) / (0..1, 0..1)!
+    //     * NW/NE: 2-col Small Islet curves (17..18, 5..6) & (19..20, 5..6) flowing directly into Pass 3 (4..5, 4..5) / (0..1, 4..5)!
     for y in 2..<(MH - 2) {
         for u in 2..<(UW - 2) {
             if isW(u, y) { continue } // Must be LAND
@@ -899,58 +902,104 @@ func compileWaterLayer() {
             let wW = isW(u - 1, y), wE = isW(u + 1, y)
             let x = u * 2
 
-            // NW Convex Land Corner (Water N, W, NW; Land S, E; straight coasts S & E)
-            if wN && wW && isW(u - 1, y + 1) && !wS && !wE {
-                if isW(u - 1, y - 1) && isW(u + 1, y + 1) {
-                    stampWaterShore(x - 2, y + 1, 15, 0)
-                    stampWaterShore(x - 1, y + 1, 16, 0)
-                    stampWaterShore(x,     y + 1, 17, 0)
-                    stampWaterShore(x - 2, y,     15, 1)
-                    stampWaterShore(x - 1, y,     16, 1)
-                    stampWaterShore(x,     y,     17, 1, markLand: true)
+            // NW Convex Land Corner (Water N, W, NW; Land S, E; straight West coast directly below!)
+            if wN && wW && isW(u - 1, y + 1) && !wS && !wE && isW(u - 1, y - 1) {
+                let wideEast = isW(u + 1, y + 1)
+                if wideEast {
+                    // Sweeping 3-col Large Islet NW headland joining (2..3, 4..5) at x+2 & (4..5, 2..3) at y-1
+                    stampWaterShore(x - 1, y + 1, 15, 0)
+                    stampWaterShore(x,     y + 1, 16, 0)
+                    stampWaterShore(x + 1, y + 1, 17, 0)
+                    stampWaterShore(x - 1, y,     15, 1)
+                    stampWaterShore(x,     y,     16, 1, markLand: true)
+                    stampWaterShore(x + 1, y,     17, 1, markLand: true)
+                } else {
+                    // Compact 2-col Small Islet NW curve joining Pass 3 inner SE (4..5, 4..5) at x+1, x+2!
+                    stampWaterShore(x - 1, y + 1, 17, 5)
+                    stampWaterShore(x,     y + 1, 18, 5)
+                    stampWaterShore(x - 1, y,     17, 6)
+                    stampWaterShore(x,     y,     18, 6, markLand: true)
                 }
             }
-            // NE Convex Land Corner (Water N, E, NE; Land S, W; straight coasts S & W)
-            if wN && wE && isW(u + 1, y + 1) && !wS && !wW {
-                if isW(u + 1, y - 1) && isW(u - 1, y + 1) {
-                    stampWaterShore(x + 1, y + 1, 18, 0)
-                    stampWaterShore(x + 2, y + 1, 19, 0)
-                    stampWaterShore(x + 3, y + 1, 20, 0)
-                    stampWaterShore(x + 1, y,     18, 1, markLand: true)
-                    stampWaterShore(x + 2, y,     19, 1)
-                    stampWaterShore(x + 3, y,     20, 1)
+            // NE Convex Land Corner (Water N, E, NE; Land S, W; straight East coast directly below!)
+            if wN && wE && isW(u + 1, y + 1) && !wS && !wW && isW(u + 1, y - 1) {
+                let wideWest = isW(u - 1, y + 1)
+                if wideWest {
+                    // Sweeping 3-col Large Islet NE headland joining (2..3, 4..5) at x-1 & (0..1, 2..3) at y-1
+                    stampWaterShore(x,     y + 1, 18, 0)
+                    stampWaterShore(x + 1, y + 1, 19, 0)
+                    stampWaterShore(x + 2, y + 1, 20, 0)
+                    stampWaterShore(x,     y,     18, 1, markLand: true)
+                    stampWaterShore(x + 1, y,     19, 1, markLand: true)
+                    stampWaterShore(x + 2, y,     20, 1)
+                } else {
+                    // Compact 2-col Small Islet NE curve joining Pass 3 inner SW (0..1, 4..5) at x-1, x!
+                    stampWaterShore(x + 1, y + 1, 19, 5)
+                    stampWaterShore(x + 2, y + 1, 20, 5)
+                    stampWaterShore(x + 1, y,     19, 6, markLand: true)
+                    stampWaterShore(x + 2, y,     20, 6)
                 }
             }
-            // SW Convex Land Corner (Water S, W, SW; Land N, E; straight coasts N & E)
-            if wS && wW && isW(u - 1, y - 1) && !wN && !wE {
-                if isW(u - 1, y + 1) && isW(u + 1, y - 1) {
-                    stampWaterShore(x - 2, y,     15, 2)
-                    stampWaterShore(x - 1, y,     16, 2)
-                    stampWaterShore(x,     y,     17, 2, markLand: true)
-                    stampWaterShore(x - 2, y - 1, 15, 3)
-                    stampWaterShore(x - 1, y - 1, 16, 3)
-                    stampWaterShore(x,     y - 1, 17, 3)
-                    if isW(u, y - 2) && isW(u - 1, y - 2) {
-                        stampWaterShore(x - 2, y - 2, 15, 4)
-                        stampWaterShore(x - 1, y - 2, 16, 4)
-                        stampWaterShore(x,     y - 2, 17, 4)
-                    }
+            // SW Convex Land Corner (Water S, W, SW; Land N, E; straight West coast directly above!)
+            if wS && wW && isW(u - 1, y - 1) && !wN && !wE && isW(u - 1, y + 1) {
+                let wideEast = isW(u + 1, y - 1)
+                let roomNorth = !isW(u, y + 2) && !isW(u + 1, y + 2)
+                if wideEast && roomNorth {
+                    // Sweeping 3-col Large Islet SW headland: (15..17, 3) aligns with (2..3, 0) on row y; (15..17, 4) with (2..3, 1) on row y-1!
+                    stampWaterShore(x - 1, y + 1, 15, 2)
+                    stampWaterShore(x,     y + 1, 16, 2, markLand: true)
+                    stampWaterShore(x + 1, y + 1, 17, 2, markLand: true)
+                    stampWaterShore(x - 1, y,     15, 3)
+                    stampWaterShore(x,     y,     16, 3, markLand: true)
+                    stampWaterShore(x + 1, y,     17, 3, markLand: true)
+                    stampWaterShore(x - 1, y - 1, 15, 4)
+                    stampWaterShore(x,     y - 1, 16, 4)
+                    stampWaterShore(x + 1, y - 1, 17, 4)
+                } else if roomNorth {
+                    // 1-macro-col jog east: 2-col Large Islet SW curve flowing seamlessly into Pass 3 inner NE (4..5, 0..1) at x+1, x+2!
+                    stampWaterShore(x - 1, y + 1, 15, 2)
+                    stampWaterShore(x,     y + 1, 16, 2, markLand: true)
+                    stampWaterShore(x - 1, y,     15, 3)
+                    stampWaterShore(x,     y,     16, 3, markLand: true)
+                    stampWaterShore(x - 1, y - 1, 15, 4)
+                    stampWaterShore(x,     y - 1, 16, 4)
+                } else {
+                    // Tight 2-tile vertical peninsula: use 2-row Small Islet SW corner on y, y-1 without touching y+1!
+                    stampWaterShore(x - 1, y,     17, 7)
+                    stampWaterShore(x,     y,     18, 7, markLand: true)
+                    stampWaterShore(x - 1, y - 1, 17, 8)
+                    stampWaterShore(x,     y - 1, 18, 8)
                 }
             }
-            // SE Convex Land Corner (Water S, E, SE; Land N, W; straight coasts N & W)
-            if wS && wE && isW(u + 1, y - 1) && !wN && !wW {
-                if isW(u + 1, y + 1) && isW(u - 1, y - 1) {
-                    stampWaterShore(x + 1, y,     18, 2, markLand: true)
-                    stampWaterShore(x + 2, y,     19, 2)
-                    stampWaterShore(x + 3, y,     20, 2)
-                    stampWaterShore(x + 1, y - 1, 18, 3)
-                    stampWaterShore(x + 2, y - 1, 19, 3)
-                    stampWaterShore(x + 3, y - 1, 20, 3)
-                    if isW(u, y - 2) && isW(u + 1, y - 2) {
-                        stampWaterShore(x + 1, y - 2, 18, 4)
-                        stampWaterShore(x + 2, y - 2, 19, 4)
-                        stampWaterShore(x + 3, y - 2, 20, 4)
-                    }
+            // SE Convex Land Corner (Water S, E, SE; Land N, W; straight East coast directly above!)
+            if wS && wE && isW(u + 1, y - 1) && !wN && !wW && isW(u + 1, y + 1) {
+                let wideWest = isW(u - 1, y - 1)
+                let roomNorth = !isW(u, y + 2) && !isW(u - 1, y + 2)
+                if wideWest && roomNorth {
+                    // Sweeping 3-col Large Islet SE headland: (18..20, 3) aligns with (2..3, 0) on row y; (18..20, 4) with (2..3, 1) on row y-1!
+                    stampWaterShore(x,     y + 1, 18, 2, markLand: true)
+                    stampWaterShore(x + 1, y + 1, 19, 2, markLand: true)
+                    stampWaterShore(x + 2, y + 1, 20, 2)
+                    stampWaterShore(x,     y,     18, 3, markLand: true)
+                    stampWaterShore(x + 1, y,     19, 3, markLand: true)
+                    stampWaterShore(x + 2, y,     20, 3)
+                    stampWaterShore(x,     y - 1, 18, 4)
+                    stampWaterShore(x + 1, y - 1, 19, 4)
+                    stampWaterShore(x + 2, y - 1, 20, 4)
+                } else if roomNorth {
+                    // 1-macro-col jog west: 2-col Large Islet SE curve flowing seamlessly into Pass 3 inner NW (0..1, 0..1) at x-1, x!
+                    stampWaterShore(x + 1, y + 1, 19, 2, markLand: true)
+                    stampWaterShore(x + 2, y + 1, 20, 2)
+                    stampWaterShore(x + 1, y,     19, 3, markLand: true)
+                    stampWaterShore(x + 2, y,     20, 3)
+                    stampWaterShore(x + 1, y - 1, 19, 4)
+                    stampWaterShore(x + 2, y - 1, 20, 4)
+                } else {
+                    // Tight 2-tile vertical peninsula: use 2-row Small Islet SE corner on y, y-1 without touching y+1!
+                    stampWaterShore(x + 1, y,     19, 7, markLand: true)
+                    stampWaterShore(x + 2, y,     20, 7)
+                    stampWaterShore(x + 1, y - 1, 19, 8)
+                    stampWaterShore(x + 2, y - 1, 20, 8)
                 }
             }
         }

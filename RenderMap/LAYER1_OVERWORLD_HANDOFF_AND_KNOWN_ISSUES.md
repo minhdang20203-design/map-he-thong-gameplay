@@ -18,58 +18,40 @@
 
 ---
 
-## 2. DANH SÁCH 2 LỖI PLAYTEST CẦN FIX (CHỦ DỰ ÁN CHỤP TRONG UNITY `2026-11-30`)
+## 2. TRẠNG THÁI 2 LỖI PLAYTEST (`2026-11-30`) — ✅ CẢ HAI ĐÃ ĐƯỢC FIX & KIỂM CHỨNG (`2026-12-01`)
 
-> **Trạng thái hiện tại:** Đã ghi nhận, phân tích nguyên nhân gốc chính xác tới từng dòng code và lưu nguyên vẹn ảnh chụp màn hình để xử lý dần trong phiên tiếp theo (chưa sửa trong bản commit này theo yêu cầu *"cứ viết lên github rồi ta fix từ từ"*).
-
----
-
-### LỖI #1 — Map Phải Đi Sát Tới Ranh Giới Chunk Mới Chịu Load (Chunk Streaming Pop-In)
-
-![Lỗi #1 - Phải đi sát tới biên chunk mới load phần map phía trên](./ArtSource/Overworld_448x320_Layer1_Base/Known_Issues_Playtest_2026_11_30/BUG_01_ChunkStreaming_LateLoad_Boundary.jpg)
-
-- **Mức độ:** Trung bình (UX / Camera streaming trong Play Mode).
-- **Mô tả hiện tượng:** Khi Chí Thắm di chuyển lên gần rìa trên (hoặc rìa trái/phải/dưới) của một chunk `64×64`, nửa khung hình phía trước vẫn bị trống (hiện nền xanh phẳng `Camera.backgroundColor`) và **chỉ bật hiển thị chunk tiếp theo khi nhân vật bước qua đúng đường biên chunk**. Ngoài ra khi chunk phía trước chưa active thì `TM_Collision` của chunk đó cũng chưa bật.
-- **Nguyên nhân gốc 100% chính xác:**
-  - Nằm tại [`Assets/_Project/Scripts/Presentation/ChunkStreamingController.cs`](./Assets/_Project/Scripts/Presentation/ChunkStreamingController.cs) dòng **93–98** và **121–125**:
-    ```csharp
-    int fcx = Mathf.Clamp(Mathf.FloorToInt(pos.x / chunkSize), 0, chunksX - 1);
-    int fcy = Mathf.Clamp(Mathf.FloorToInt(pos.y / chunkSize), 0, chunksY - 1);
-
-    if (!force && fcx == _lastFocusCx && fcy == _lastFocusCy) return; // <--- NGUYÊN NHÂN GỐC!
-    ```
-  - Khi người chơi đi bên trong cùng một chunk `(fcx, fcy)` (ví dụ từ `y = 140` đi dần lên `y = 191.9`, sát biên `y = 192`), chỉ số `fcy` **không thay đổi**, nên `RefreshActiveChunks()` **return sớm ngay lập tức** và **không bao giờ tính lại điều kiện `nearCamera`**! Do đó chunk `(fcx, fcy + 1)` phía trước mặt vẫn bị `SetActive(false)` cho đến đúng khoảnh khắc nhân vật bước sang `y >= 192.0`.
-- **Hướng fix chuẩn (để xử lý ở phiên tới):**
-  1. Trong `ChunkStreamingController.cs`, **KHÔNG chặn `nearCamera` bằng điều kiện `fcx == _lastFocusCx && fcy == _lastFocusCy`**.
-  2. Cách 1 *(Đơn giản & chắc chắn nhất, 0% pop-in)*: Trong Play Mode luôn bật sẵn vùng **`3×3` chunk quanh nhân vật (`withinRadius`, `activeRadius = 1`)** thay vì chỉ `nearCamera` — tức là tối đa 9/35 chunk luôn active sẵn trước mặt ít nhất `64` ô (~3 màn hình), vẫn chạy mượt 60+ FPS và đảm bảo collider chunk kế bên luôn sẵn sàng trước khi người chơi chạm tới.
-  3. Cách 2 *(Nếu muốn giữ camera-AABB culling chặt hơn)*: Lưu `Vector2 _lastEvalPos` và chạy lại `RefreshActiveChunks` mỗi khi `(pos - _lastEvalPos).sqrMagnitude >= 4f` (mỗi 2 ô di chuyển) đồng thời nâng đệm `nearCamera` từ `+ 8f` lên `+ 16f` (hoặc `withinRadius || nearCamera`).
+> **Trạng thái hiện tại (`2026-12-01`):** Cả **Lỗi #1** và **Lỗi #2** đều đã được sửa triệt để, chạy pass test hồi quy tự động trong Unity `6000.6.9f1` (`ChunkStreaming BUG_01 regression check PASS`, `FarmSoilRuleTile 3x3 check PASS`, 0 lỗi compile/shader) và xác nhận trực quan 1:1 qua 11 ảnh chụp thật từ Camera Unity URP 2D (`UNITY_C01`..`UNITY_C10` + `UNITY_00`).
 
 ---
 
-### LỖI #2 — Các Phần Góc Nhô Của Vách Đá Bờ Nước Bị Cắt Thẳng, Không Được Bo Góc
+### ✅ LỖI #1 (ĐÃ FIX) — Map Phải Đi Sát Tới Ranh Giới Chunk Mới Chịu Load (Chunk Streaming Pop-In)
 
-![Lỗi #2 - Các góc vách đá bờ sông bị cắt thẳng dọc/ngang thay vì bo cong vào](./ArtSource/Overworld_448x320_Layer1_Base/Known_Issues_Playtest_2026_11_30/BUG_02_ShoreCliff_Uncurved_CutCorners.jpg)
+![Lỗi #1 trước khi fix](./ArtSource/Overworld_448x320_Layer1_Base/Known_Issues_Playtest_2026_11_30/BUG_01_ChunkStreaming_LateLoad_Boundary.jpg)
 
-- **Mức độ:** Cao (Mỹ thuật địa hình bờ nước & cần lưu ý tương tự khi dựng vách đá Layer-2+ sau này).
-- **Mô tả hiện tượng:** Tại các đoạn sông/hồ có bờ đất giật cấp (nhô ra hoặc thụt vào 1 bước `2` ô — xem rõ 3 góc trên-phải, dưới-phải và dưới-trái trong ảnh trên), **phần góc nhô của vách đá bị cắt phẳng theo cạnh ô tile vuông** thay vì được bo tròn/bo chéo mượt vào thân bờ đá kế bên.
-- **Nguyên nhân gốc 100% chính xác:**
-  - Nằm tại trình biên dịch bờ nước `compileWaterLayer()` trong [`Tools/build_overworld448_layer1_base.swift`](./Tools/build_overworld448_layer1_base.swift):
-    - **Pass 3 (dòng 808–890):** Khi bờ sông dọc (ví dụ bờ Đông `u = k`) giật ngang sang 1 macro-cột (`2` ô, `u = k + 1`), ô nước góc lõm `(u = k + 1, y)` thỏa `lN && lE && straightS` nên đóng khối góc vuông 90° `(3,0)(4,0)(5,0)` / `(3,1)(4,1)(5,1)` tại `x, x+1, x+2`.
-    - **Pass 4 (dòng 893–957 — Góc lồi Convex Land Headland Corners `c=15..20, r=0..4`):** Đáng lẽ phải đóng góc lồi bo tròn (SW/SE/NW/NE) ngay tại ô đất nhô ra kề bên `(u = k + 1, y + 1)`, **NHƯNG dòng 904, 915, 926, 942 đang đặt điều kiện quá chặt:**
-      ```swift
-      // SW Convex Land Corner (dòng 926):
-      if isW(u - 1, y + 1) && isW(u + 1, y - 1) { ... }
-      // SE Convex Land Corner (dòng 942):
-      if isW(u + 1, y + 1) && isW(u - 1, y - 1) { ... }
-      ```
-    - Khi khúc sông chỉ giật cấp **1 macro-cột (`2` ô)** thì ô đối diện `isW(u + 1, y - 1)` (hoặc `isW(u - 1, y - 1)`) là **ĐẤT (`false`)**, làm **Pass 4 bỏ qua hoàn toàn không đóng góc bo**! Kết quả là cạnh trái của ô `(3,0)/(3,1)` (hay cạnh phải của ô `(2,0)/(2,1)`) đứng trơ ngay cạnh nước mở và bị **cắt thẳng đứng thành đường dao**!
-    - Ngoài ra, khối góc bo lồi của đảo lớn (`c=15..17` rộng 3 ô & `c=18..20` rộng 3 ô) cần khớp căn trục chính xác với bờ dọc (`c=0..1` / `c=4..5`) hoặc chuyển sang dùng bộ **đường chéo 2:1 (`c=6..14, r=0..5`) / góc đảo nhỏ (`c=17..20, r=5..8`)** khi khoảng giật chỉ rộng 1–2 macro-cột.
-- **Hướng fix chuẩn (để xử lý ở phiên tới):**
-  1. Trong `build_overworld448_layer1_base.swift`:
-     - **Cách A (Kiến trúc địa hình + Pass 4):**
-       - Tại `sanitizeWaterMacro()`: đảm bảo mọi bậc giật ngang/dọc trên bờ sông tối thiểu rộng **≥ 2 macro-cột (≥ 4 ô)** HOẶC uốn thành **cầu thang chéo 2:1 liên tục** (`c=6..14`) để không bao giờ sinh bậc vuông lỡ cỡ 1 macro-cột.
-       - Đồng thời nới điều kiện & căn lại tọa độ trong **Pass 4 (`SW/SE/NW/NE Convex Land Corner`)** và kiểm tra thêm bộ góc lồi từ đảo lớn (`c=15..20, r=0..4`) / đảo nhỏ (`c=17..20, r=5..8`) + đối chiếu trực tiếp với ngữ pháp 20 lớp trong [`01_Coordinate_Atlases_And_20Layer_Grammar/ExactOriginal_forestPathRiverBend_01A_Extraction.md`](./ForgeOfTheFae_Complete_Handoff/01_Coordinate_Atlases_And_20Layer_Grammar/ExactOriginal_forestPathRiverBend_01A_Extraction.md) để mọi góc lồi **luôn bo tròn liền mạch vào bờ đứng & bờ ngang, không còn bất kỳ góc nào bị cắt thẳng**!
-     - **Cách B (Đồng bộ tự động vào Unity):** Chạy lại `build_overworld448_layer1_base.swift --unity-only` để xuất `Layer1_448x320_UnityBundle.bytes` + `TEX_Layer1_WaterData_1792x1280.png` mới, rồi chạy `RenderMap > 1B. Build 448x320 Layer-1 Plains Map + Export 9 Unity 1:1 Shots` và soi cận cảnh đúng các khúc sông giật cấp để nghiệm thu 100%.
+- **Nguyên nhân gốc đã xử lý:** Trong [`ChunkStreamingController.cs`](./Assets/_Project/Scripts/Presentation/ChunkStreamingController.cs), câu lệnh `if (!force && fcx == _lastFocusCx && fcy == _lastFocusCy) return;` thoát sớm khi nhân vật vẫn ở trong cùng chunk `64×64`, đồng thời Play Mode chỉ kiểm tra `nearCamera` mà không giữ `withinRadius`.
+- **Đã sửa hoàn chỉnh (`2026-12-01`):**
+  1. Theo dõi thêm `_lastEvalPos` & `_lastCamOrtho`: tự đánh giá lại mỗi khi camera/nhân vật di chuyển `>= 2` ô hoặc đổi mức zoom (không bị khóa cứng theo chỉ số chunk).
+  2. Luôn giữ sẵn toàn bộ vùng **`3×3` chunk quanh nhân vật (`withinRadius`, `activeRadius = 1`)** kết hợp `nearCamera` có đệm nhìn trước `cameraLookaheadTiles = 16f` → chunk kế tiếp luôn active trước ít nhất `64` ô (~3 màn hình) ở mọi hướng, 0% pop-in và collider biên luôn bật sẵn.
+  3. Đã bổ sung bài test tự động `VerifyChunkStreamingNoPopIn` trong `Overworld448Layer1SceneBuilder.cs` và xác nhận **PASS** (`activeChunks=9`, cả 4 chunk lân cận N/S/E/W đều active trước khi bước tới biên `y=191.5`).
+
+---
+
+### ✅ LỖI #2 (ĐÃ FIX) — Các Phần Góc Nhô Của Vách Đá Bờ Nước Bị Cắt Thẳng, Không Được Bo Góc
+
+![Lỗi #2 trước khi fix](./ArtSource/Overworld_448x320_Layer1_Base/Known_Issues_Playtest_2026_11_30/BUG_02_ShoreCliff_Uncurved_CutCorners.jpg)
+
+- **Nguyên nhân gốc đã xử lý:** Trong `compileWaterLayer()` của [`Tools/build_overworld448_layer1_base.swift`](./Tools/build_overworld448_layer1_base.swift), Pass 4 (bo góc lồi) vừa đặt điều kiện quá chặt (`isW(u-1, y+1) && isW(u+1, y-1)` nên bỏ sót 579/606 góc giật cấp 1 macro-cột = 2 ô), vừa bị lệch `±1` ô ngang và `-1` ô dọc trên góc `SW`/`SE` so với chuẩn căn trục thật của *Forge of the Fae* (`forestPathRiverBend`).
+- **Đã sửa hoàn chỉnh (`2026-12-01`):**
+  1. Chỉnh Pass 4 khớp **100% căn trục thật của *Forge of the Fae*** cho đủ cả 4 hướng `NW / NE / SW / SE`:
+     - **Mũi đất rộng (≥ 2 macro-cột):** Dùng bộ bo 3 cột Đảo Lớn `(15..17, 0..1 / 2..4)` và `(18..20, 0..1 / 2..4)` căn chính xác cùng hàng với bờ ngang `(2..3, 0..1 / 4..5)` và cùng cột với bờ đứng `(0..1 / 4..5, 2..3)`.
+     - **Khúc sông giật cấp 1 macro-cột (2 ô — đúng trường hợp `BUG_02`):** Dùng bo 2 cột Đảo Lớn `(15..16, 2..4)` & `(19..20, 2..4)` cho `SW/SE` nối liền vào góc lõm `(4..5, 0..1)` / `(0..1, 0..1)`, và bo 2 cột Đảo Nhỏ `(17..18, 5..6)` & `(19..20, 5..6)` cho `NW/NE` nối liền vào `(4..5, 4..5)` / `(0..1, 4..5)`.
+     - **Mũi đất hẹp cao 2 ô:** Tự dùng bo 2 hàng Đảo Nhỏ `(17..18, 7..8)` / `(19..20, 7..8)` để không đè lên bờ Bắc phía trên.
+  2. Mở rộng điều kiện nhận diện bờ chứa đất trong `Overworld448Layer1SceneBuilder.cs` thành `!(tc <= 5 && tr >= 6)` để các tile góc bo Đảo Nhỏ (`c=15..20, r=5..8`) gần cầu vẫn được mask đá sạch 100%.
+  3. Đã xuất lại `Layer1_448x320_UnityBundle.bytes` + `TEX_Layer1_WaterData_1792x1280.png`, rebuild `01_Overworld_448x320_Layer1.unity` và kiểm chứng 1:1 trực tiếp trên 2 góc sông uốn dọc mới `UNITY_C09_WestRiver_RoundedCorners.png` & `UNITY_C10_SouthRiver_RoundedCorners.png`!
+
+| Khúc sông uốn dọc Tây (`UNITY_C09`) | Khúc sông uốn dọc Nam (`UNITY_C10`) |
+| :---: | :---: |
+| ![C9 Fixed](./ArtSource/Overworld_448x320_Layer1_Base/Unity_Layer1_Shots/UNITY_C09_WestRiver_RoundedCorners.png) | ![C10 Fixed](./ArtSource/Overworld_448x320_Layer1_Base/Unity_Layer1_Shots/UNITY_C10_SouthRiver_RoundedCorners.png) |
 
 ---
 
