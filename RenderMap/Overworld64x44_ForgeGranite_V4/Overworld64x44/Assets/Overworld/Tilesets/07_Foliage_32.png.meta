@@ -1,0 +1,7806 @@
+fileFormatVersion: 2
+guid: c812af24ef045047a082804781ef5c6d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3754916785579120759
+    second: 07_Foliage_r06c55
+  - first:
+      213: -2939731951076614551
+    second: 07_Foliage_r06c56
+  - first:
+      213: 8589577303733786246
+    second: 07_Foliage_r07c53
+  - first:
+      213: -290555070988660435
+    second: 07_Foliage_r07c54
+  - first:
+      213: 5225331489559764030
+    second: 07_Foliage_r07c55
+  - first:
+      213: 5231393642201043056
+    second: 07_Foliage_r07c56
+  - first:
+      213: 8826728697633462221
+    second: 07_Foliage_r07c57
+  - first:
+      213: 9107751090331144729
+    second: 07_Foliage_r08c09
+  - first:
+      213: 7479434740968018654
+    second: 07_Foliage_r08c10
+  - first:
+      213: -4480538490125590635
+    second: 07_Foliage_r08c12
+  - first:
+      213: 9126148737696095854
+    second: 07_Foliage_r08c25
+  - first:
+      213: 1035093672743295070
+    second: 07_Foliage_r08c41
+  - first:
+      213: -3598088704490055236
+    second: 07_Foliage_r08c53
+  - first:
+      213: -4600911523800916743
+    second: 07_Foliage_r08c54
+  - first:
+      213: -8385544455775431178
+    second: 07_Foliage_r08c55
+  - first:
+      213: -4446023075414188627
+    second: 07_Foliage_r08c56
+  - first:
+      213: 4743143108731556534
+    second: 07_Foliage_r08c57
+  - first:
+      213: 4348319412513296887
+    second: 07_Foliage_r08c58
+  - first:
+      213: -4369925374549731650
+    second: 07_Foliage_r09c09
+  - first:
+      213: 1224987187028382880
+    second: 07_Foliage_r09c10
+  - first:
+      213: -876760989098877010
+    second: 07_Foliage_r09c11
+  - first:
+      213: -6239017746041053612
+    second: 07_Foliage_r09c12
+  - first:
+      213: -7878319409064092674
+    second: 07_Foliage_r09c13
+  - first:
+      213: -7404756813691200796
+    second: 07_Foliage_r09c23
+  - first:
+      213: 6156557688517123613
+    second: 07_Foliage_r09c24
+  - first:
+      213: 912866646394033290
+    second: 07_Foliage_r09c25
+  - first:
+      213: 5826364952556296009
+    second: 07_Foliage_r09c26
+  - first:
+      213: 7618024749068407198
+    second: 07_Foliage_r09c27
+  - first:
+      213: -6480712555260978866
+    second: 07_Foliage_r09c37
+  - first:
+      213: -545860919830556204
+    second: 07_Foliage_r09c38
+  - first:
+      213: 5521845994767539553
+    second: 07_Foliage_r09c39
+  - first:
+      213: -2387972503397248685
+    second: 07_Foliage_r09c40
+  - first:
+      213: 2974189808757789485
+    second: 07_Foliage_r09c41
+  - first:
+      213: -1011319239214277770
+    second: 07_Foliage_r09c42
+  - first:
+      213: -880467698639546732
+    second: 07_Foliage_r09c53
+  - first:
+      213: 5737650420213634260
+    second: 07_Foliage_r09c55
+  - first:
+      213: -1895718906589521426
+    second: 07_Foliage_r09c56
+  - first:
+      213: 1647478351228984863
+    second: 07_Foliage_r09c57
+  - first:
+      213: -1928494243690753157
+    second: 07_Foliage_r10c09
+  - first:
+      213: -6616314569186322865
+    second: 07_Foliage_r10c10
+  - first:
+      213: -1705973659874012423
+    second: 07_Foliage_r10c11
+  - first:
+      213: -4035069192782786474
+    second: 07_Foliage_r10c12
+  - first:
+      213: 2838517675294941158
+    second: 07_Foliage_r10c24
+  - first:
+      213: -1860705399384222426
+    second: 07_Foliage_r10c25
+  - first:
+      213: -5927157015938375824
+    second: 07_Foliage_r10c26
+  - first:
+      213: -1804155778219879514
+    second: 07_Foliage_r10c27
+  - first:
+      213: -5557620249864413203
+    second: 07_Foliage_r10c37
+  - first:
+      213: 1821899740359580800
+    second: 07_Foliage_r10c38
+  - first:
+      213: -3506425077938499414
+    second: 07_Foliage_r10c39
+  - first:
+      213: 6842348002426183247
+    second: 07_Foliage_r10c40
+  - first:
+      213: -326762064076188917
+    second: 07_Foliage_r10c41
+  - first:
+      213: -3031570172722193094
+    second: 07_Foliage_r10c42
+  - first:
+      213: -3711858243533581737
+    second: 07_Foliage_r10c56
+  - first:
+      213: -3532001569980260649
+    second: 07_Foliage_r11c11
+  - first:
+      213: 8790020917589203814
+    second: 07_Foliage_r11c12
+  - first:
+      213: -3971297805368667563
+    second: 07_Foliage_r11c24
+  - first:
+      213: -5769525522481065959
+    second: 07_Foliage_r11c25
+  - first:
+      213: -2244197309203131906
+    second: 07_Foliage_r11c26
+  - first:
+      213: 3902345014975157094
+    second: 07_Foliage_r11c35
+  - first:
+      213: 5502642323940203611
+    second: 07_Foliage_r11c39
+  - first:
+      213: 6229418355769039269
+    second: 07_Foliage_r11c40
+  - first:
+      213: 4850906254868765519
+    second: 07_Foliage_r11c41
+  - first:
+      213: 7395693336421227045
+    second: 07_Foliage_r12c13
+  - first:
+      213: 2230490668257727641
+    second: 07_Foliage_r12c23
+  - first:
+      213: 5285258065552036397
+    second: 07_Foliage_r12c24
+  - first:
+      213: 395789774806472858
+    second: 07_Foliage_r12c25
+  - first:
+      213: -5950439394498158651
+    second: 07_Foliage_r12c26
+  - first:
+      213: -7019030396045337318
+    second: 07_Foliage_r12c27
+  - first:
+      213: -5108257839229610784
+    second: 07_Foliage_r12c34
+  - first:
+      213: 4063936564774132461
+    second: 07_Foliage_r12c35
+  - first:
+      213: 139809035245147841
+    second: 07_Foliage_r12c40
+  - first:
+      213: 2188188201071826470
+    second: 07_Foliage_r13c20
+  - first:
+      213: 8068653182235203216
+    second: 07_Foliage_r13c21
+  - first:
+      213: 4604837551924074115
+    second: 07_Foliage_r14c18
+  - first:
+      213: -8723126651076127224
+    second: 07_Foliage_r14c19
+  - first:
+      213: 3749247338372945836
+    second: 07_Foliage_r14c22
+  - first:
+      213: -1050831692185641124
+    second: 07_Foliage_r14c23
+  - first:
+      213: 2436127969795070242
+    second: 07_Foliage_r14c25
+  - first:
+      213: -5423229848264355011
+    second: 07_Foliage_r15c18
+  - first:
+      213: 789415741467221011
+    second: 07_Foliage_r15c19
+  - first:
+      213: -2636512948202418056
+    second: 07_Foliage_r15c21
+  - first:
+      213: -4741782874136227387
+    second: 07_Foliage_r15c22
+  - first:
+      213: 1242685042361194230
+    second: 07_Foliage_r16c20
+  - first:
+      213: 5135333608672940647
+    second: 07_Foliage_r16c21
+  - first:
+      213: -1939407345381384702
+    second: 07_Foliage_r16c22
+  - first:
+      213: -176471254015322044
+    second: 07_Foliage_r17c08
+  - first:
+      213: 4083402834944483154
+    second: 07_Foliage_r17c20
+  - first:
+      213: -4215829737316786521
+    second: 07_Foliage_r17c21
+  - first:
+      213: 233665548361356916
+    second: 07_Foliage_r17c22
+  - first:
+      213: -8200841816605499660
+    second: 07_Foliage_r17c49
+  - first:
+      213: -2812465647529863864
+    second: 07_Foliage_r18c09
+  - first:
+      213: -8272171807944911725
+    second: 07_Foliage_r18c10
+  - first:
+      213: 4446583148842407540
+    second: 07_Foliage_r18c32
+  - first:
+      213: 1791917592733703761
+    second: 07_Foliage_r18c33
+  - first:
+      213: 3926767579410421315
+    second: 07_Foliage_r18c34
+  - first:
+      213: 1002734642693362797
+    second: 07_Foliage_r18c46
+  - first:
+      213: 2001646353899934432
+    second: 07_Foliage_r18c47
+  - first:
+      213: -6607878918641854362
+    second: 07_Foliage_r18c48
+  - first:
+      213: 6268284039756864346
+    second: 07_Foliage_r18c50
+  - first:
+      213: 2043075161370939495
+    second: 07_Foliage_r19c07
+  - first:
+      213: 873733966466472747
+    second: 07_Foliage_r19c08
+  - first:
+      213: -2567477588973693188
+    second: 07_Foliage_r19c09
+  - first:
+      213: -2819201500061541309
+    second: 07_Foliage_r19c10
+  - first:
+      213: -7316564308831938391
+    second: 07_Foliage_r19c31
+  - first:
+      213: 2410986011033753421
+    second: 07_Foliage_r19c32
+  - first:
+      213: 9107659155185097375
+    second: 07_Foliage_r19c33
+  - first:
+      213: -7181259680682650486
+    second: 07_Foliage_r19c34
+  - first:
+      213: 54894422019366116
+    second: 07_Foliage_r19c35
+  - first:
+      213: 6678281059161757770
+    second: 07_Foliage_r19c46
+  - first:
+      213: 9083968282337171991
+    second: 07_Foliage_r19c47
+  - first:
+      213: -2307988353343597432
+    second: 07_Foliage_r19c48
+  - first:
+      213: -6023162855655319950
+    second: 07_Foliage_r19c50
+  - first:
+      213: 6055389096703644991
+    second: 07_Foliage_r19c51
+  - first:
+      213: 896255110398562518
+    second: 07_Foliage_r20c06
+  - first:
+      213: 5780643394998721197
+    second: 07_Foliage_r20c07
+  - first:
+      213: -4839117978965418934
+    second: 07_Foliage_r20c08
+  - first:
+      213: 5871260402860251139
+    second: 07_Foliage_r20c09
+  - first:
+      213: -1219601551286772977
+    second: 07_Foliage_r20c10
+  - first:
+      213: -3099279479837535290
+    second: 07_Foliage_r20c12
+  - first:
+      213: 2051289079907178926
+    second: 07_Foliage_r20c30
+  - first:
+      213: 8684239669726762855
+    second: 07_Foliage_r20c31
+  - first:
+      213: 4893430175267969518
+    second: 07_Foliage_r20c32
+  - first:
+      213: 5769964803529791628
+    second: 07_Foliage_r20c33
+  - first:
+      213: -2640721101909238576
+    second: 07_Foliage_r20c34
+  - first:
+      213: 6275944757678208
+    second: 07_Foliage_r20c46
+  - first:
+      213: -2147748074234096765
+    second: 07_Foliage_r20c47
+  - first:
+      213: 4791898785919819248
+    second: 07_Foliage_r20c48
+  - first:
+      213: -6173768967231022496
+    second: 07_Foliage_r20c50
+  - first:
+      213: -8492906268989239272
+    second: 07_Foliage_r21c06
+  - first:
+      213: 2095779559840503760
+    second: 07_Foliage_r21c07
+  - first:
+      213: 1730985008163672406
+    second: 07_Foliage_r21c08
+  - first:
+      213: -5699582796409970899
+    second: 07_Foliage_r21c09
+  - first:
+      213: 6772637983199682290
+    second: 07_Foliage_r21c10
+  - first:
+      213: 1416753785506650294
+    second: 07_Foliage_r21c12
+  - first:
+      213: 4841336271625214598
+    second: 07_Foliage_r21c32
+  - first:
+      213: 1571130586815484438
+    second: 07_Foliage_r21c33
+  - first:
+      213: 9112345443314324815
+    second: 07_Foliage_r21c34
+  - first:
+      213: -5033901340120359241
+    second: 07_Foliage_r21c42
+  - first:
+      213: 2346325066555088194
+    second: 07_Foliage_r21c43
+  - first:
+      213: -6212134097976796407
+    second: 07_Foliage_r21c44
+  - first:
+      213: -1955299521647257228
+    second: 07_Foliage_r21c47
+  - first:
+      213: -7911025768493067136
+    second: 07_Foliage_r21c48
+  - first:
+      213: 2925250751098148149
+    second: 07_Foliage_r22c07
+  - first:
+      213: 260758481906720128
+    second: 07_Foliage_r22c08
+  - first:
+      213: -5901290865156270327
+    second: 07_Foliage_r22c09
+  - first:
+      213: 5588214208576116959
+    second: 07_Foliage_r22c10
+  - first:
+      213: 8276584235206072416
+    second: 07_Foliage_r22c11
+  - first:
+      213: 3275875035047614399
+    second: 07_Foliage_r22c41
+  - first:
+      213: 5001954085421536195
+    second: 07_Foliage_r22c42
+  - first:
+      213: 4415118176864459306
+    second: 07_Foliage_r22c43
+  - first:
+      213: -1631330801894402818
+    second: 07_Foliage_r22c44
+  - first:
+      213: -3714779523200229557
+    second: 07_Foliage_r22c45
+  - first:
+      213: -1661199144727389452
+    second: 07_Foliage_r22c46
+  - first:
+      213: -7194468668059788012
+    second: 07_Foliage_r22c47
+  - first:
+      213: -9223040545331063544
+    second: 07_Foliage_r23c06
+  - first:
+      213: 6911030744701165339
+    second: 07_Foliage_r23c07
+  - first:
+      213: -3033093256556946250
+    second: 07_Foliage_r23c08
+  - first:
+      213: 7558811634324036996
+    second: 07_Foliage_r23c09
+  - first:
+      213: -6445976509543918715
+    second: 07_Foliage_r23c10
+  - first:
+      213: -4125214109993182955
+    second: 07_Foliage_r23c41
+  - first:
+      213: 6636860305435154313
+    second: 07_Foliage_r23c42
+  - first:
+      213: 652640537066953114
+    second: 07_Foliage_r23c43
+  - first:
+      213: -5408143715672695358
+    second: 07_Foliage_r23c44
+  - first:
+      213: -2095789552893206743
+    second: 07_Foliage_r23c61
+  - first:
+      213: -2507240007197499549
+    second: 07_Foliage_r23c62
+  - first:
+      213: 1872005648715570232
+    second: 07_Foliage_r24c08
+  - first:
+      213: 8119235492072019660
+    second: 07_Foliage_r24c21
+  - first:
+      213: -2914351280182700099
+    second: 07_Foliage_r24c22
+  - first:
+      213: -8044433241152399325
+    second: 07_Foliage_r24c23
+  - first:
+      213: -5167938351427987405
+    second: 07_Foliage_r24c35
+  - first:
+      213: 6939565946101391218
+    second: 07_Foliage_r24c43
+  - first:
+      213: 980223215445824213
+    second: 07_Foliage_r24c60
+  - first:
+      213: -4235065968405094802
+    second: 07_Foliage_r24c61
+  - first:
+      213: -5187808572147346049
+    second: 07_Foliage_r24c62
+  - first:
+      213: 5416657313192562814
+    second: 07_Foliage_r25c21
+  - first:
+      213: -1188159237423604875
+    second: 07_Foliage_r25c22
+  - first:
+      213: 2354759721900593847
+    second: 07_Foliage_r25c23
+  - first:
+      213: -3469385084041996194
+    second: 07_Foliage_r25c34
+  - first:
+      213: 2089208783697565889
+    second: 07_Foliage_r25c35
+  - first:
+      213: 4865396178865642897
+    second: 07_Foliage_r25c36
+  - first:
+      213: -3762558995639281274
+    second: 07_Foliage_r25c37
+  - first:
+      213: -4389319654498741420
+    second: 07_Foliage_r25c58
+  - first:
+      213: -4845082306300584756
+    second: 07_Foliage_r25c59
+  - first:
+      213: -117908685763159310
+    second: 07_Foliage_r25c60
+  - first:
+      213: 5745133233866956508
+    second: 07_Foliage_r25c61
+  - first:
+      213: -8292671554097623031
+    second: 07_Foliage_r25c62
+  - first:
+      213: -8508770301667420212
+    second: 07_Foliage_r25c63
+  - first:
+      213: 5184001339208851067
+    second: 07_Foliage_r26c34
+  - first:
+      213: -1387385071312217588
+    second: 07_Foliage_r26c36
+  - first:
+      213: 774774756468151020
+    second: 07_Foliage_r26c58
+  - first:
+      213: 886109947190990180
+    second: 07_Foliage_r26c59
+  - first:
+      213: -4310832081381138888
+    second: 07_Foliage_r26c60
+  - first:
+      213: -2989771766645303276
+    second: 07_Foliage_r26c61
+  - first:
+      213: 6789066855925371969
+    second: 07_Foliage_r26c62
+  - first:
+      213: 1517997689416865251
+    second: 07_Foliage_r27c14
+  - first:
+      213: 5210905203136353406
+    second: 07_Foliage_r27c24
+  - first:
+      213: 6402497035157528539
+    second: 07_Foliage_r27c25
+  - first:
+      213: 4831465209877453817
+    second: 07_Foliage_r27c26
+  - first:
+      213: 3559718707455743147
+    second: 07_Foliage_r27c27
+  - first:
+      213: 1631635699941922180
+    second: 07_Foliage_r27c35
+  - first:
+      213: -1498818985350966196
+    second: 07_Foliage_r27c36
+  - first:
+      213: 6143378426686234087
+    second: 07_Foliage_r27c61
+  - first:
+      213: -6030761497453768389
+    second: 07_Foliage_r28c12
+  - first:
+      213: -8716996703365473030
+    second: 07_Foliage_r28c13
+  - first:
+      213: 8291449826656279032
+    second: 07_Foliage_r28c14
+  - first:
+      213: 3109789867874738021
+    second: 07_Foliage_r28c24
+  - first:
+      213: 259940415700816977
+    second: 07_Foliage_r28c25
+  - first:
+      213: -7267883146569819229
+    second: 07_Foliage_r28c26
+  - first:
+      213: -9134932670144423981
+    second: 07_Foliage_r28c35
+  - first:
+      213: 6006202580626397279
+    second: 07_Foliage_r29c10
+  - first:
+      213: -3496210367268300956
+    second: 07_Foliage_r29c11
+  - first:
+      213: -1708674944134719570
+    second: 07_Foliage_r29c12
+  - first:
+      213: -7298452253079676085
+    second: 07_Foliage_r29c13
+  - first:
+      213: -3627136527901962128
+    second: 07_Foliage_r29c14
+  - first:
+      213: 8655684787191110972
+    second: 07_Foliage_r29c25
+  - first:
+      213: 6935543450427150608
+    second: 07_Foliage_r29c26
+  - first:
+      213: 2335691484255508312
+    second: 07_Foliage_r30c09
+  - first:
+      213: 8945878508204874976
+    second: 07_Foliage_r30c10
+  - first:
+      213: -4897022328430174683
+    second: 07_Foliage_r30c11
+  - first:
+      213: -5831949338866918793
+    second: 07_Foliage_r30c12
+  - first:
+      213: 1997725242576556572
+    second: 07_Foliage_r30c13
+  - first:
+      213: -2283636281165983737
+    second: 07_Foliage_r30c14
+  - first:
+      213: 2857286319844253230
+    second: 07_Foliage_r30c15
+  - first:
+      213: -5443670966211618564
+    second: 07_Foliage_r30c18
+  - first:
+      213: 1011760762987109836
+    second: 07_Foliage_r31c13
+  - first:
+      213: -4727906856964630186
+    second: 07_Foliage_r31c14
+  - first:
+      213: 7812211654386864699
+    second: 07_Foliage_r31c15
+  - first:
+      213: 2274457498279694661
+    second: 07_Foliage_r31c16
+  - first:
+      213: 4955036523670232611
+    second: 07_Foliage_r31c18
+  - first:
+      213: 269528301794254637
+    second: 07_Foliage_r31c22
+  - first:
+      213: 7302634518065664173
+    second: 07_Foliage_r31c23
+  - first:
+      213: -7501680353672865637
+    second: 07_Foliage_r31c24
+  - first:
+      213: 944164123931728883
+    second: 07_Foliage_r32c15
+  - first:
+      213: 6952371431509415048
+    second: 07_Foliage_r32c16
+  - first:
+      213: 3755255240469274182
+    second: 07_Foliage_r32c19
+  - first:
+      213: 8951900828113261843
+    second: 07_Foliage_r32c21
+  - first:
+      213: 7692430078473884305
+    second: 07_Foliage_r32c22
+  - first:
+      213: -3580114345360925758
+    second: 07_Foliage_r32c23
+  - first:
+      213: 977461517015601214
+    second: 07_Foliage_r32c24
+  - first:
+      213: -7667829539407831933
+    second: 07_Foliage_r32c25
+  - first:
+      213: 4292876417838112533
+    second: 07_Foliage_r32c39
+  - first:
+      213: -4496313305151349122
+    second: 07_Foliage_r32c40
+  - first:
+      213: -2447766393078590792
+    second: 07_Foliage_r33c14
+  - first:
+      213: 2623113631650173037
+    second: 07_Foliage_r33c15
+  - first:
+      213: -3983087267942803587
+    second: 07_Foliage_r33c18
+  - first:
+      213: 3929492664734013441
+    second: 07_Foliage_r33c20
+  - first:
+      213: 7008690171376589415
+    second: 07_Foliage_r33c22
+  - first:
+      213: -401253052145050698
+    second: 07_Foliage_r33c23
+  - first:
+      213: -5519266743213269355
+    second: 07_Foliage_r33c24
+  - first:
+      213: 1124595809242470823
+    second: 07_Foliage_r33c25
+  - first:
+      213: 586464305102543159
+    second: 07_Foliage_r33c37
+  - first:
+      213: 264308104271321132
+    second: 07_Foliage_r33c38
+  - first:
+      213: -2715168855945158988
+    second: 07_Foliage_r33c39
+  - first:
+      213: -6403964016154485127
+    second: 07_Foliage_r33c40
+  - first:
+      213: -3476823767237765656
+    second: 07_Foliage_r33c41
+  - first:
+      213: -308364943924505134
+    second: 07_Foliage_r34c17
+  - first:
+      213: 6541128678147120448
+    second: 07_Foliage_r34c23
+  - first:
+      213: 6570704103996546359
+    second: 07_Foliage_r34c25
+  - first:
+      213: -5569997264847613352
+    second: 07_Foliage_r34c37
+  - first:
+      213: -2483912048006966237
+    second: 07_Foliage_r34c38
+  - first:
+      213: 6755661895702174753
+    second: 07_Foliage_r34c39
+  - first:
+      213: 8457277046675166495
+    second: 07_Foliage_r34c40
+  - first:
+      213: -1920451397977352975
+    second: 07_Foliage_r34c41
+  - first:
+      213: -1757566649399025804
+    second: 07_Foliage_r35c31
+  - first:
+      213: -3287264609328998046
+    second: 07_Foliage_r35c32
+  - first:
+      213: -4357930945501506620
+    second: 07_Foliage_r35c36
+  - first:
+      213: -1100836955819518630
+    second: 07_Foliage_r35c37
+  - first:
+      213: 1423326493305167663
+    second: 07_Foliage_r35c38
+  - first:
+      213: -1883210039753942120
+    second: 07_Foliage_r35c39
+  - first:
+      213: -5164485758032392170
+    second: 07_Foliage_r35c40
+  - first:
+      213: 8984308249893951842
+    second: 07_Foliage_r35c47
+  - first:
+      213: -3809618470738701725
+    second: 07_Foliage_r35c49
+  - first:
+      213: -8097503688858511096
+    second: 07_Foliage_r36c31
+  - first:
+      213: 6886549019062196707
+    second: 07_Foliage_r36c32
+  - first:
+      213: -2987693127878551000
+    second: 07_Foliage_r36c37
+  - first:
+      213: 1768053359960937478
+    second: 07_Foliage_r36c38
+  - first:
+      213: -4204969462058821494
+    second: 07_Foliage_r36c39
+  - first:
+      213: 1699025382018865378
+    second: 07_Foliage_r36c40
+  - first:
+      213: -3455619257620078717
+    second: 07_Foliage_r36c41
+  - first:
+      213: -5799133277489506178
+    second: 07_Foliage_r36c46
+  - first:
+      213: 7737289584667613626
+    second: 07_Foliage_r36c47
+  - first:
+      213: -5576947584251569455
+    second: 07_Foliage_r36c48
+  - first:
+      213: -7134820284029185201
+    second: 07_Foliage_r36c49
+  - first:
+      213: -3892240900207390104
+    second: 07_Foliage_r37c32
+  - first:
+      213: 8361028515832353693
+    second: 07_Foliage_r37c45
+  - first:
+      213: 1886473973884343142
+    second: 07_Foliage_r37c46
+  - first:
+      213: -3355654820333726503
+    second: 07_Foliage_r37c47
+  - first:
+      213: 4671611813867967201
+    second: 07_Foliage_r37c48
+  - first:
+      213: -2666626552274726181
+    second: 07_Foliage_r37c49
+  - first:
+      213: 7693411385634610666
+    second: 07_Foliage_r37c50
+  - first:
+      213: -8545273864419582314
+    second: 07_Foliage_r37c51
+  - first:
+      213: -8031262955932920439
+    second: 07_Foliage_r38c44
+  - first:
+      213: -8180429507209898309
+    second: 07_Foliage_r38c45
+  - first:
+      213: -1094066046197803779
+    second: 07_Foliage_r38c46
+  - first:
+      213: 1337594160628128258
+    second: 07_Foliage_r38c47
+  - first:
+      213: 3943042021672247120
+    second: 07_Foliage_r38c48
+  - first:
+      213: -7710649353394364772
+    second: 07_Foliage_r38c49
+  - first:
+      213: 4210264111660487689
+    second: 07_Foliage_r38c50
+  - first:
+      213: -7410011095245564680
+    second: 07_Foliage_r38c51
+  - first:
+      213: 8621827383949154625
+    second: 07_Foliage_r39c45
+  - first:
+      213: 495331000010037562
+    second: 07_Foliage_r39c46
+  - first:
+      213: -5286323013027866993
+    second: 07_Foliage_r39c47
+  - first:
+      213: 3664985212763069817
+    second: 07_Foliage_r39c48
+  - first:
+      213: -4380208109460106285
+    second: 07_Foliage_r39c49
+  - first:
+      213: -3695204259567804457
+    second: 07_Foliage_r39c50
+  - first:
+      213: 8696122712403300859
+    second: 07_Foliage_r40c46
+  - first:
+      213: -4863669524410639795
+    second: 07_Foliage_r40c47
+  - first:
+      213: -3231601658055143105
+    second: 07_Foliage_r40c48
+  - first:
+      213: -5770402655343324720
+    second: 07_Foliage_r41c47
+  - first:
+      213: -747562701317121629
+    second: 07_Foliage_r41c48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  streamingMipmaps: 0
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 07_Foliage_r06c55
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 341c24ec0d9858779cd3cb5a7de647bc
+      internalID: 3754916785579120759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r06c56
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d733f95da9365e6993bb25dc7ac59b97
+      internalID: -2939731951076614551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r07c53
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77344f0c57cf5686aacf4cc4fd661649
+      internalID: 8589577303733786246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r07c54
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbf7bdb3ce08512d866fbd0de893ec86
+      internalID: -290555070988660435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r07c55
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48841b4e04df5c3ebeeef9af93e003e7
+      internalID: 5225331489559764030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r07c56
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4899a4cceba15070882fc245e551fb21
+      internalID: 5231393642201043056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r07c57
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a7ed6fc073057cda1a4b138bf260330
+      internalID: 8826728697633462221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r08c09
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e653b5c99dd52199eee353f396d3efb
+      internalID: 9107751090331144729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r08c10
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67cc4a44e81d52de943ca284de6faaf8
+      internalID: 7479434740968018654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r08c12
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1d1edfb6d995f95bcf16c9411827d3d
+      internalID: -4480538490125590635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r08c25
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ea697ecadc15e6e891fe6819f72fa2a
+      internalID: 9126148737696095854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r08c41
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e5d6436111e585e9e1f903d643a3ab0
+      internalID: 1035093672743295070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r08c53
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce110563028659bc9ed448c0f32a33c7
+      internalID: -3598088704490055236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r08c54
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c026475884d85cf999c4dfe06320aab8
+      internalID: -4600911523800916743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r08c55
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ba08fbef94255f68686043484ae35b0
+      internalID: -8385544455775431178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r08c56
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c24c8d91a6bf5dadab9d07abc8d5e30e
+      internalID: -4446023075414188627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r08c57
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41d30786f2c952b68da812a1a067db90
+      internalID: 4743143108731556534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r08c58
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c585577a0ca51f798e2320ec91c0972
+      internalID: 4348319412513296887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r09c09
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c35ae80652ff56beba6f3404aee234a0
+      internalID: -4369925374549731650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r09c10
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1100075b393b54a0a873f09c7af5b4e9
+      internalID: 1224987187028382880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r09c11
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3d51e8693d75faea3ea6b5a912f9061
+      internalID: -876760989098877010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r09c12
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a96a8e6a6bdd5e54aa66ac7402598eb6
+      internalID: -6239017746041053612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r09c13
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92aa963d13ab5bfea2e607f17fa4c3b5
+      internalID: -7878319409064092674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r09c23
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 993d04e8f7c85ae487dbdbf1be40dfd6
+      internalID: -7404756813691200796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r09c24
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55707c994f435e1d89c93d6d1c2f2955
+      internalID: 6156557688517123613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r09c25
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cab2760d99e548a9c9028a01df41c14
+      internalID: 912866646394033290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r09c26
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50db680e10e75749bd6a128bb6854a07
+      internalID: 5826364952556296009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r09c27
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69b8a925b25b519ea62a2f31dc941bcc
+      internalID: 7618024749068407198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r09c37
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a60fe2446c41594e86b10ff563a8fe26
+      internalID: -6480712555260978866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r09c38
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f86cb662b0bb51d4b4e21fabd0498acb
+      internalID: -545860919830556204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r09c39
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ca189ad1e885d61b562aa12fe751273
+      internalID: 5521845994767539553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r09c40
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dedc37a9019b5153aee04ec8e6c2127e
+      internalID: -2387972503397248685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r09c41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 294671df8598532d92f9171b98075ff9
+      internalID: 2974189808757789485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r09c42
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1f71282981d5b76b3442b769b96dfa6
+      internalID: -1011319239214277770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r09c53
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3c7f34b0262569493bd0bddd8ba2079
+      internalID: -880467698639546732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r09c55
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fa03aa8663454d4bd45f4ab5630e941
+      internalID: 5737650420213634260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r09c56
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5b10db2cabd59eeb845de53cd2e7d34
+      internalID: -1895718906589521426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r09c57
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16dd04d4ec265e1f80cff96e0950dc86
+      internalID: 1647478351228984863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r10c09
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e53c9cb3f56d537ba13dcf69a85b3fb8
+      internalID: -1928494243690753157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r10c10
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a42e20f43d68564fb139fcb64d054160
+      internalID: -6616314569186322865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r10c11
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e85329feb70952f98e9c22381a573978
+      internalID: -1705973659874012423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r10c12
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8008df2a80f5056a91971f31c4628e0
+      internalID: -4035069192782786474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r10c24
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 276470c95c9f5fe698a5e4ca07805200
+      internalID: 2838517675294941158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r10c25
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e62d724c360d5526b7a3d900cd91da65
+      internalID: -1860705399384222426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r10c26
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adbe8218f1075f7092f4c67b6419f474
+      internalID: -5927157015938375824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r10c27
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6f659e0e7bc53a6aa0fe1de7b10ab0d
+      internalID: -1804155778219879514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r10c37
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2df5dd40a505fedb8968e40cb14a4e7
+      internalID: -5557620249864413203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r10c38
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1948b02938825c8083a31b1b38e7ed93
+      internalID: 1821899740359580800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r10c39
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf56acf82df450aaadca26a0163e26ac
+      internalID: -3506425077938499414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r10c40
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ef4e74182375e4f82ba5d57188171a6
+      internalID: 6842348002426183247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r10c41
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb771ba24caa530ba2dad9691f461a8d
+      internalID: -326762064076188917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r10c42
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5edb2fd67395d3aab5b71e04ac2685e
+      internalID: -3031570172722193094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r10c56
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc7cd49801935257a58c9a3e7e717a3f
+      internalID: -3711858243533581737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r11c11
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cefbcf4913345ed78c03f0fe3f18dd09
+      internalID: -3532001569980260649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r11c12
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79fc6d73f9285b66b83b298d2919ec9d
+      internalID: 8790020917589203814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r11c24
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8e31dafd5b652558108f9a85f2686a6
+      internalID: -3971297805368667563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r11c25
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afee871b05f75019b70000f8f821b817
+      internalID: -5769525522481065959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r11c26
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0db0270030f51fe92e4a1db2ae71f7a
+      internalID: -2244197309203131906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r11c35
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3627ea1d989c536681af3e514be0cddf
+      internalID: 3902345014975157094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r11c39
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c5d500a147c5c5b9c1114565e269e82
+      internalID: 5502642323940203611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r11c40
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 567356fd5ce959a582a6d67692537077
+      internalID: 6229418355769039269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r11c41
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4351e189a02c5b4f923dc2e835882bfb
+      internalID: 4850906254868765519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r12c13
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66a2c7e7c91c5a259e58b40e09e81af0
+      internalID: 7395693336421227045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r12c23
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ef44b71f4535499a5f84a8f4046cfdb
+      internalID: 2230490668257727641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r12c24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49590235477f522daa1ff5834706b97e
+      internalID: 5285258065552036397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r12c25
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 057e20b40512589ab4b5514429b3f7ec
+      internalID: 395789774806472858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r12c26
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad6bcae5c1725fc59a05155749bfd44a
+      internalID: -5950439394498158651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r12c27
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e97650b100c5d1a88a043225826812b
+      internalID: -7019030396045337318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r12c34
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b91bd28f579d54e0b6dbcce0b44270ff
+      internalID: -5108257839229610784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r12c35
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 386600c625155aed8f80eda2c49beccf
+      internalID: 4063936564774132461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r12c40
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01f0b393aa2d56c1a8e0ebedc35ce6e3
+      internalID: 139809035245147841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r13c20
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e5e01934a96562697bccf1089f3affd
+      internalID: 2188188201071826470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r13c21
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ff99d51d6f45690bce6dcbc2d93a561
+      internalID: 8068653182235203216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r14c18
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fe7ab5b22d056838fbe2e83da4c68eb
+      internalID: 4604837551924074115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r14c19
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86f13a8727dd5608a8a11b529f8b97c5
+      internalID: -8723126651076127224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r14c22
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3408009702cc57ac844f07f307ca43c3
+      internalID: 3749247338372945836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r14c23
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f16ab224bc8d5f5c95b82481b91cc996
+      internalID: -1050831692185641124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r14c25
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21cedd7b3b0759229c15d17509fb2328
+      internalID: 2436127969795070242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r15c18
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4bcd12fbee8533d971689b1f93f32f9
+      internalID: -5423229848264355011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r15c19
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0af4916f32415c13bf5f4b7554537d4e
+      internalID: 789415741467221011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r15c21
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db69397144ad5078a02e1a5f40446e69
+      internalID: -2636512948202418056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r15c22
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be31cd99591451c59b85cb9b9461503b
+      internalID: -4741782874136227387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r16c20
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 113ee77645a156f6898fa976807b9467
+      internalID: 1242685042361194230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r16c21
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47445eb57c135267b83d80e464783367
+      internalID: 5135333608672940647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r16c22
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e515d74b77c25e028ad46724b93b046b
+      internalID: -1939407345381384702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r17c08
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd8d0c5457595844a19205f059bf2497
+      internalID: -176471254015322044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r17c20
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38ab293e5bb05f52b942f93c9850ad08
+      internalID: 4083402834944483154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r17c21
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c57e5d30b9b45ea7b74827a298cbd2fe
+      internalID: -4215829737316786521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r17c22
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 033e25940653567495e8a299181b5c4f
+      internalID: 233665548361356916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r17c49
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e30c1d1560f5ef49e5c8ccd091bf837
+      internalID: -8200841816605499660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r18c09
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8f81d6507fe55488a10c93eb4527590
+      internalID: -2812465647529863864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r18c10
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d3357918a71549388a7a8c165d0496a
+      internalID: -8272171807944911725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r18c32
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3db56fd09afd56748449da5dabb131ca
+      internalID: 4446583148842407540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r18c33
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18de2b8e7daa5e518255462fa00d433f
+      internalID: 1791917592733703761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r18c34
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 367eae4efe47564399ae01ae2bf907db
+      internalID: 3926767579410421315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r18c46
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dea6dd845b7546da7c9ade04302eb1d
+      internalID: 1002734642693362797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r18c47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bc746c0f22952e099417b9f589905b1
+      internalID: 2001646353899934432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r18c48
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a44c19222f8f586682d7c42f363bc72f
+      internalID: -6607878918641854362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r18c50
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56fd6b1f94f55b5aac21b4d89abaeeb2
+      internalID: 6268284039756864346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r19c07
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c5a7608daf05067a618bb080642fb03
+      internalID: 2043075161370939495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r19c08
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c202069cb6d5b2b844cbc3fbbf1fdfb
+      internalID: 873733966466472747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r19c09
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc5e7cbc647256fca16f6e2fe14482db
+      internalID: -2567477588973693188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r19c10
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8e02f2c26955c43bf35204f70547a0b
+      internalID: -2819201500061541309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r19c31
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a765786a3c558a9883d8ad72b486466
+      internalID: -7316564308831938391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r19c32
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21758b00ca1a574d929871da1a873d17
+      internalID: 2410986011033753421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r19c33
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e64e7bf48245a9f87ad03f3a98c3239
+      internalID: 9107659155185097375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r19c34
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c570a5e4d13548aabf4be4b7ca42710
+      internalID: -7181259680682650486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r19c35
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00c3062f9c9d5ce4b6dc4695fa363628
+      internalID: 54894422019366116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r19c46
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cae053d818e584ab0db59b581536298
+      internalID: 6678281059161757770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r19c47
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e10bd061b9f5a17891dc8095e29eab2
+      internalID: 9083968282337171991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r19c48
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dff860d2253754889c820d93f465cae8
+      internalID: -2307988353343597432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r19c50
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac696d4b7c565672b2da2e2a9d461b15
+      internalID: -6023162855655319950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r19c51
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5409104cf5cb553fa61a284d366440a9
+      internalID: 6055389096703644991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r20c06
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c7023463b6f50d6bbb6f6bc07a5d6a0
+      internalID: 896255110398562518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r20c07
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5038f88a641b5aadbffb27a91e16c3ca
+      internalID: 5780643394998721197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r20c08
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcd7ffd63d8f5c4aa73a88d93023da49
+      internalID: -4839117978965418934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r20c09
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 517ae83aa84d58038005c8633b9d9dce
+      internalID: 5871260402860251139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r20c10
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef131ad9d0095b0f90f76e857e7d54e6
+      internalID: -1219601551286772977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r20c12
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4fd25bbd8a053c68c7fd29b580de1b0
+      internalID: -3099279479837535290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r20c30
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c77a48ccb8159ae8ad8631b86145789
+      internalID: 2051289079907178926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r20c31
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78849df7f26b5767a4058f49c0cb4bc4
+      internalID: 8684239669726762855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r20c32
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43e8f4d1620659eebc2a63c9ded29dab
+      internalID: 4893430175267969518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r20c33
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5013086b10e6588cb3196903df0cacee
+      internalID: 5769964803529791628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r20c34
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db5a462621d25cd094e2b06299e1d50a
+      internalID: -2640721101909238576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r20c46
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00164bf041e95080bfdad9608b215884
+      internalID: 6275944757678208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r20c47
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e231aa81783f5383ba25027fc845858f
+      internalID: -2147748074234096765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r20c48
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42803e8ea6605df09c9fcd0fb2620e49
+      internalID: 4791898785919819248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r20c50
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa525dd596dd5a6091c3a7d225f4dfe2
+      internalID: -6173768967231022496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r21c06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a2322bee63550188f2ee589741ff9ec
+      internalID: -8492906268989239272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r21c07
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d15b467dfd157d0aebda3d9cbf654b6
+      internalID: 2095779559840503760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r21c08
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1805b1b19b1f5156a222acb6967e23ad
+      internalID: 1730985008163672406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r21c09
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0e703a4f40e5f2d819e1fd6e0d59fc1
+      internalID: -5699582796409970899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r21c10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dfd3e5cdcef5ef2a2711711a16cc710
+      internalID: 6772637983199682290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r21c12
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13a9520fc75058b6b504b7a9532c6606
+      internalID: 1416753785506650294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r21c32
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 432fe1b0446f5a8698c96b0a2c9ec9f8
+      internalID: 4841336271625214598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r21c33
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15cdc6f1cae35216b81fe72a87a0737b
+      internalID: 1571130586815484438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r21c34
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e758de6c366554f93510018ab067748
+      internalID: 9112345443314324815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r21c42
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba23fd66e3c35eb7aa815fa277a92e87
+      internalID: -5033901340120359241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r21c43
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 208fd237779c5d42974e7d7f2e3c80c6
+      internalID: 2346325066555088194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r21c44
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9ca10f381005b099e2c7522f4601b2a
+      internalID: -6212134097976796407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r21c47
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4dd6171d6b95974b4312381fa4837c8
+      internalID: -1955299521647257228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r21c48
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 923663fa5c0254808f67409906011874
+      internalID: -7911025768493067136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r22c07
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2898940f3a265535b3ea59a873dbe9cb
+      internalID: 2925250751098148149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r22c08
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 039e66752e385d80b5f49b3fcc21923a
+      internalID: 260758481906720128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r22c09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae1a67397a1a57098e51d50fe6139cd2
+      internalID: -5901290865156270327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r22c10
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d8d53370ef858dfa437771815e54607
+      internalID: 5588214208576116959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r22c11
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72dc5582bd0e586096bad4ad2f1a7a98
+      internalID: 8276584235206072416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r22c41
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d763efcf09557bfaf7fa11f41a0129a
+      internalID: 3275875035047614399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r22c42
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 456a82bd3c5d53c3bc7c6cab2dc6800b
+      internalID: 5001954085421536195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r22c43
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d45a696ed605a2a994ae5f08b8bd4d5
+      internalID: 4415118176864459306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r22c44
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e95c594761ee54fe8c24961b21fae3e6
+      internalID: -1631330801894402818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r22c45
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc7273b494c15f4bb1ffce64d43e12e8
+      internalID: -3714779523200229557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r22c46
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8f23c2de5575af4bf517de549ab8f74
+      internalID: -1661199144727389452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r22c47
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c281cdd449e5d14b08e7ea8907e16bc
+      internalID: -7194468668059788012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r23c06
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80012d7d62845508bf927ec007b12cd9
+      internalID: -9223040545331063544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r23c07
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fe8e9d899b75f1ba26299d64be0f9d8
+      internalID: 6911030744701165339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r23c08
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5e849c0d04a5cb6889f115090a49440
+      internalID: -3033093256556946250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r23c09
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68e64b2213f95d84ba9467d00ed7e6f3
+      internalID: 7558811634324036996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r23c10
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a68b4a844e1f5385935137b64a1e7f80
+      internalID: -6445976509543918715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r23c41
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6c04b9f8f6d59159a016ff3a3b4a788
+      internalID: -4125214109993182955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r23c42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c1add48c15a5789b798fcbd47434360
+      internalID: 6636860305435154313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r23c43
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 090ea51c51e5599abaafcac1cb5e3fa3
+      internalID: 652640537066953114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r23c44
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4f269f1b5115dc280de19da0e9ba889
+      internalID: -5408143715672695358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r23c61
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2ea42816fd35f2981f4712b80d33962
+      internalID: -2095789552893206743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r23c62
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd347e7f54585f63bbc7d1247ab8db4f
+      internalID: -2507240007197499549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r24c08
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19fab3381d375c3890a3d4601c938087
+      internalID: 1872005648715570232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r24c21
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70ad51a998b256cc9005643358cc255e
+      internalID: 8119235492072019660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r24c22
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d78e24f39a0157bdba5e47955e19575d
+      internalID: -2914351280182700099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r24c23
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 905c6e96a1c45823aee2f7286100884a
+      internalID: -8044433241152399325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r24c35
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b847cb734604583390ed4cb309b59312
+      internalID: -5167938351427987405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r24c43
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 604e4a75e8c55f72bc7357d625bc06fb
+      internalID: 6939565946101391218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r24c60
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d9a73d22d3d52d59266075c204fa4af
+      internalID: 980223215445824213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r24c61
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c53a05f0a8de5e6e976290952f47cef0
+      internalID: -4235065968405094802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r24c62
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8013396fe6e557f8a0d7cd0bfd973d1
+      internalID: -5187808572147346049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r25c21
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b2bd520aedd507e89e0a228bdcfe270
+      internalID: 5416657313192562814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r25c22
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef82cf77fcc45b75a9a190a8be615310
+      internalID: -1188159237423604875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r25c23
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20adc97db34852b7b340e784053a4e0a
+      internalID: 2354759721900593847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r25c34
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfda44a5cca3585e82557f97fd88cf8e
+      internalID: -3469385084041996194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r25c35
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cfe5c51d5eb58c1bf5df2fcac1f5a21
+      internalID: 2089208783697565889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r25c36
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43855c0bf4d45d918ff5442f248d7911
+      internalID: 4865396178865642897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r25c37
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbc8b487427859868905e6ef78cdef41
+      internalID: -3762558995639281274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r25c58
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3160107a3f6535485709dde98e066ec
+      internalID: -4389319654498741420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r25c59
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcc2cf50116c5cccad46656fd43e316e
+      internalID: -4845082306300584756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r25c60
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe5d1aaccd275af2aaca3e663cd82e2f
+      internalID: -117908685763159310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r25c61
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fbad03cb7ee5edcaee931b0ef557874
+      internalID: 5745133233866956508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r25c62
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cea832873065009b883974d0b8ae749
+      internalID: -8292671554097623031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r25c63
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89eac67df5b857ccb653079f4e749d11
+      internalID: -8508770301667420212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r26c34
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47f145c082b15e7b8d1b7dc17e9112c5
+      internalID: 5184001339208851067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r26c36
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecbf04a0d9c15a0c9303a8f0230ca05d
+      internalID: -1387385071312217588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r26c58
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ac08d893c3952ec9d33fcdc35038900
+      internalID: 774774756468151020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r26c59
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c4c184d5a4255648b9d576214b1eec5
+      internalID: 886109947190990180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r26c60
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c42cd90fceeb5e389779ac343fde43ad
+      internalID: -4310832081381138888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r26c61
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d682326b319d58148ae1904fa644286e
+      internalID: -2989771766645303276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r26c62
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e379c55dfcf5441a4b220c16656d48a
+      internalID: 6789066855925371969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r27c14
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 151102db178e55e384cc0f4ae1421f6c
+      internalID: 1517997689416865251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r27c24
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4850daac772d547e91d4113e14e4a323
+      internalID: 5210905203136353406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r27c25
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58da3d21b00e5fdb953cdd10a122b0d3
+      internalID: 6402497035157528539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r27c26
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 430cd0029b675bf99b2a304b4987e837
+      internalID: 4831465209877453817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r27c27
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3166a94de23654aba8c21f0a5c624e6f
+      internalID: 3559718707455743147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r27c35
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16a4bc0639e2558487f1f8610db57e4f
+      internalID: 1631635699941922180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r27c36
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb332012eb8b544c8c65faa33bf33b13
+      internalID: -1498818985350966196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r27c61
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5541aa214b6e5de7833f0032544b5a90
+      internalID: 6143378426686234087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r28c12
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac4e6e5ed32a513b8f8249a8ec278f07
+      internalID: -6030761497453768389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r28c13
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 870701aed3a65cfab2c5fbe9fec82ab5
+      internalID: -8716996703365473030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r28c14
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 731125aff6d259f89779e4ce78877947
+      internalID: 8291449826656279032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r28c24
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b28316890c85f65ac46b63ef4a1e6d3
+      internalID: 3109789867874738021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r28c25
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 039b7e6e4c9d54518a48996423578b76
+      internalID: 259940415700816977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r28c26
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b234ac8fba85ba3bfdbef72d273cb37
+      internalID: -7267883146569819229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r28c35
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 813a3322acee57d3b8109bcdcb800408
+      internalID: -9134932670144423981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r29c10
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 535a516cc345585f93320fb6152d1524
+      internalID: 6006202580626397279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r29c11
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf7af731d6ef5764a3bcf2fbdc357110
+      internalID: -3496210367268300956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r29c12
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8499130f63d57aebb6d678cd5559cff
+      internalID: -1708674944134719570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r29c13
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ab6b0583d095b4b95963f1feb5dabf2
+      internalID: -7298452253079676085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r29c14
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cda9d28b968f5070954b5039c0cffe9c
+      internalID: -3627136527901962128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r29c25
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 781f2b7444475d3ca8694d78272221f7
+      internalID: 8655684787191110972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r29c26
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60400005a6ff51109aafbb9a03002b8c
+      internalID: 6935543450427150608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r30c09
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 206a0b07a7f45758a8f7186e7e9caff9
+      internalID: 2335691484255508312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r30c10
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c26251b1d5a5ce08eb7a1a09bc34cac
+      internalID: 8945878508204874976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r30c11
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc0a482348c35e25a6cf4d87be9b70e5
+      internalID: -4897022328430174683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r30c12
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af10c0f9acc35a7793395ec2f232b5a9
+      internalID: -5831949338866918793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r30c13
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bb95886129b521c924aa68ef2fd8721
+      internalID: 1997725242576556572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r30c14
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e04ee4e6c8e850078311158271bb3ee9
+      internalID: -2283636281165983737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r30c15
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27a71ec4f3e65e2ea25b8f07891fb990
+      internalID: 2857286319844253230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r30c18
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b474321918d958fcb700bf408ccb4161
+      internalID: -5443670966211618564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r31c13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e0a7f0dab865dccbd1c862bdbc10aa3
+      internalID: 1011760762987109836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r31c14
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be6319c35b7d59568b78a819129d7bab
+      internalID: -4727906856964630186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r31c15
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c6a8d1bd9e5523bbf243419e3d7c317
+      internalID: 7812211654386864699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r31c16
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f907f0b49af514588c6183afeef2b6b
+      internalID: 2274457498279694661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r31c18
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44c3d37722735e23ae46e18f7f2d36f2
+      internalID: 4955036523670232611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r31c22
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03bd8e8ffd5c5f2d94a8c9fddfe63903
+      internalID: 269528301794254637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r31c23
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65582b6735cf50adbe33f452e45fe8fd
+      internalID: 7302634518065664173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r31c24
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97e4ad76c4cd589b853decc0bc7315da
+      internalID: -7501680353672865637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r32c15
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d1a5844b09e5bf3aa6fe0024520c987
+      internalID: 944164123931728883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r32c16
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 607bc8fb51b15488970a53788f66347c
+      internalID: 6952371431509415048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r32c19
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 341d58beb9185e46b879474740b34f41
+      internalID: 3755255240469274182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r32c21
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c3b8a5fbc375513acdfd2da1027e7a0
+      internalID: 8951900828113261843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r32c22
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ac100666ef75291a08fadc9f0dabe02
+      internalID: 7692430078473884305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r32c23
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce50e0f89d7b5bc2bf0e3d1a4f3ff14e
+      internalID: -3580114345360925758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r32c24
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d90a4122754503e8d5502e7278af888
+      internalID: 977461517015601214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r32c25
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 959665a8e9595c83a8fb2910d2dad734
+      internalID: -7667829539407831933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r32c39
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b935c5b7de45f15953c9e0b15d9201d
+      internalID: 4292876417838112533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r32c40
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c199e2df17975e7e9385fec2d278addd
+      internalID: -4496313305151349122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r33c14
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de07c96f2f6952b884cb6bb895f04e06
+      internalID: -2447766393078590792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r33c15
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24672bf33bfe506db5382839f01091c1
+      internalID: 2623113631650173037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r33c18
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8b93b3bace3577d801a450c98015ec4
+      internalID: -3983087267942803587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r33c20
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36885cc25cf9580180848b2b80c222c2
+      internalID: 3929492664734013441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r33c22
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6143de93c5ac5a67b74902db5cb78cb0
+      internalID: 7008690171376589415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r33c23
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa6e767999da5bb6b70e5dd089e1af6b
+      internalID: -401253052145050698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r33c24
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b367a023ae255e959a171ada023991a2
+      internalID: -5519266743213269355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r33c25
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f9b5dee1dca59a7a817676fdb68bf07
+      internalID: 1124595809242470823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r33c37
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08238a2da3155937a0e31e4c757ac6db
+      internalID: 586464305102543159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r33c38
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03ab02d20a59582c9277806165957e91
+      internalID: 264308104271321132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r33c39
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da51c84fa42f5eb496578016bf6ee64d
+      internalID: -2715168855945158988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r33c40
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7208ca82eba5e79a0bc1d73e6aa58c1
+      internalID: -6403964016154485127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r33c41
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfbfd734672855e892f527a281f2e231
+      internalID: -3476823767237765656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r34c17
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbb877b7a03255d29d4bedbac85c47e8
+      internalID: -308364943924505134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r34c23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ac6c1e05b145d40880b763c48ef38fb
+      internalID: 6541128678147120448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r34c25
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b2fd491caea5d37b90d742a6f99de30
+      internalID: 6570704103996546359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r34c37
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2b364ffacdc525882c5b756b48ca487
+      internalID: -5569997264847613352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r34c38
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd875f27153b5423ac41ba99fda567ca
+      internalID: -2483912048006966237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r34c39
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dc0eeb37bf85c218cea94a376feb56b
+      internalID: 6755661895702174753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r34c40
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 755e48aa5623551f896d89edddeccab2
+      internalID: 8457277046675166495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r34c41
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5592fa0e72854f1a96d768c2f296e62
+      internalID: -1920451397977352975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r35c31
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e79bde71c17f5f74af54546a48abc696
+      internalID: -1757566649399025804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r35c32
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2614a41263b59629c10136f819804d7
+      internalID: -3287264609328998046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r35c36
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c38584e4f5b353c489ac6b3247ee4d3b
+      internalID: -4357930945501506620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r35c37
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0b90a9f04c1555a8823d1c04dfb4a0b
+      internalID: -1100836955819518630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r35c38
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13c0abe790db5f2f82109af6b23472bb
+      internalID: 1423326493305167663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r35c39
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5dd7e724f045b9888e532c2f5df6608
+      internalID: -1883210039753942120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r35c40
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8540f90d0ea5016ac9f1cea6c0ee175
+      internalID: -5164485758032392170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r35c47
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7caeacc09b8a59628a4f43f3bab8ce8d
+      internalID: 8984308249893951842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r35c49
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb21842f61da526380e860a14d188667
+      internalID: -3809618470738701725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r36c31
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f9fe34c222c590890b1f8e5f90694ad
+      internalID: -8097503688858511096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r36c32
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f91efd8a98459e38cf7e28ef1bf73fa
+      internalID: 6886549019062196707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r36c37
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d68994edfeec5a28b6f9d7621c1c84e4
+      internalID: -2987693127878551000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r36c38
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18896329d0685406b99b8c3d74aadd16
+      internalID: 1768053359960937478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r36c39
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5a4f28d9a9e588abc0611b43cc98912
+      internalID: -4204969462058821494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r36c40
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17942695479b58e2ab21029b8a7934ee
+      internalID: 1699025382018865378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r36c41
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d00b2c98068e5f83947ad0ea93726c09
+      internalID: -3455619257620078717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r36c46
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af8557025e17587eb99f94fd35a9cacc
+      internalID: -5799133277489506178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r36c47
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b605fe2227159babf078ebbf768526b
+      internalID: 7737289584667613626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r36c48
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b29ab3b855b65ad1b46123ef33c4deaf
+      internalID: -5576947584251569455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r36c49
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cfc06c0ea30534fb34ab11e2fb9db01
+      internalID: -7134820284029185201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r37c32
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9fbfb85f2e45268aeb5a658b4f4b2b3
+      internalID: -3892240900207390104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r37c45
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74085722f319539dbacbca520374d3d5
+      internalID: 8361028515832353693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r37c46
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a2e1a159365536689f6c0cf353809e4
+      internalID: 1886473973884343142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r37c47
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d16e51b84d2e54d99bfef6c332fdc05f
+      internalID: -3355654820333726503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r37c48
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40d4e631861e52e19da50c1c03c7dafd
+      internalID: 4671611813867967201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r37c49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dafe3d47730a52dba1077cfb7166efc2
+      internalID: -2666626552274726181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r37c50
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ac47ce4cfb25dea9071927d35dbd279
+      internalID: 7693411385634610666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r37c51
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 896916b1f2d75e96960ebe5587eac0cc
+      internalID: -8545273864419582314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r38c44
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 908b38e49ddd5589a8422afefb5d10ce
+      internalID: -8031262955932920439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r38c45
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e7946b478a156bb8a0f270393e42924
+      internalID: -8180429507209898309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r38c46
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0d118ba439054fd8aacb0b4338f3bac
+      internalID: -1094066046197803779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r38c47
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 129016cd5de05a028efe18c0b3df280d
+      internalID: 1337594160628128258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r38c48
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36b87fd3dc365f50a9fa4f8bcfbdadd8
+      internalID: 3943042021672247120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r38c49
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94fe45440f555e9c9fcbe3c3ab3ea2aa
+      internalID: -7710649353394364772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r38c50
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a6ddce71219540982dc5be17a99e1f0
+      internalID: 4210264111660487689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r38c51
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 992a5a2b362f54f8bf2befdece82c243
+      internalID: -7410011095245564680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r39c45
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77a6e25347065941a33069f7a87a201e
+      internalID: 8621827383949154625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r39c46
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06dfc4eb8dd6593a9e6608632d6b395b
+      internalID: 495331000010037562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r39c47
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6a3353a5080568faef47c5c17f27d48
+      internalID: -5286323013027866993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r39c48
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32dca4a211cd5d79842031491b012434
+      internalID: 3664985212763069817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r39c49
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3365fee895853d38be4b74dbe2feff2
+      internalID: -4380208109460106285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r39c50
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccb7ff4dcff35fd7bff75ff3d5efb577
+      internalID: -3695204259567804457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r40c46
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78aed5886c0151fbafa462691652a875
+      internalID: 8696122712403300859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r40c47
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc80c6561c9c5a4d8439e8d2fcff0b67
+      internalID: -4863669524410639795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r40c48
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3270b69ec0f513fa8e6683ef78dd11f
+      internalID: -3231601658055143105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r41c47
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afeb695b9d4a51d08b2c520a252ed507
+      internalID: -5770402655343324720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_Foliage_r41c48
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5a01faf14a959a3a5908435ebb00215
+      internalID: -747562701317121629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: e36a331b304c5570b0bad50f4891dedc
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      07_Foliage_r06c55: 3754916785579120759
+      07_Foliage_r06c56: -2939731951076614551
+      07_Foliage_r07c53: 8589577303733786246
+      07_Foliage_r07c54: -290555070988660435
+      07_Foliage_r07c55: 5225331489559764030
+      07_Foliage_r07c56: 5231393642201043056
+      07_Foliage_r07c57: 8826728697633462221
+      07_Foliage_r08c09: 9107751090331144729
+      07_Foliage_r08c10: 7479434740968018654
+      07_Foliage_r08c12: -4480538490125590635
+      07_Foliage_r08c25: 9126148737696095854
+      07_Foliage_r08c41: 1035093672743295070
+      07_Foliage_r08c53: -3598088704490055236
+      07_Foliage_r08c54: -4600911523800916743
+      07_Foliage_r08c55: -8385544455775431178
+      07_Foliage_r08c56: -4446023075414188627
+      07_Foliage_r08c57: 4743143108731556534
+      07_Foliage_r08c58: 4348319412513296887
+      07_Foliage_r09c09: -4369925374549731650
+      07_Foliage_r09c10: 1224987187028382880
+      07_Foliage_r09c11: -876760989098877010
+      07_Foliage_r09c12: -6239017746041053612
+      07_Foliage_r09c13: -7878319409064092674
+      07_Foliage_r09c23: -7404756813691200796
+      07_Foliage_r09c24: 6156557688517123613
+      07_Foliage_r09c25: 912866646394033290
+      07_Foliage_r09c26: 5826364952556296009
+      07_Foliage_r09c27: 7618024749068407198
+      07_Foliage_r09c37: -6480712555260978866
+      07_Foliage_r09c38: -545860919830556204
+      07_Foliage_r09c39: 5521845994767539553
+      07_Foliage_r09c40: -2387972503397248685
+      07_Foliage_r09c41: 2974189808757789485
+      07_Foliage_r09c42: -1011319239214277770
+      07_Foliage_r09c53: -880467698639546732
+      07_Foliage_r09c55: 5737650420213634260
+      07_Foliage_r09c56: -1895718906589521426
+      07_Foliage_r09c57: 1647478351228984863
+      07_Foliage_r10c09: -1928494243690753157
+      07_Foliage_r10c10: -6616314569186322865
+      07_Foliage_r10c11: -1705973659874012423
+      07_Foliage_r10c12: -4035069192782786474
+      07_Foliage_r10c24: 2838517675294941158
+      07_Foliage_r10c25: -1860705399384222426
+      07_Foliage_r10c26: -5927157015938375824
+      07_Foliage_r10c27: -1804155778219879514
+      07_Foliage_r10c37: -5557620249864413203
+      07_Foliage_r10c38: 1821899740359580800
+      07_Foliage_r10c39: -3506425077938499414
+      07_Foliage_r10c40: 6842348002426183247
+      07_Foliage_r10c41: -326762064076188917
+      07_Foliage_r10c42: -3031570172722193094
+      07_Foliage_r10c56: -3711858243533581737
+      07_Foliage_r11c11: -3532001569980260649
+      07_Foliage_r11c12: 8790020917589203814
+      07_Foliage_r11c24: -3971297805368667563
+      07_Foliage_r11c25: -5769525522481065959
+      07_Foliage_r11c26: -2244197309203131906
+      07_Foliage_r11c35: 3902345014975157094
+      07_Foliage_r11c39: 5502642323940203611
+      07_Foliage_r11c40: 6229418355769039269
+      07_Foliage_r11c41: 4850906254868765519
+      07_Foliage_r12c13: 7395693336421227045
+      07_Foliage_r12c23: 2230490668257727641
+      07_Foliage_r12c24: 5285258065552036397
+      07_Foliage_r12c25: 395789774806472858
+      07_Foliage_r12c26: -5950439394498158651
+      07_Foliage_r12c27: -7019030396045337318
+      07_Foliage_r12c34: -5108257839229610784
+      07_Foliage_r12c35: 4063936564774132461
+      07_Foliage_r12c40: 139809035245147841
+      07_Foliage_r13c20: 2188188201071826470
+      07_Foliage_r13c21: 8068653182235203216
+      07_Foliage_r14c18: 4604837551924074115
+      07_Foliage_r14c19: -8723126651076127224
+      07_Foliage_r14c22: 3749247338372945836
+      07_Foliage_r14c23: -1050831692185641124
+      07_Foliage_r14c25: 2436127969795070242
+      07_Foliage_r15c18: -5423229848264355011
+      07_Foliage_r15c19: 789415741467221011
+      07_Foliage_r15c21: -2636512948202418056
+      07_Foliage_r15c22: -4741782874136227387
+      07_Foliage_r16c20: 1242685042361194230
+      07_Foliage_r16c21: 5135333608672940647
+      07_Foliage_r16c22: -1939407345381384702
+      07_Foliage_r17c08: -176471254015322044
+      07_Foliage_r17c20: 4083402834944483154
+      07_Foliage_r17c21: -4215829737316786521
+      07_Foliage_r17c22: 233665548361356916
+      07_Foliage_r17c49: -8200841816605499660
+      07_Foliage_r18c09: -2812465647529863864
+      07_Foliage_r18c10: -8272171807944911725
+      07_Foliage_r18c32: 4446583148842407540
+      07_Foliage_r18c33: 1791917592733703761
+      07_Foliage_r18c34: 3926767579410421315
+      07_Foliage_r18c46: 1002734642693362797
+      07_Foliage_r18c47: 2001646353899934432
+      07_Foliage_r18c48: -6607878918641854362
+      07_Foliage_r18c50: 6268284039756864346
+      07_Foliage_r19c07: 2043075161370939495
+      07_Foliage_r19c08: 873733966466472747
+      07_Foliage_r19c09: -2567477588973693188
+      07_Foliage_r19c10: -2819201500061541309
+      07_Foliage_r19c31: -7316564308831938391
+      07_Foliage_r19c32: 2410986011033753421
+      07_Foliage_r19c33: 9107659155185097375
+      07_Foliage_r19c34: -7181259680682650486
+      07_Foliage_r19c35: 54894422019366116
+      07_Foliage_r19c46: 6678281059161757770
+      07_Foliage_r19c47: 9083968282337171991
+      07_Foliage_r19c48: -2307988353343597432
+      07_Foliage_r19c50: -6023162855655319950
+      07_Foliage_r19c51: 6055389096703644991
+      07_Foliage_r20c06: 896255110398562518
+      07_Foliage_r20c07: 5780643394998721197
+      07_Foliage_r20c08: -4839117978965418934
+      07_Foliage_r20c09: 5871260402860251139
+      07_Foliage_r20c10: -1219601551286772977
+      07_Foliage_r20c12: -3099279479837535290
+      07_Foliage_r20c30: 2051289079907178926
+      07_Foliage_r20c31: 8684239669726762855
+      07_Foliage_r20c32: 4893430175267969518
+      07_Foliage_r20c33: 5769964803529791628
+      07_Foliage_r20c34: -2640721101909238576
+      07_Foliage_r20c46: 6275944757678208
+      07_Foliage_r20c47: -2147748074234096765
+      07_Foliage_r20c48: 4791898785919819248
+      07_Foliage_r20c50: -6173768967231022496
+      07_Foliage_r21c06: -8492906268989239272
+      07_Foliage_r21c07: 2095779559840503760
+      07_Foliage_r21c08: 1730985008163672406
+      07_Foliage_r21c09: -5699582796409970899
+      07_Foliage_r21c10: 6772637983199682290
+      07_Foliage_r21c12: 1416753785506650294
+      07_Foliage_r21c32: 4841336271625214598
+      07_Foliage_r21c33: 1571130586815484438
+      07_Foliage_r21c34: 9112345443314324815
+      07_Foliage_r21c42: -5033901340120359241
+      07_Foliage_r21c43: 2346325066555088194
+      07_Foliage_r21c44: -6212134097976796407
+      07_Foliage_r21c47: -1955299521647257228
+      07_Foliage_r21c48: -7911025768493067136
+      07_Foliage_r22c07: 2925250751098148149
+      07_Foliage_r22c08: 260758481906720128
+      07_Foliage_r22c09: -5901290865156270327
+      07_Foliage_r22c10: 5588214208576116959
+      07_Foliage_r22c11: 8276584235206072416
+      07_Foliage_r22c41: 3275875035047614399
+      07_Foliage_r22c42: 5001954085421536195
+      07_Foliage_r22c43: 4415118176864459306
+      07_Foliage_r22c44: -1631330801894402818
+      07_Foliage_r22c45: -3714779523200229557
+      07_Foliage_r22c46: -1661199144727389452
+      07_Foliage_r22c47: -7194468668059788012
+      07_Foliage_r23c06: -9223040545331063544
+      07_Foliage_r23c07: 6911030744701165339
+      07_Foliage_r23c08: -3033093256556946250
+      07_Foliage_r23c09: 7558811634324036996
+      07_Foliage_r23c10: -6445976509543918715
+      07_Foliage_r23c41: -4125214109993182955
+      07_Foliage_r23c42: 6636860305435154313
+      07_Foliage_r23c43: 652640537066953114
+      07_Foliage_r23c44: -5408143715672695358
+      07_Foliage_r23c61: -2095789552893206743
+      07_Foliage_r23c62: -2507240007197499549
+      07_Foliage_r24c08: 1872005648715570232
+      07_Foliage_r24c21: 8119235492072019660
+      07_Foliage_r24c22: -2914351280182700099
+      07_Foliage_r24c23: -8044433241152399325
+      07_Foliage_r24c35: -5167938351427987405
+      07_Foliage_r24c43: 6939565946101391218
+      07_Foliage_r24c60: 980223215445824213
+      07_Foliage_r24c61: -4235065968405094802
+      07_Foliage_r24c62: -5187808572147346049
+      07_Foliage_r25c21: 5416657313192562814
+      07_Foliage_r25c22: -1188159237423604875
+      07_Foliage_r25c23: 2354759721900593847
+      07_Foliage_r25c34: -3469385084041996194
+      07_Foliage_r25c35: 2089208783697565889
+      07_Foliage_r25c36: 4865396178865642897
+      07_Foliage_r25c37: -3762558995639281274
+      07_Foliage_r25c58: -4389319654498741420
+      07_Foliage_r25c59: -4845082306300584756
+      07_Foliage_r25c60: -117908685763159310
+      07_Foliage_r25c61: 5745133233866956508
+      07_Foliage_r25c62: -8292671554097623031
+      07_Foliage_r25c63: -8508770301667420212
+      07_Foliage_r26c34: 5184001339208851067
+      07_Foliage_r26c36: -1387385071312217588
+      07_Foliage_r26c58: 774774756468151020
+      07_Foliage_r26c59: 886109947190990180
+      07_Foliage_r26c60: -4310832081381138888
+      07_Foliage_r26c61: -2989771766645303276
+      07_Foliage_r26c62: 6789066855925371969
+      07_Foliage_r27c14: 1517997689416865251
+      07_Foliage_r27c24: 5210905203136353406
+      07_Foliage_r27c25: 6402497035157528539
+      07_Foliage_r27c26: 4831465209877453817
+      07_Foliage_r27c27: 3559718707455743147
+      07_Foliage_r27c35: 1631635699941922180
+      07_Foliage_r27c36: -1498818985350966196
+      07_Foliage_r27c61: 6143378426686234087
+      07_Foliage_r28c12: -6030761497453768389
+      07_Foliage_r28c13: -8716996703365473030
+      07_Foliage_r28c14: 8291449826656279032
+      07_Foliage_r28c24: 3109789867874738021
+      07_Foliage_r28c25: 259940415700816977
+      07_Foliage_r28c26: -7267883146569819229
+      07_Foliage_r28c35: -9134932670144423981
+      07_Foliage_r29c10: 6006202580626397279
+      07_Foliage_r29c11: -3496210367268300956
+      07_Foliage_r29c12: -1708674944134719570
+      07_Foliage_r29c13: -7298452253079676085
+      07_Foliage_r29c14: -3627136527901962128
+      07_Foliage_r29c25: 8655684787191110972
+      07_Foliage_r29c26: 6935543450427150608
+      07_Foliage_r30c09: 2335691484255508312
+      07_Foliage_r30c10: 8945878508204874976
+      07_Foliage_r30c11: -4897022328430174683
+      07_Foliage_r30c12: -5831949338866918793
+      07_Foliage_r30c13: 1997725242576556572
+      07_Foliage_r30c14: -2283636281165983737
+      07_Foliage_r30c15: 2857286319844253230
+      07_Foliage_r30c18: -5443670966211618564
+      07_Foliage_r31c13: 1011760762987109836
+      07_Foliage_r31c14: -4727906856964630186
+      07_Foliage_r31c15: 7812211654386864699
+      07_Foliage_r31c16: 2274457498279694661
+      07_Foliage_r31c18: 4955036523670232611
+      07_Foliage_r31c22: 269528301794254637
+      07_Foliage_r31c23: 7302634518065664173
+      07_Foliage_r31c24: -7501680353672865637
+      07_Foliage_r32c15: 944164123931728883
+      07_Foliage_r32c16: 6952371431509415048
+      07_Foliage_r32c19: 3755255240469274182
+      07_Foliage_r32c21: 8951900828113261843
+      07_Foliage_r32c22: 7692430078473884305
+      07_Foliage_r32c23: -3580114345360925758
+      07_Foliage_r32c24: 977461517015601214
+      07_Foliage_r32c25: -7667829539407831933
+      07_Foliage_r32c39: 4292876417838112533
+      07_Foliage_r32c40: -4496313305151349122
+      07_Foliage_r33c14: -2447766393078590792
+      07_Foliage_r33c15: 2623113631650173037
+      07_Foliage_r33c18: -3983087267942803587
+      07_Foliage_r33c20: 3929492664734013441
+      07_Foliage_r33c22: 7008690171376589415
+      07_Foliage_r33c23: -401253052145050698
+      07_Foliage_r33c24: -5519266743213269355
+      07_Foliage_r33c25: 1124595809242470823
+      07_Foliage_r33c37: 586464305102543159
+      07_Foliage_r33c38: 264308104271321132
+      07_Foliage_r33c39: -2715168855945158988
+      07_Foliage_r33c40: -6403964016154485127
+      07_Foliage_r33c41: -3476823767237765656
+      07_Foliage_r34c17: -308364943924505134
+      07_Foliage_r34c23: 6541128678147120448
+      07_Foliage_r34c25: 6570704103996546359
+      07_Foliage_r34c37: -5569997264847613352
+      07_Foliage_r34c38: -2483912048006966237
+      07_Foliage_r34c39: 6755661895702174753
+      07_Foliage_r34c40: 8457277046675166495
+      07_Foliage_r34c41: -1920451397977352975
+      07_Foliage_r35c31: -1757566649399025804
+      07_Foliage_r35c32: -3287264609328998046
+      07_Foliage_r35c36: -4357930945501506620
+      07_Foliage_r35c37: -1100836955819518630
+      07_Foliage_r35c38: 1423326493305167663
+      07_Foliage_r35c39: -1883210039753942120
+      07_Foliage_r35c40: -5164485758032392170
+      07_Foliage_r35c47: 8984308249893951842
+      07_Foliage_r35c49: -3809618470738701725
+      07_Foliage_r36c31: -8097503688858511096
+      07_Foliage_r36c32: 6886549019062196707
+      07_Foliage_r36c37: -2987693127878551000
+      07_Foliage_r36c38: 1768053359960937478
+      07_Foliage_r36c39: -4204969462058821494
+      07_Foliage_r36c40: 1699025382018865378
+      07_Foliage_r36c41: -3455619257620078717
+      07_Foliage_r36c46: -5799133277489506178
+      07_Foliage_r36c47: 7737289584667613626
+      07_Foliage_r36c48: -5576947584251569455
+      07_Foliage_r36c49: -7134820284029185201
+      07_Foliage_r37c32: -3892240900207390104
+      07_Foliage_r37c45: 8361028515832353693
+      07_Foliage_r37c46: 1886473973884343142
+      07_Foliage_r37c47: -3355654820333726503
+      07_Foliage_r37c48: 4671611813867967201
+      07_Foliage_r37c49: -2666626552274726181
+      07_Foliage_r37c50: 7693411385634610666
+      07_Foliage_r37c51: -8545273864419582314
+      07_Foliage_r38c44: -8031262955932920439
+      07_Foliage_r38c45: -8180429507209898309
+      07_Foliage_r38c46: -1094066046197803779
+      07_Foliage_r38c47: 1337594160628128258
+      07_Foliage_r38c48: 3943042021672247120
+      07_Foliage_r38c49: -7710649353394364772
+      07_Foliage_r38c50: 4210264111660487689
+      07_Foliage_r38c51: -7410011095245564680
+      07_Foliage_r39c45: 8621827383949154625
+      07_Foliage_r39c46: 495331000010037562
+      07_Foliage_r39c47: -5286323013027866993
+      07_Foliage_r39c48: 3664985212763069817
+      07_Foliage_r39c49: -4380208109460106285
+      07_Foliage_r39c50: -3695204259567804457
+      07_Foliage_r40c46: 8696122712403300859
+      07_Foliage_r40c47: -4863669524410639795
+      07_Foliage_r40c48: -3231601658055143105
+      07_Foliage_r41c47: -5770402655343324720
+      07_Foliage_r41c48: -747562701317121629
+  mipmapLimitGroupName:
+  userData:
+  assetBundleName:
+  assetBundleVariant:

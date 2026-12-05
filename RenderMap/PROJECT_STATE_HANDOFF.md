@@ -1,4 +1,9 @@
-# PROJECT STATE HANDOFF — RenderMap (Unity 6.6 Action-Farming RPG Co-op 8 Người)
+# PROJECT STATE HANDOFF — RenderMap (Unity 6.6 Action-Farming RPG Co-op)
+
+> [!IMPORTANT]
+> **CẬP NHẬT MỚI NHẤT (`2026-12-05` — `Overworld64x44` FORGE GRANITE V4 + BỘ BAKE CỎ FOOTHILL + BẢN VẼ `192×128` CO-OP 4 NGƯỜI):**
+> - **ĐỌC FILE NÀY ĐẦU TIÊN KHI TIẾP QUẢN PHẦN MAP:** **[`./Overworld64x44_ForgeGranite_V4/HANDOFF_QUY_CHUAN_MAP_UNITY_V4.md`](./Overworld64x44_ForgeGranite_V4/HANDOFF_QUY_CHUAN_MAP_UNITY_V4.md)**
+> - Chứa trọn bộ project Unity 6 `Overworld64x44` (đá sông Forge Granite V4 đạt **0 px rò cỏ–nước**, bo tròn mềm từng góc vịnh–mũi theo Ảnh 4, giữ 100% cỏ nắng `PainterlyGround`, `BladeField`, `WindGrass`, `RiverCurrent`, `MeadowDaylight`), bộ `Foothill_Grass_Bake_Tools`, quy chuẩn kỹ thuật 10 lớp Unity đầy đủ và bản vẽ `192×128` Co-op 4 người đã duyệt để mở rộng tiếp.
 
 > [!CAUTION]
 > **CẬP NHẬT MỚI NHẤT (`2026-12-01` — MAP ĐỒNG BẰNG `448×320 LAYER-1` UNITY 6 URP 2D ĐÃ FIX XONG CẢ 2 LỖI PLAYTEST!):**

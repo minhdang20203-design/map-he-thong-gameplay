@@ -5,7 +5,7 @@ Kho lưu trữ hợp nhất 2 mục độc lập, tách thư mục rõ ràng đ�
 | Mục | Thư mục riêng | File Handoff đọc đầu tiên | Trạng thái |
 |---|---|---|---|
 | **1. Hệ thống Chiến đấu & Gameplay (`RPGCore`)** | `Assets/RPGCore/` + `docs/` | **[`HANDOFF_SUMMARY.md`](./HANDOFF_SUMMARY.md)** | Giữ nguyên 100% (4 module C# & HLSL sạch) |
-| **2. Bản đồ Thế giới & Bộ Texture `32×32` (`RenderMap`)** | **[`RenderMap/`](./RenderMap/)** *(mục mới riêng biệt)* | **[`RenderMap/LAYER1_OVERWORLD_HANDOFF_AND_KNOWN_ISSUES.md`](./RenderMap/LAYER1_OVERWORLD_HANDOFF_AND_KNOWN_ISSUES.md)** *(mới nhất `2026-12-01`)* & [`RenderMap/PROJECT_STATE_HANDOFF.md`](./RenderMap/PROJECT_STATE_HANDOFF.md) | Đã render **Map Đồng Bằng `448×320` Layer-1** vào Unity 6 URP 2D + **đã fix xong cả 2 lỗi playtest** (`BUG_01` chunk preload & `BUG_02` bo tròn góc vách đá bờ sông) |
+| **2. Bản đồ Thế giới & Bộ Texture `32×32` (`RenderMap`)** | **[`RenderMap/`](./RenderMap/)** *(mục mới riêng biệt)* | **[`RenderMap/Overworld64x44_ForgeGranite_V4/HANDOFF_QUY_CHUAN_MAP_UNITY_V4.md`](./RenderMap/Overworld64x44_ForgeGranite_V4/HANDOFF_QUY_CHUAN_MAP_UNITY_V4.md)** *(MỚI NHẤT `2026-12-05` — ĐỌC ĐẦU TIÊN!)* · [`RenderMap/LAYER1_OVERWORLD_HANDOFF_AND_KNOWN_ISSUES.md`](./RenderMap/LAYER1_OVERWORLD_HANDOFF_AND_KNOWN_ISSUES.md) | ✅ Hoàn thiện **`Overworld64x44` Forge Granite V4** trong Unity 6 (`0 px` rò cỏ–nước, bo góc mềm vịnh–mũi chuẩn Ảnh 4) + bộ **`Foothill_Grass_Bake_Tools`** + bản vẽ **`192×128` Co-op 4 người** đã duyệt |
 
 > **Lưu ý quan trọng:** Repo này được thiết kế để đặt ở chế độ **Private**. Toàn bộ phần Map & Texture nằm gọn trong thư mục riêng **`RenderMap/`**, tách biệt hoàn toàn với **`Assets/RPGCore/`** và **`docs/`** của hệ thống chiến đấu/gameplay.
 

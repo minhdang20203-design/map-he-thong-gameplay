@@ -1,0 +1,781 @@
+fileFormatVersion: 2
+guid: ed8126fd27985dd790a43cc2dab7bf7f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9044187255630094112
+    second: 05_Bridges_r12c35
+  - first:
+      213: -3558739711740914650
+    second: 05_Bridges_r13c35
+  - first:
+      213: 1506814163866377654
+    second: 05_Bridges_r13c36
+  - first:
+      213: 3780923944404865085
+    second: 05_Bridges_r13c37
+  - first:
+      213: -584053434743824421
+    second: 05_Bridges_r13c38
+  - first:
+      213: -6321447672994834660
+    second: 05_Bridges_r13c39
+  - first:
+      213: 7051967988642632638
+    second: 05_Bridges_r13c40
+  - first:
+      213: 2881031933291746310
+    second: 05_Bridges_r13c42
+  - first:
+      213: 1990704988864991772
+    second: 05_Bridges_r14c35
+  - first:
+      213: 699523352043017284
+    second: 05_Bridges_r14c36
+  - first:
+      213: 1688256757825622989
+    second: 05_Bridges_r14c37
+  - first:
+      213: 8891072922483578426
+    second: 05_Bridges_r14c38
+  - first:
+      213: -516554171835130226
+    second: 05_Bridges_r14c39
+  - first:
+      213: -8035598129631506431
+    second: 05_Bridges_r14c40
+  - first:
+      213: 2208398339493288151
+    second: 05_Bridges_r14c42
+  - first:
+      213: 812284924397901133
+    second: 05_Bridges_r26c28
+  - first:
+      213: -2429537188244202539
+    second: 05_Bridges_r26c29
+  - first:
+      213: -7232148210487437238
+    second: 05_Bridges_r26c30
+  - first:
+      213: -5686526457113716102
+    second: 05_Bridges_r26c31
+  - first:
+      213: 2396958433469357888
+    second: 05_Bridges_r26c32
+  - first:
+      213: 3620074935786229952
+    second: 05_Bridges_r26c33
+  - first:
+      213: 4936610073459907327
+    second: 05_Bridges_r26c34
+  - first:
+      213: 6179689534585790318
+    second: 05_Bridges_r27c28
+  - first:
+      213: -2101424616103848295
+    second: 05_Bridges_r27c29
+  - first:
+      213: 2109014599395201408
+    second: 05_Bridges_r27c30
+  - first:
+      213: -6916777095703014717
+    second: 05_Bridges_r27c31
+  - first:
+      213: 8607655920503380497
+    second: 05_Bridges_r27c32
+  - first:
+      213: 4126694319830881724
+    second: 05_Bridges_r27c33
+  - first:
+      213: -8472336742804793691
+    second: 05_Bridges_r27c34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  streamingMipmaps: 0
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 05_Bridges_r12c35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d8368640df25f208af8d3ff1c8c8795
+      internalID: 9044187255630094112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r13c35
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce9cd116519b5426b9b5dc100606132d
+      internalID: -3558739711740914650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r13c36
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14e9477fa3c85db6b2dd2c2405390479
+      internalID: 1506814163866377654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r13c37
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34788a4b9505503d8537fc491e191a49
+      internalID: 3780923944404865085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r13c38
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7e5067edc3f5fdb805cb173e6dd1419
+      internalID: -584053434743824421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r13c39
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a845b4d578ec571cacc7dcc0dcc985f9
+      internalID: -6321447672994834660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r13c40
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61dd9f85d27853be9788125c306fde31
+      internalID: 7051967988642632638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r13c42
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27fb7b476a695406a7edcacc29cc195b
+      internalID: 2881031933291746310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r14c35
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ba067a3e1e5521cb521e9a5bc71af88
+      internalID: 1990704988864991772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r14c36
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09b534c84e9d544492c3e1fd33bc2e31
+      internalID: 699523352043017284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r14c37
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 176de49393d953cd966abc026341aa4e
+      internalID: 1688256757825622989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r14c38
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b636fb750ba563aa43c2b5a3edeb27c
+      internalID: 8891072922483578426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r14c39
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8d4d4b7b0855e8eb6c0187e5348f7b1
+      internalID: -516554171835130226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r14c40
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 907bd21355855001b64118c2523e6d48
+      internalID: -8035598129631506431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r14c42
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ea5ce96d40f58d7a349a85873118e31
+      internalID: 2208398339493288151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r26c28
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b45d0d5c724554d879879a542bacfe8
+      internalID: 812284924397901133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r26c29
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de488cccae1a5bd5b24b75a11e27d1a2
+      internalID: -2429537188244202539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r26c30
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ba23f8526eb584abfef7d613ed06e07
+      internalID: -7232148210487437238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r26c31
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1156650d5e05a7aab583d0e0a478632
+      internalID: -5686526457113716102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r26c32
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2143b4fee0515f40ab0e846c8478054e
+      internalID: 2396958433469357888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r26c33
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 323d16f95fd550c0a6c768b6f4d2d5b0
+      internalID: 3620074935786229952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r26c34
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44825cb4df315affb28166dde6ae4ec4
+      internalID: 4936610073459907327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r27c28
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55c2aae3eb2f5f6ea21535e0616be069
+      internalID: 6179689534585790318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r27c29
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2d63d720ade5699b703038a9e1079b0
+      internalID: -2101424616103848295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r27c30
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d44b99aa71051809406b3bd994d632b
+      internalID: 2109014599395201408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r27c31
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a002abe0cc1052c3b0278563b010c8c4
+      internalID: -6916777095703014717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r27c32
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7774897452645a11991b4d1afc8780b2
+      internalID: 8607655920503380497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r27c33
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3944f69ea62455bcbc2469a2eaf93d12
+      internalID: 4126694319830881724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Bridges_r27c34
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a6c369eeba156a5a2424838fc5b1930
+      internalID: -8472336742804793691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 580c737bcf6855b4abfe8d8be78a576d
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      05_Bridges_r12c35: 9044187255630094112
+      05_Bridges_r13c35: -3558739711740914650
+      05_Bridges_r13c36: 1506814163866377654
+      05_Bridges_r13c37: 3780923944404865085
+      05_Bridges_r13c38: -584053434743824421
+      05_Bridges_r13c39: -6321447672994834660
+      05_Bridges_r13c40: 7051967988642632638
+      05_Bridges_r13c42: 2881031933291746310
+      05_Bridges_r14c35: 1990704988864991772
+      05_Bridges_r14c36: 699523352043017284
+      05_Bridges_r14c37: 1688256757825622989
+      05_Bridges_r14c38: 8891072922483578426
+      05_Bridges_r14c39: -516554171835130226
+      05_Bridges_r14c40: -8035598129631506431
+      05_Bridges_r14c42: 2208398339493288151
+      05_Bridges_r26c28: 812284924397901133
+      05_Bridges_r26c29: -2429537188244202539
+      05_Bridges_r26c30: -7232148210487437238
+      05_Bridges_r26c31: -5686526457113716102
+      05_Bridges_r26c32: 2396958433469357888
+      05_Bridges_r26c33: 3620074935786229952
+      05_Bridges_r26c34: 4936610073459907327
+      05_Bridges_r27c28: 6179689534585790318
+      05_Bridges_r27c29: -2101424616103848295
+      05_Bridges_r27c30: 2109014599395201408
+      05_Bridges_r27c31: -6916777095703014717
+      05_Bridges_r27c32: 8607655920503380497
+      05_Bridges_r27c33: 4126694319830881724
+      05_Bridges_r27c34: -8472336742804793691
+  mipmapLimitGroupName:
+  userData:
+  assetBundleName:
+  assetBundleVariant:

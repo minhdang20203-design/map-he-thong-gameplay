@@ -1,0 +1,7881 @@
+fileFormatVersion: 2
+guid: b0a3d6a0d9ed581596edf4431e438e43
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1554005964553934242
+    second: 03_River_r01c29
+  - first:
+      213: -6273203392267986161
+    second: 03_River_r01c30
+  - first:
+      213: 4997004810801469409
+    second: 03_River_r01c31
+  - first:
+      213: 4847605240781036984
+    second: 03_River_r01c32
+  - first:
+      213: -5384895141510360726
+    second: 03_River_r01c33
+  - first:
+      213: 1255262798418630279
+    second: 03_River_r01c34
+  - first:
+      213: -7296756414568898674
+    second: 03_River_r02c29
+  - first:
+      213: -6892942993858273282
+    second: 03_River_r02c30
+  - first:
+      213: -3616406620863442105
+    second: 03_River_r02c31
+  - first:
+      213: 1591322546180480163
+    second: 03_River_r02c32
+  - first:
+      213: -8050449710399335295
+    second: 03_River_r02c33
+  - first:
+      213: 8124865868776038255
+    second: 03_River_r02c34
+  - first:
+      213: -4104090245604616831
+    second: 03_River_r03c29
+  - first:
+      213: -2340552701498404432
+    second: 03_River_r03c30
+  - first:
+      213: 7473185182852668503
+    second: 03_River_r03c31
+  - first:
+      213: 7442101939820846938
+    second: 03_River_r03c32
+  - first:
+      213: 1835324237766677176
+    second: 03_River_r03c33
+  - first:
+      213: -3472099082391365413
+    second: 03_River_r03c34
+  - first:
+      213: 8403174238495070072
+    second: 03_River_r04c29
+  - first:
+      213: 9086371324692616367
+    second: 03_River_r04c30
+  - first:
+      213: -794197548834008473
+    second: 03_River_r04c31
+  - first:
+      213: 1722117683135340352
+    second: 03_River_r04c32
+  - first:
+      213: 4787035124868079282
+    second: 03_River_r04c33
+  - first:
+      213: 5444065946925292160
+    second: 03_River_r04c34
+  - first:
+      213: 8329830878456405076
+    second: 03_River_r05c29
+  - first:
+      213: -4601850050309170452
+    second: 03_River_r05c30
+  - first:
+      213: -4255397757684458204
+    second: 03_River_r05c31
+  - first:
+      213: 4503200167923834044
+    second: 03_River_r05c32
+  - first:
+      213: -435561138256128299
+    second: 03_River_r05c33
+  - first:
+      213: -2470642541917613904
+    second: 03_River_r05c34
+  - first:
+      213: 6209852395944565173
+    second: 03_River_r06c29
+  - first:
+      213: 4809773647354091136
+    second: 03_River_r06c30
+  - first:
+      213: -8270923521540533813
+    second: 03_River_r06c31
+  - first:
+      213: 3367224549616474216
+    second: 03_River_r06c32
+  - first:
+      213: -8448066917372635960
+    second: 03_River_r06c33
+  - first:
+      213: 5638966404977548179
+    second: 03_River_r06c34
+  - first:
+      213: 4783862599533812466
+    second: 03_River_r06c35
+  - first:
+      213: -4691193402421063500
+    second: 03_River_r07c30
+  - first:
+      213: 5930876084367547389
+    second: 03_River_r07c31
+  - first:
+      213: 24787963535512427
+    second: 03_River_r07c32
+  - first:
+      213: -5147049000603789673
+    second: 03_River_r07c33
+  - first:
+      213: 5958897572661449697
+    second: 03_River_r07c34
+  - first:
+      213: 1638613863695275687
+    second: 03_River_r07c35
+  - first:
+      213: 3037866961374236796
+    second: 03_River_r08c31
+  - first:
+      213: 871045064338460784
+    second: 03_River_r08c32
+  - first:
+      213: -1269110583617760344
+    second: 03_River_r08c33
+  - first:
+      213: 380372219244007510
+    second: 03_River_r08c34
+  - first:
+      213: 7251234636451958839
+    second: 03_River_r08c35
+  - first:
+      213: -1672596869275692615
+    second: 03_River_r08c36
+  - first:
+      213: 3242335906646938351
+    second: 03_River_r09c32
+  - first:
+      213: -7284479899642537297
+    second: 03_River_r09c33
+  - first:
+      213: 8901011275300034522
+    second: 03_River_r09c34
+  - first:
+      213: -2924013064076241537
+    second: 03_River_r09c35
+  - first:
+      213: 7079323657837958961
+    second: 03_River_r09c36
+  - first:
+      213: -471065279110687853
+    second: 03_River_r09c37
+  - first:
+      213: -4843787882705039159
+    second: 03_River_r10c33
+  - first:
+      213: 2915678721636392885
+    second: 03_River_r10c34
+  - first:
+      213: 4092402565384393635
+    second: 03_River_r10c35
+  - first:
+      213: -4283860977170427303
+    second: 03_River_r10c36
+  - first:
+      213: -5033611600459506632
+    second: 03_River_r10c37
+  - first:
+      213: -8797920331728792201
+    second: 03_River_r10c38
+  - first:
+      213: -2032861196671427643
+    second: 03_River_r11c34
+  - first:
+      213: -1078149730204953154
+    second: 03_River_r11c35
+  - first:
+      213: -3128470553440921248
+    second: 03_River_r11c36
+  - first:
+      213: -61164217465218607
+    second: 03_River_r11c37
+  - first:
+      213: 5997654766909283203
+    second: 03_River_r11c38
+  - first:
+      213: 5270761966830637332
+    second: 03_River_r11c39
+  - first:
+      213: -8077200257656464475
+    second: 03_River_r12c35
+  - first:
+      213: -4647802695050175983
+    second: 03_River_r12c36
+  - first:
+      213: 8903256023187939307
+    second: 03_River_r12c37
+  - first:
+      213: -757247843276007266
+    second: 03_River_r12c38
+  - first:
+      213: 2556551974562586557
+    second: 03_River_r12c39
+  - first:
+      213: 7423549696892949332
+    second: 03_River_r12c40
+  - first:
+      213: -5798975777441161420
+    second: 03_River_r13c35
+  - first:
+      213: 6121666440821627019
+    second: 03_River_r13c36
+  - first:
+      213: -3228778027615103769
+    second: 03_River_r13c37
+  - first:
+      213: 7321124549405070142
+    second: 03_River_r13c38
+  - first:
+      213: -827928678291645167
+    second: 03_River_r13c39
+  - first:
+      213: 6772398107827199885
+    second: 03_River_r13c40
+  - first:
+      213: 6925621707075573267
+    second: 03_River_r13c41
+  - first:
+      213: 3887273229178198327
+    second: 03_River_r14c36
+  - first:
+      213: -1947170005965973136
+    second: 03_River_r14c37
+  - first:
+      213: -4450434073065595096
+    second: 03_River_r14c38
+  - first:
+      213: 7033493622407386046
+    second: 03_River_r14c39
+  - first:
+      213: 6615773201560785721
+    second: 03_River_r14c40
+  - first:
+      213: 226879542950714068
+    second: 03_River_r14c41
+  - first:
+      213: 6894161690384422880
+    second: 03_River_r14c42
+  - first:
+      213: -31690816888611931
+    second: 03_River_r15c36
+  - first:
+      213: 5815273979598884939
+    second: 03_River_r15c37
+  - first:
+      213: 4135007544489432992
+    second: 03_River_r15c38
+  - first:
+      213: -5549913389227223550
+    second: 03_River_r15c39
+  - first:
+      213: -6736189061683650857
+    second: 03_River_r15c40
+  - first:
+      213: 6140683592354519185
+    second: 03_River_r15c41
+  - first:
+      213: 5995602658832178933
+    second: 03_River_r15c42
+  - first:
+      213: -2343202906040280595
+    second: 03_River_r15c43
+  - first:
+      213: -6334542262669255748
+    second: 03_River_r16c36
+  - first:
+      213: 2210274516890309545
+    second: 03_River_r16c37
+  - first:
+      213: -284049238853527729
+    second: 03_River_r16c38
+  - first:
+      213: -2764240822313330898
+    second: 03_River_r16c39
+  - first:
+      213: 1738130418965896107
+    second: 03_River_r16c40
+  - first:
+      213: 9271591276728351
+    second: 03_River_r16c41
+  - first:
+      213: -7375066181887307268
+    second: 03_River_r16c42
+  - first:
+      213: -4533291780854951813
+    second: 03_River_r16c43
+  - first:
+      213: -1627764965485355193
+    second: 03_River_r17c36
+  - first:
+      213: 1256721956034467215
+    second: 03_River_r17c37
+  - first:
+      213: 9221124652843882697
+    second: 03_River_r17c38
+  - first:
+      213: 5813698019436158304
+    second: 03_River_r17c39
+  - first:
+      213: 3061783437394468081
+    second: 03_River_r17c40
+  - first:
+      213: 6377761387768927383
+    second: 03_River_r17c41
+  - first:
+      213: -7347883161989851373
+    second: 03_River_r17c42
+  - first:
+      213: -8886394019781323544
+    second: 03_River_r17c43
+  - first:
+      213: 3259192636116587213
+    second: 03_River_r18c35
+  - first:
+      213: -1339231909015300079
+    second: 03_River_r18c36
+  - first:
+      213: 2817934479064653065
+    second: 03_River_r18c37
+  - first:
+      213: 3504403825498084959
+    second: 03_River_r18c38
+  - first:
+      213: -70530470993374512
+    second: 03_River_r18c39
+  - first:
+      213: 4541188450930941931
+    second: 03_River_r18c40
+  - first:
+      213: 3558661805242079412
+    second: 03_River_r18c41
+  - first:
+      213: -6923403568770558155
+    second: 03_River_r18c42
+  - first:
+      213: 8752511600739243496
+    second: 03_River_r18c43
+  - first:
+      213: -9136438202078241702
+    second: 03_River_r19c35
+  - first:
+      213: -4712885904463670582
+    second: 03_River_r19c36
+  - first:
+      213: -3740210033439450153
+    second: 03_River_r19c37
+  - first:
+      213: 7154976898967232471
+    second: 03_River_r19c38
+  - first:
+      213: 2298180192567382419
+    second: 03_River_r19c39
+  - first:
+      213: 2640780037082144137
+    second: 03_River_r19c40
+  - first:
+      213: 3829635778495599576
+    second: 03_River_r19c41
+  - first:
+      213: 1009182383218775843
+    second: 03_River_r19c42
+  - first:
+      213: -626343514118335281
+    second: 03_River_r19c43
+  - first:
+      213: -7455709321569608275
+    second: 03_River_r20c34
+  - first:
+      213: 1490614522500241761
+    second: 03_River_r20c35
+  - first:
+      213: -5899829120917155211
+    second: 03_River_r20c36
+  - first:
+      213: -9151462912907783750
+    second: 03_River_r20c37
+  - first:
+      213: -6068025595117282648
+    second: 03_River_r20c38
+  - first:
+      213: 7241026578592061213
+    second: 03_River_r20c39
+  - first:
+      213: 8850812444835926112
+    second: 03_River_r20c40
+  - first:
+      213: -8966752993030940226
+    second: 03_River_r20c41
+  - first:
+      213: 8532984537289218536
+    second: 03_River_r20c42
+  - first:
+      213: -334488653701033353
+    second: 03_River_r20c43
+  - first:
+      213: 7144884783301679106
+    second: 03_River_r21c33
+  - first:
+      213: 3250083939609892562
+    second: 03_River_r21c34
+  - first:
+      213: -2752257583294361465
+    second: 03_River_r21c35
+  - first:
+      213: 786957598950119589
+    second: 03_River_r21c36
+  - first:
+      213: -2176750489484437104
+    second: 03_River_r21c37
+  - first:
+      213: 4833905305507487540
+    second: 03_River_r21c38
+  - first:
+      213: 8626045549867783132
+    second: 03_River_r21c39
+  - first:
+      213: 4457137375244540580
+    second: 03_River_r21c40
+  - first:
+      213: -2948215927985908692
+    second: 03_River_r21c41
+  - first:
+      213: 201048911711526814
+    second: 03_River_r21c42
+  - first:
+      213: 3308618004888772316
+    second: 03_River_r22c32
+  - first:
+      213: 4080675253365726709
+    second: 03_River_r22c33
+  - first:
+      213: -3977187067248158536
+    second: 03_River_r22c34
+  - first:
+      213: 982364024661104220
+    second: 03_River_r22c35
+  - first:
+      213: 8104396822267777715
+    second: 03_River_r22c36
+  - first:
+      213: -150143420572869638
+    second: 03_River_r22c37
+  - first:
+      213: -8314600855372603872
+    second: 03_River_r22c38
+  - first:
+      213: -5147728667183196996
+    second: 03_River_r22c39
+  - first:
+      213: -4636187974307849750
+    second: 03_River_r22c40
+  - first:
+      213: -1898231340261549745
+    second: 03_River_r22c41
+  - first:
+      213: -824521146895410424
+    second: 03_River_r23c31
+  - first:
+      213: 5964507759945077082
+    second: 03_River_r23c32
+  - first:
+      213: -7696651255988792120
+    second: 03_River_r23c33
+  - first:
+      213: 8173686579471342802
+    second: 03_River_r23c34
+  - first:
+      213: -4099293141881433324
+    second: 03_River_r23c35
+  - first:
+      213: -4127553790734740963
+    second: 03_River_r23c36
+  - first:
+      213: 6820119755710551207
+    second: 03_River_r23c37
+  - first:
+      213: -7872135833938796776
+    second: 03_River_r23c38
+  - first:
+      213: 2285638433318590135
+    second: 03_River_r23c39
+  - first:
+      213: 4945123995154404027
+    second: 03_River_r24c30
+  - first:
+      213: 3734007350549303991
+    second: 03_River_r24c31
+  - first:
+      213: -5178542199794476923
+    second: 03_River_r24c32
+  - first:
+      213: -7518061421430155582
+    second: 03_River_r24c33
+  - first:
+      213: 3333798165279494667
+    second: 03_River_r24c34
+  - first:
+      213: -5198777716874518623
+    second: 03_River_r24c35
+  - first:
+      213: -1250147479307724786
+    second: 03_River_r24c36
+  - first:
+      213: 3215221780751079969
+    second: 03_River_r24c37
+  - first:
+      213: 476728499100144053
+    second: 03_River_r25c29
+  - first:
+      213: -3828240948082811773
+    second: 03_River_r25c30
+  - first:
+      213: -7460061619874213129
+    second: 03_River_r25c31
+  - first:
+      213: -4001119431471246380
+    second: 03_River_r25c32
+  - first:
+      213: -4956338464278359919
+    second: 03_River_r25c33
+  - first:
+      213: 2574728020917575257
+    second: 03_River_r25c34
+  - first:
+      213: -31456731182116400
+    second: 03_River_r25c35
+  - first:
+      213: -6617198351917035047
+    second: 03_River_r26c29
+  - first:
+      213: 8900257749514410183
+    second: 03_River_r26c30
+  - first:
+      213: -4061699904720383133
+    second: 03_River_r26c31
+  - first:
+      213: -8761693721193064984
+    second: 03_River_r26c32
+  - first:
+      213: -2726710459743841208
+    second: 03_River_r26c33
+  - first:
+      213: -6198454549144383001
+    second: 03_River_r26c34
+  - first:
+      213: -2160929781698962166
+    second: 03_River_r27c28
+  - first:
+      213: -3074699682182373803
+    second: 03_River_r27c29
+  - first:
+      213: -6914019302124989368
+    second: 03_River_r27c30
+  - first:
+      213: 8945708517413967963
+    second: 03_River_r27c31
+  - first:
+      213: 9006361407358720928
+    second: 03_River_r27c32
+  - first:
+      213: 7674122578419077683
+    second: 03_River_r27c33
+  - first:
+      213: 1863144470615317113
+    second: 03_River_r28c28
+  - first:
+      213: -4043079152448482881
+    second: 03_River_r28c29
+  - first:
+      213: -8847821622484772032
+    second: 03_River_r28c30
+  - first:
+      213: -6393362811426352890
+    second: 03_River_r28c31
+  - first:
+      213: 3348260316073122300
+    second: 03_River_r28c32
+  - first:
+      213: -3978532205905686296
+    second: 03_River_r29c26
+  - first:
+      213: -4192832645656651291
+    second: 03_River_r29c27
+  - first:
+      213: 2255293569625314417
+    second: 03_River_r29c28
+  - first:
+      213: -3623792385644144221
+    second: 03_River_r29c29
+  - first:
+      213: -1046656346612150213
+    second: 03_River_r29c30
+  - first:
+      213: -1642287603370926287
+    second: 03_River_r29c31
+  - first:
+      213: -8827437141136224182
+    second: 03_River_r29c32
+  - first:
+      213: 3066662083863401502
+    second: 03_River_r30c26
+  - first:
+      213: -196086739887106470
+    second: 03_River_r30c27
+  - first:
+      213: 3511871164273283
+    second: 03_River_r30c28
+  - first:
+      213: 8812687663448612429
+    second: 03_River_r30c29
+  - first:
+      213: 1952179446159269809
+    second: 03_River_r30c30
+  - first:
+      213: -2847633577365972654
+    second: 03_River_r30c31
+  - first:
+      213: 1036293345514708278
+    second: 03_River_r31c25
+  - first:
+      213: 4528521667099122406
+    second: 03_River_r31c26
+  - first:
+      213: -2163538327237930022
+    second: 03_River_r31c27
+  - first:
+      213: -100229440811738398
+    second: 03_River_r31c28
+  - first:
+      213: 1563328871677908139
+    second: 03_River_r31c29
+  - first:
+      213: 7251270236629720397
+    second: 03_River_r31c30
+  - first:
+      213: -6406971134032979721
+    second: 03_River_r31c31
+  - first:
+      213: -2855123755555268413
+    second: 03_River_r32c25
+  - first:
+      213: -3137814973403408772
+    second: 03_River_r32c26
+  - first:
+      213: -1714589619660040193
+    second: 03_River_r32c27
+  - first:
+      213: -889344539652565795
+    second: 03_River_r32c28
+  - first:
+      213: 5156278740996806681
+    second: 03_River_r32c29
+  - first:
+      213: 9080387135305834372
+    second: 03_River_r32c30
+  - first:
+      213: 3786735945957659743
+    second: 03_River_r32c31
+  - first:
+      213: -4729832035114461344
+    second: 03_River_r33c25
+  - first:
+      213: -9080738999640040600
+    second: 03_River_r33c26
+  - first:
+      213: 5146167191428553617
+    second: 03_River_r33c27
+  - first:
+      213: -4324428788903289505
+    second: 03_River_r33c28
+  - first:
+      213: 1742104622773917056
+    second: 03_River_r33c29
+  - first:
+      213: -1476948409094680275
+    second: 03_River_r33c30
+  - first:
+      213: 5918720767998056244
+    second: 03_River_r33c31
+  - first:
+      213: 4266040158266153563
+    second: 03_River_r34c25
+  - first:
+      213: 4928163843831913000
+    second: 03_River_r34c26
+  - first:
+      213: -7124639973522451909
+    second: 03_River_r34c27
+  - first:
+      213: 6439088371095132703
+    second: 03_River_r34c28
+  - first:
+      213: 4921426619555995520
+    second: 03_River_r34c29
+  - first:
+      213: 8364714043439600428
+    second: 03_River_r34c30
+  - first:
+      213: 7609145672700482638
+    second: 03_River_r34c31
+  - first:
+      213: -7662068724251731702
+    second: 03_River_r35c26
+  - first:
+      213: 6930699033799187203
+    second: 03_River_r35c27
+  - first:
+      213: -6454695908729266992
+    second: 03_River_r35c28
+  - first:
+      213: -5408372739611798354
+    second: 03_River_r35c29
+  - first:
+      213: 1980409438538719128
+    second: 03_River_r35c30
+  - first:
+      213: 7560996277612795693
+    second: 03_River_r35c31
+  - first:
+      213: 7288945477469822785
+    second: 03_River_r36c26
+  - first:
+      213: -3404724813217900704
+    second: 03_River_r36c27
+  - first:
+      213: 5288678945283267499
+    second: 03_River_r36c28
+  - first:
+      213: 7548932327272764684
+    second: 03_River_r36c29
+  - first:
+      213: 7383982817220713309
+    second: 03_River_r36c30
+  - first:
+      213: -7108386151122772184
+    second: 03_River_r36c31
+  - first:
+      213: 1022103653310486347
+    second: 03_River_r36c32
+  - first:
+      213: 4963363253764644381
+    second: 03_River_r37c27
+  - first:
+      213: 3725531102948184405
+    second: 03_River_r37c28
+  - first:
+      213: 6841879395412431166
+    second: 03_River_r37c29
+  - first:
+      213: 6020177870257282298
+    second: 03_River_r37c30
+  - first:
+      213: 7685533863317297182
+    second: 03_River_r37c31
+  - first:
+      213: 4233326179345716222
+    second: 03_River_r37c32
+  - first:
+      213: -9064866334387251396
+    second: 03_River_r38c27
+  - first:
+      213: -8039530452676158821
+    second: 03_River_r38c28
+  - first:
+      213: 6795280185274423527
+    second: 03_River_r38c29
+  - first:
+      213: 7426936820330877933
+    second: 03_River_r38c30
+  - first:
+      213: 1050400568427896703
+    second: 03_River_r38c31
+  - first:
+      213: -3871146325566727670
+    second: 03_River_r38c32
+  - first:
+      213: 6905581442101957208
+    second: 03_River_r38c33
+  - first:
+      213: 865229028835613908
+    second: 03_River_r39c27
+  - first:
+      213: -7603528865627088345
+    second: 03_River_r39c28
+  - first:
+      213: -9169314891035682853
+    second: 03_River_r39c29
+  - first:
+      213: 5894852985354606949
+    second: 03_River_r39c30
+  - first:
+      213: -6930695763617687285
+    second: 03_River_r39c31
+  - first:
+      213: 5225476365065214405
+    second: 03_River_r39c32
+  - first:
+      213: 6335768104532794597
+    second: 03_River_r39c33
+  - first:
+      213: -111133817847131888
+    second: 03_River_r39c34
+  - first:
+      213: -1586962322781220217
+    second: 03_River_r40c28
+  - first:
+      213: 1881668994056802678
+    second: 03_River_r40c29
+  - first:
+      213: 6841908490805075343
+    second: 03_River_r40c30
+  - first:
+      213: -594329205844782389
+    second: 03_River_r40c31
+  - first:
+      213: 7803885506063390740
+    second: 03_River_r40c32
+  - first:
+      213: -5242571503428674838
+    second: 03_River_r40c33
+  - first:
+      213: 53147603819648525
+    second: 03_River_r40c34
+  - first:
+      213: 276924814239226899
+    second: 03_River_r41c29
+  - first:
+      213: 932678326675724896
+    second: 03_River_r41c30
+  - first:
+      213: -8748318765160312208
+    second: 03_River_r41c31
+  - first:
+      213: 2741004988610534268
+    second: 03_River_r41c32
+  - first:
+      213: 9183488176805469478
+    second: 03_River_r41c33
+  - first:
+      213: 3629711714420809454
+    second: 03_River_r41c34
+  - first:
+      213: 1240706552590587454
+    second: 03_River_r41c35
+  - first:
+      213: 2977796668992999734
+    second: 03_River_r42c29
+  - first:
+      213: 3045195110310436371
+    second: 03_River_r42c30
+  - first:
+      213: 761199536455572769
+    second: 03_River_r42c31
+  - first:
+      213: -7598003230792592010
+    second: 03_River_r42c32
+  - first:
+      213: -6960724570378380469
+    second: 03_River_r42c33
+  - first:
+      213: 4496302439871698075
+    second: 03_River_r42c34
+  - first:
+      213: -8509503734938642356
+    second: 03_River_r42c35
+  - first:
+      213: -362821426258880924
+    second: 03_River_r42c36
+  - first:
+      213: 5554762732514401397
+    second: 03_River_r43c29
+  - first:
+      213: -5535011110229876950
+    second: 03_River_r43c30
+  - first:
+      213: 2323898112931421530
+    second: 03_River_r43c31
+  - first:
+      213: 8844511974533780827
+    second: 03_River_r43c32
+  - first:
+      213: -599846648700248309
+    second: 03_River_r43c33
+  - first:
+      213: 6962877342280734002
+    second: 03_River_r43c34
+  - first:
+      213: -327502184336630185
+    second: 03_River_r43c35
+  - first:
+      213: 3213356119931576088
+    second: 03_River_r43c36
+  - first:
+      213: -2262584132343539626
+    second: 03_River_r44c29
+  - first:
+      213: 8742067577991681776
+    second: 03_River_r44c30
+  - first:
+      213: 3786473927005459863
+    second: 03_River_r44c31
+  - first:
+      213: 9157150221251336352
+    second: 03_River_r44c32
+  - first:
+      213: 4149056825813981816
+    second: 03_River_r44c33
+  - first:
+      213: -7389257536022357017
+    second: 03_River_r44c34
+  - first:
+      213: 9020378678871807342
+    second: 03_River_r44c35
+  - first:
+      213: -7126502001132021198
+    second: 03_River_r44c36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  streamingMipmaps: 0
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 03_River_r01c29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1590f030f81355a28d5647927c91c4a6
+      internalID: 1554005964553934242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r01c30
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8f11ac068175b0fa162d88a3e1a7cbc
+      internalID: -6273203392267986161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r01c31
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4558ed6670bd57e192793ea920b94355
+      internalID: 4997004810801469409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r01c32
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4346274864135db882e7cda46d33fd83
+      internalID: 4847605240781036984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r01c33
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5450266318c516a8a1d1d50ce006ac1
+      internalID: -5384895141510360726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r01c34
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 116b96dd4f8156878a4d560e4cdd70db
+      internalID: 1255262798418630279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r02c29
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9abcb6b369115f8e8eae941324ff2587
+      internalID: -7296756414568898674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r02c30
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a05758de120f5ffebc54c26743c8347d
+      internalID: -6892942993858273282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r02c31
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdcff156c0105347b03a1f0f502f1314
+      internalID: -3616406620863442105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r02c32
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1615836cb0285ca39d738941c838613d
+      internalID: 1591322546180480163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r02c33
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90470ea439805481b92da009d94f7430
+      internalID: -8050449710399335295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r02c34
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70c15275d4175f6fa4749dcce1062ad3
+      internalID: 8124865868776038255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r03c29
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c70b57aa809755818d93706bc06d0e2d
+      internalID: -4104090245604616831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r03c30
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df84afb8011b51b093cc22421870da60
+      internalID: -2340552701498404432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r03c31
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67b6165444a55c5794dcb5aff4db0066
+      internalID: 7473185182852668503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r03c32
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6747a848c9445f5a9f92bf4b869a858c
+      internalID: 7442101939820846938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r03c33
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 197861ab97bf52b8ba83a860efc689a4
+      internalID: 1835324237766677176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r03c34
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfd0a047d11a58dba42333a0d982fdea
+      internalID: -3472099082391365413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r04c29
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 749e1272af3657788c32f3c807669b3e
+      internalID: 8403174238495070072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r04c30
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e194694019954af8fe9cc983469ee9b
+      internalID: 9086371324692616367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r04c31
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4fa718984435267b34e769417a23e78
+      internalID: -794197548834008473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r04c32
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17e630e89cb35f40a61036f2518ed104
+      internalID: 1722117683135340352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r04c33
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 426ef71551145eb2bbe8d13673deba0b
+      internalID: 4787035124868079282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r04c34
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b8d352284485a80aa541d93d9da1d47
+      internalID: 5444065946925292160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r05c29
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7399810cf5795c54b49c1daaa25c59db
+      internalID: 8329830878456405076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r05c30
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c022f1c2c9b55aeca19831899f10a70e
+      internalID: -4601850050309170452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r05c31
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4f1ca4913395d2480edb77f240008a2
+      internalID: -4255397757684458204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r05c32
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e7e94b199945cbcb9305c43c2418f49
+      internalID: 4503200167923834044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r05c33
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9f49373d44756d5a21374596535faa9
+      internalID: -435561138256128299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r05c34
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddb683b2ba0850b093f00c0421dd9822
+      internalID: -2470642541917613904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r06c29
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 562dd3da57e259b5bfb21d5de86e8edd
+      internalID: 6209852395944565173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r06c30
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42bfbfa6249356809da96f88e03d8ed5
+      internalID: 4809773647354091136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r06c31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d37c6e0de2751cb83bd5c2a8d25de39
+      internalID: -8270923521540533813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r06c32
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ebac8e336dd5868b1df286c7f8cf6b1
+      internalID: 3367224549616474216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r06c33
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ac26fe5ff4654c8ab1126c7ee96193f
+      internalID: -8448066917372635960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r06c34
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e41a2119d0c5b93be6f9fa55790af0f
+      internalID: 5638966404977548179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r06c35
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4263b1b0337d5af2904d80c97df54719
+      internalID: 4783862599533812466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r07c30
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bee588749c0950b4ab0d7fc95aaafdb4
+      internalID: -4691193402421063500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r07c31
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 524eb46027965bfd9d1de53a5d1236d2
+      internalID: 5930876084367547389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r07c32
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00581085813d536b9a5a4cb7bf806d2c
+      internalID: 24787963535512427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r07c33
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8920234457b5697aeca12f8643e9aa8
+      internalID: -5147049000603789673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r07c34
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52b241c54f6c53e1887aa623712e2e25
+      internalID: 5958897572661449697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r07c35
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16bd86a0959656a7a42a555136b6e898
+      internalID: 1638613863695275687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r08c31
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a28abe7f39b507c878d1474f6c8555e
+      internalID: 3037866961374236796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r08c32
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c1692defb4050709d6cc5ed0d5d5a42
+      internalID: 871045064338460784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r08c33
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee6336a5f2c653a8aad0520952914340
+      internalID: -1269110583617760344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r08c34
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05475a84a2775056a6cea5b02a82a3c7
+      internalID: 380372219244007510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r08c35
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64a18f7bb0ba5037aeb3ab955ee21bae
+      internalID: 7251234636451958839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r08c36
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8c9be025a6451b9904c22b102532f98
+      internalID: -1672596869275692615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r09c32
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cff1754162f52ef90ecaee67484da58
+      internalID: 3242335906646938351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r09c33
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ae8542048555aaf98da2aad4052d4f3
+      internalID: -7284479899642537297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r09c34
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b86be98660157da8f35ad55e4408bae
+      internalID: 8901011275300034522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r09c35
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d76bd19c3d22557fb82f972a5ec83572
+      internalID: -2924013064076241537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r09c36
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 623ecf5be3735731a4c8dbf951d61105
+      internalID: 7079323657837958961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r09c37
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f976709fdc965393bc79eaa5acb12625
+      internalID: -471065279110687853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r10c33
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcc768958c0650c9bf1391428c32abc5
+      internalID: -4843787882705039159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r10c34
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28769259724d5fb5b5bb4d2fa582c5f9
+      internalID: 2915678721636392885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r10c35
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38cb227363a253a384f411c4e520fd19
+      internalID: 4092402565384393635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r10c36
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c48cab235c9952599b73744797697e3b
+      internalID: -4283860977170427303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r10c37
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba2504eb29535c38b0163bea888b6c8e
+      internalID: -5033611600459506632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r10c38
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85e78212591e557797465f5dbe19c6c7
+      internalID: -8797920331728792201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r11c34
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3c9d3831eb95bc5a911ebe854f5a321
+      internalID: -2032861196671427643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r11c35
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f109a4885c7355beb96a6540958dc5a4
+      internalID: -1078149730204953154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r11c36
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d495709b63e2596091e49b62aa00f593
+      internalID: -3128470553440921248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r11c37
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff26b377e10559d19b4e841393130ec9
+      internalID: -61164217465218607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r11c38
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 533bf33bcb0e5b83b41ac6a5c27d1c48
+      internalID: 5997654766909283203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r11c39
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4925821548945114919eeb09d0def42d
+      internalID: 5270761966830637332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r12c35
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fe8052916b15ba58b0c80525a67a5fc
+      internalID: -8077200257656464475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r12c36
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf7fb012ef6e5a119352d8f2529900db
+      internalID: -4647802695050175983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r12c37
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b8eb82e7e795feb85a05de90725a52a
+      internalID: 8903256023187939307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r12c38
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f57db7193e9a589e9a98eaa1b0713afe
+      internalID: -757247843276007266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r12c39
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 237ab279c5a05fbd821e011f1f2a0e9f
+      internalID: 2556551974562586557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r12c40
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6705bf1e1fc35354bf43f56c8ef58a05
+      internalID: 7423549696892949332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r13c35
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af85e64134865f34bcfc0e73a13db49b
+      internalID: -5798975777441161420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r13c36
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54f48731a69a588b9a01e483ac12f067
+      internalID: 6121666440821627019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r13c37
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d331137d9d6a54e7b370b6f6df3f07d9
+      internalID: -3228778027615103769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r13c38
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6599dbfd1bae533e900118f7218eec18
+      internalID: 7321124549405070142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r13c39
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4829b40ef115d11a15c793395cbbabe
+      internalID: -827928678291645167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r13c40
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dfc643286915f8dad61c542b7768d22
+      internalID: 6772398107827199885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r13c41
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 601cc03fc2f95613be1ea56bfcf62aba
+      internalID: 6925621707075573267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r14c36
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35f25e68020d5937ad6cdec8cabdac8e
+      internalID: 3887273229178198327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r14c37
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4fa4332351a5970a46a1929ac8dda85
+      internalID: -1947170005965973136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r14c38
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c23ce1ca3aa15f289173e2f9da13efd3
+      internalID: -4450434073065595096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r14c39
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 619bfd2f3d9153beacbcb1a28eca64e0
+      internalID: 7033493622407386046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r14c40
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bcff2acc9945339b743f49527406d25
+      internalID: 6615773201560785721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r14c41
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 032609be04615ad4bdc5ed769e6c4fb6
+      internalID: 226879542950714068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r14c42
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5facfb87d37857e0bf1358bdef8e11d2
+      internalID: 6894161690384422880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r15c36
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff8f695eb4b65ba5bb8882360a42a81b
+      internalID: -31690816888611931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r15c37
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50b400dfb190504b882e928caa2095b0
+      internalID: 5815273979598884939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r15c38
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39627f7418da57a0abe4b2a391198ddd
+      internalID: 4135007544489432992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r15c39
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2fabf2d5ced5602ab2745e7e232cabf
+      internalID: -5549913389227223550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r15c40
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2843fbcfe795ed7941cb35fa7383ef3
+      internalID: -6736189061683650857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r15c41
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55381731485c58919c29f46169808038
+      internalID: 6140683592354519185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r15c42
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5334a8da26145ef5b03526d19ff0bb0e
+      internalID: 5995602658832178933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r15c43
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df7b455f2cce59ed9da41733c7ad7333
+      internalID: -2343202906040280595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r16c36
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8172f5fbae65bbc9148f9c0a0006fc9
+      internalID: -6334542262669255748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r16c37
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1eac78f66b5853a9b970c2e03806d572
+      internalID: 2210274516890309545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r16c38
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc0edab8e36a574f92569ea471f9cc21
+      internalID: -284049238853527729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r16c39
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9a3719e2061572e97a646c3c6033399
+      internalID: -2764240822313330898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r16c40
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 181f146833c35bab8cb520c31606e817
+      internalID: 1738130418965896107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r16c41
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0020f076908d501fb142ac479e6e3bfc
+      internalID: 9271591276728351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r16c42
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99a68061e19c51fc830d1e729cbb652f
+      internalID: -7375066181887307268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r16c43
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1168324caf1507ba88091d6f17da9c0
+      internalID: -4533291780854951813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r17c36
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e96904635e6b5f47ac7ea122b82332d4
+      internalID: -1627764965485355193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r17c37
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1170c5f5eade558f91ccd6ab78def27b
+      internalID: 1256721956034467215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r17c38
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ff80404225b58c98362549dee85cf11
+      internalID: 9221124652843882697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r17c39
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50ae678bdfe25d60840a6dad9156b8d4
+      internalID: 5813698019436158304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r17c40
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a7da3d075125cf1b31a924ceb809cac
+      internalID: 3061783437394468081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r17c41
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58825c30fc2b5497840fc7ca9f2c445b
+      internalID: 6377761387768927383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r17c42
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a071331e685571380bd63344f84ffde
+      internalID: -7347883161989851373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r17c43
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84ad2fb89cc754e88655da0086e8bdb7
+      internalID: -8886394019781323544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r18c35
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d3afa6f424c52cd92f97632a197007c
+      internalID: 3259192636116587213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r18c36
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed6a17ac9f4658119ca3b1ea20f2e2ea
+      internalID: -1339231909015300079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r18c37
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 271b507a88f95d0987b481e61487d848
+      internalID: 2817934479064653065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r18c38
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30a224b65055565fadef1a4199e9818c
+      internalID: 3504403825498084959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r18c39
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff056ce90a9952d0b03c899582411b46
+      internalID: -70530470993374512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r18c40
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f058ad5fbd85feb9ddb0e30d4e4d8c2
+      internalID: 4541188450930941931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r18c41
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3162e80ea93458b48f943d013871dd2d
+      internalID: 3558661805242079412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r18c42
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9feb2122cec25735914487c723a63781
+      internalID: -6923403568770558155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r18c43
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79772aed968c55e886cf48c46db7396c
+      internalID: 8752511600739243496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r19c35
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8134d9dcb4d15c5a9c32a87f7dc2c870
+      internalID: -9136438202078241702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r19c36
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be98773d657f52caafeb9e9ec73418c4
+      internalID: -4712885904463670582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r19c37
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc181aca837d5bd7bba8239a11452860
+      internalID: -3740210033439450153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r19c38
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 634b9594b7115fd79c1bbdd1d4d3ebbd
+      internalID: 7154976898967232471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r19c39
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fe4c6b577d151938983d0025aa618f8
+      internalID: 2298180192567382419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r19c40
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24a5ef73c8395d89929bd81a56d7b23e
+      internalID: 2640780037082144137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r19c41
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35259973445b53d8bd891af1c9214937
+      internalID: 3829635778495599576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r19c42
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e015607d9565723a4ab53e779beab07
+      internalID: 1009182383218775843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r19c43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f74ec7e4759b54cfb7135ac8b3d68344
+      internalID: -626343514118335281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r20c34
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9887ffdfc3465dad90c0db82ca64435d
+      internalID: -7455709321569608275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r20c35
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14afba02b6aa59618d6f83d142a6fa7a
+      internalID: 1490614522500241761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r20c36
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae1f98ac543a5275b2bd84196ed193c7
+      internalID: -5899829120917155211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r20c37
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80ff78f79cf851bab5cf8d07be09acf9
+      internalID: -9151462912907783750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r20c38
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abca0adefb0e5aa8b3b5b4c43b3ba00d
+      internalID: -6068025595117282648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r20c39
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 647d4b4f0224571db4f546e0a7a45477
+      internalID: 7241026578592061213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r20c40
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ad46706640d5060a15adab6fbe2f685
+      internalID: 8850812444835926112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r20c41
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 838fb1a925b859be92a99d81043d5fda
+      internalID: -8966752993030940226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r20c42
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 766b403a1b0659e889e15a69523d0d56
+      internalID: 8532984537289218536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r20c43
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb5ba85776c052779633cc473660ad73
+      internalID: -334488653701033353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r21c33
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6327badaedca5802aa2cb52fc6eefef5
+      internalID: 7144884783301679106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r21c34
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d1a9e1f96a656d28b1c99d1715c902c
+      internalID: 3250083939609892562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r21c35
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9ce044f615d50879e3008ffd7a7ec58
+      internalID: -2752257583294361465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r21c36
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0aebd5c44ab758a5bd4b94db173656a7
+      internalID: 786957598950119589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r21c37
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1caa0f6759f59908ed4ac9dfdb15683
+      internalID: -2176750489484437104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r21c38
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43157b43a4a65f3480ea5b88a378c719
+      internalID: 4833905305507487540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r21c39
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77b5deb9903553dca3418a5d6efbb9e6
+      internalID: 8626045549867783132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r21c40
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ddaeed3ee915aa49ca591759d5aeb7c
+      internalID: 4457137375244540580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r21c41
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d715d53bdb40542ca0386b92b91ae41d
+      internalID: -2948215927985908692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r21c42
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02ca44eb850b5f9e8c45b03c3aca0c01
+      internalID: 201048911711526814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r22c32
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dea928baedb5edcab36d1faa26e83f0
+      internalID: 3308618004888772316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r22c33
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38a17885c8975df5b67b3acb440de1d6
+      internalID: 4080675253365726709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r22c34
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8ce316f336558b883d5be4ed23d982a
+      internalID: -3977187067248158536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r22c35
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0da20ee02a0c565ca9e75cb5a2f7a44a
+      internalID: 982364024661104220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r22c36
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 707899f88e1352b3ad20875719de0aba
+      internalID: 8104396822267777715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r22c37
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdea955abf645bfa8ea377bc1b0a6ba9
+      internalID: -150143420572869638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r22c38
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c9c9a931e5b5e208db78e9ccb050928
+      internalID: -8314600855372603872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r22c39
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b88f980d107354bcae0234bdc1d94735
+      internalID: -5147728667183196996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r22c40
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfa8f399d77159ea92282c7c0848d869
+      internalID: -4636187974307849750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r22c41
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5a820a73e32594fbeb8d3e21c0845c3
+      internalID: -1898231340261549745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r23c31
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f48eb662a9805b08a8b3d138b15a55a3
+      internalID: -824521146895410424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r23c32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52c63034d396515a92a392e4bd112d70
+      internalID: 5964507759945077082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r23c33
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9530007616b954c8b5cbf8bff8e77270
+      internalID: -7696651255988792120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r23c34
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 716ec4a352c45cd28a4989a25bb1b207
+      internalID: 8173686579471342802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r23c35
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c71c629b3ff65314bb6a00efed682664
+      internalID: -4099293141881433324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r23c36
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6b7fbb22ff0521d996ca0af84ebd8a4
+      internalID: -4127553790734740963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r23c37
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ea5eec884c054a796674df1ab6cc36c
+      internalID: 6820119755710551207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r23c38
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92c08e2ada745f188ba03cd8543ad345
+      internalID: -7872135833938796776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r23c39
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fb8380b96ef56b79014aa8718dfb397
+      internalID: 2285638433318590135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r24c30
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44a09c12bd7052bba81983c4ec4c08b2
+      internalID: 4945123995154404027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r24c31
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33d1dbe6d63052b7bb59a90fdd141854
+      internalID: 3734007350549303991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r24c32
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8221f4e6ee15885ade9c4265b2d5d65
+      internalID: -5178542199794476923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r24c33
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97aa7af8381656c29ceb8e36fb4c0573
+      internalID: -7518061421430155582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r24c34
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e4407c4a255520b802172faa529a885
+      internalID: 3333798165279494667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r24c35
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7da3b35f77a5fa1b0fabd7b099ac25a
+      internalID: -5198777716874518623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r24c36
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eea6957dbb03580e92a4db379f0023c6
+      internalID: -1250147479307724786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r24c37
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c9ec32cb3c45a21a2aaec69f644f603
+      internalID: 3215221780751079969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r25c29
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 069dae0b4b2b51b5b71cbb3f4da6c98c
+      internalID: 476728499100144053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r25c30
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cadf5b23feeb5c83a6131d2328d7002f
+      internalID: -3828240948082811773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r25c31
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9878897b58df52f7b8b791e331baa70a
+      internalID: -7460061619874213129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r25c32
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8792b136f3e53d4a377cedb97d70d35
+      internalID: -4001119431471246380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r25c33
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb378c6d3215509190f786dc742169b1
+      internalID: -4956338464278359919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r25c34
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23bb457e58095e59931701d57602cc1d
+      internalID: 2574728020917575257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r25c35
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff903e45081851d0ac0295a3f788a526
+      internalID: -31456731182116400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r26c29
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a42afd2889af51d992fb2568b481ee89
+      internalID: -6617198351917035047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r26c30
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b841144813958c7b80cc64a3f1eb429
+      internalID: 8900257749514410183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r26c31
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7a1f174dae75363a5da8921c7b71bea
+      internalID: -4061699904720383133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r26c32
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 866835fb658455e89d3103bc65410b30
+      internalID: -8761693721193064984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r26c33
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da28c74899a05448b2b2da11ba382af2
+      internalID: -2726710459743841208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r26c34
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9faaa6da9d851e7932dc64d3f5cb93f
+      internalID: -6198454549144383001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r27c28
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e202d5d009455d0a9d2dfe5660aeb8e6
+      internalID: -2160929781698962166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r27c29
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d55478edf4835e5581a0e3e63cb75536
+      internalID: -3074699682182373803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r27c30
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a00c7813a6a55448b3690c825ac324f5
+      internalID: -6914019302124989368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r27c31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c258a800ca5585bb42da8ac892e42be
+      internalID: 8945708517413967963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r27c32
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cfd05fb74675ba0b691619fef532bed
+      internalID: 9006361407358720928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r27c33
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a7ff5d369795233b0c355c2bcf2986a
+      internalID: 7674122578419077683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r28c28
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19db380650425a79974699ffbfd356df
+      internalID: 1863144470615317113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r28c29
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7e418ee978551bf906fe3067a4ca997
+      internalID: -4043079152448482881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r28c30
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8536391cb3c65b40a5555f7810715f9f
+      internalID: -8847821622484772032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r28c31
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a746366580bd5106a72d1b31aafb7ede
+      internalID: -6393362811426352890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r28c32
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e776904831359fc887b4e81f7a11c43
+      internalID: 3348260316073122300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r29c26
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8c96a09b38a50e887522ab392c0c49b
+      internalID: -3978532205905686296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r29c27
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5d010ec60f959e59964768c7b10ee67
+      internalID: -4192832645656651291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r29c28
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f4c698d71bd5471b39311cf41e45550
+      internalID: 2255293569625314417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r29c29
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdb5b40661ea59a3a2c6b770f5f2a606
+      internalID: -3623792385644144221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r29c30
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f17987992246503ba2073dac5a57bc45
+      internalID: -1046656346612150213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r29c31
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9356c203e0c5f319c5008725653001f
+      internalID: -1642287603370926287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r29c32
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 857ea4b09d7c504abd9c759979f6e6d5
+      internalID: -8827437141136224182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r30c26
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a8ef8eadad6541e8057f57b4be993a1
+      internalID: 3066662083863401502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r30c27
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd475c2623dd565aba1f1c201072d362
+      internalID: -196086739887106470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r30c28
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 000c7a07393e52839aa94e7adb7c627e
+      internalID: 3511871164273283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r30c29
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a4cf4bd00525e4d99c6db294680dbe8
+      internalID: 8812687663448612429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r30c30
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b1788dcfa245fb19bdc050afe3da568
+      internalID: 1952179446159269809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r30c31
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d87b2c594aa0595289afb1f9dfedeab0
+      internalID: -2847633577365972654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r31c25
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e61a74ea6815d36a68fc07c459675a1
+      internalID: 1036293345514708278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r31c26
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ed88a768d1a5ae68eb2e136e877ab27
+      internalID: 4528521667099122406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r31c27
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1f9915ab30a53dab17c541c2e3b9618
+      internalID: -2163538327237930022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r31c28
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe9be9dac8615ae28bd139a585a68e24
+      internalID: -100229440811738398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r31c29
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15b20f536f7954abaecb77e996827a2a
+      internalID: 1563328871677908139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r31c30
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64a1afdc80ad5d4d9e72687a1ffa9d04
+      internalID: 7251270236629720397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r31c31
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a715ddb2fdc858f78d03cf990043460f
+      internalID: -6406971134032979721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r32c25
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8609012485958c3b6bdae39ac901609
+      internalID: -2855123755555268413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r32c26
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4743de81363567cad6ec61d5b0921c6
+      internalID: -3137814973403408772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r32c27
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8348dd3409757ff9cfb7b370cbc178d
+      internalID: -1714589619660040193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r32c28
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3a869da671354dd824d464a982f60d0
+      internalID: -889344539652565795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r32c29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 478ec83220035819a515efb43734fbb4
+      internalID: 5156278740996806681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r32c30
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e0403fd56ee5f84a213e86c44929c22
+      internalID: 9080387135305834372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r32c31
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 348d3047a502545fbcd927cce40a6ae6
+      internalID: 3786735945957659743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r33c25
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be5c42d2e3bd5760885db5c718edb790
+      internalID: -4729832035114461344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r33c26
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81fabbfddc6b5b689db3f2d15f62d4f4
+      internalID: -9080738999640040600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r33c27
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 476adbcb87de5b918663bfee0a2df1f1
+      internalID: 5146167191428553617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r33c28
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3fc8aeda4f25d5f87e40babb774c78b
+      internalID: -4324428788903289505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r33c29
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 182d32eca2015580905bbd9214a08b08
+      internalID: 1742104622773917056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r33c30
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb80d33f4455512d91f2654f8e6e9b13
+      internalID: -1476948409094680275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r33c31
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5223852e054057349a0909efa0bf4ec5
+      internalID: 5918720767998056244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r34c25
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b3404ebe7015a5b88a4ffc032ce10d3
+      internalID: 4266040158266153563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r34c26
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44645ae7ca865a288ead826d0e995c75
+      internalID: 4928163843831913000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r34c27
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d2031b129a5523b87234649e028f2be
+      internalID: -7124639973522451909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r34c28
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 595c3cc1fc795a1fbc99c7efc61e7b2f
+      internalID: 6439088371095132703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r34c29
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 444c6b6f86c95f80b0d32c3917294d97
+      internalID: 4921426619555995520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r34c30
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74156f1ab6f0532c8a60bf6fbfcf24f4
+      internalID: 8364714043439600428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r34c31
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69991daca183544ea5b0f5cc666ce285
+      internalID: 7609145672700482638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r35c26
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95aadd173658590aaaf347ba94576b91
+      internalID: -7662068724251731702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r35c27
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 602eca0d02be5b03844abf0d5a340961
+      internalID: 6930699033799187203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r35c28
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a66c5044fb065cd09779c59474eaf5ac
+      internalID: -6454695908729266992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r35c29
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4f199a5ea8854aeb38537f09f367025
+      internalID: -5408372739611798354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r35c30
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b7bd3e445ee5f98b56d0c352893f150
+      internalID: 1980409438538719128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r35c31
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68ee0e0dfb29572db566c39865fd6499
+      internalID: 7560996277612795693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r36c26
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6527894b13c75f41bb81fe7686102ba7
+      internalID: 7288945477469822785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r36c27
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0bffcd246305760a9c51108bb920896
+      internalID: -3404724813217900704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r36c28
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4965297ae8b25babbad6de8ed1b4c5ef
+      internalID: 5288678945283267499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r36c29
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68c331f4a88e550cb2d825e2a395a904
+      internalID: 7548932327272764684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r36c30
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66792d4010075b5da26532e43257435c
+      internalID: 7383982817220713309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r36c31
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d59f07518055f28a2467f5734c5a656
+      internalID: -7108386151122772184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r36c32
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e2f3ddb7b33574ba6d7a4750ee9b4f2
+      internalID: 1022103653310486347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r37c27
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44e168950fde5e1da8f7b6308657a64d
+      internalID: 4963363253764644381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r37c28
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33b3becca6e55155ac7d94acd76e077d
+      internalID: 3725531102948184405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r37c29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ef33d0f6f9f513e8b3d29fd8c943d1e
+      internalID: 6841879395412431166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r37c30
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 538bf7e0715a5cfabb5b5df01b004363
+      internalID: 6020177870257282298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r37c31
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6aa880543843581ea4c7ca373dbddc09
+      internalID: 7685533863317297182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r37c32
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3abfcbbb224353fe80f590673c6b1b5a
+      internalID: 4233326179345716222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r38c27
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82332018ba73573cb687c8af26535098
+      internalID: -9064866334387251396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r38c28
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 906dd9a6074d5a9bac1912a856404cf9
+      internalID: -8039530452676158821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r38c29
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e4daf53588858e7baf21c83c9c5e916
+      internalID: 6795280185274423527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r38c30
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6711c7b0411753eda0075f8b0a42d7a2
+      internalID: 7426936820330877933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r38c31
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e93c5c071035f7f82f6ba0129750f4b
+      internalID: 1050400568427896703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r38c32
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca46eced57095a0a8492e77caeee959c
+      internalID: -3871146325566727670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r38c33
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fd58dbbf8045258a4eadac137e52db3
+      internalID: 6905581442101957208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r39c27
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c01e937b11a5cd48367d39dc10e75f5
+      internalID: 865229028835613908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r39c28
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 967ad6c82cde5a278864399dcd3a66ea
+      internalID: -7603528865627088345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r39c29
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80c00cb00e1e57db8ad3d526b24e6125
+      internalID: -9169314891035682853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r39c30
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51ceb98ed33659659bab4647e783fbe2
+      internalID: 5894852985354606949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r39c31
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fd138ec6343590bb7e43de5f922f23f
+      internalID: -6930695763617687285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r39c32
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48849f1179e959c5bb8845015150ed8e
+      internalID: 5225476365065214405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r39c33
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57ed2b85d1ed5ce5bf575a01b7c6e197
+      internalID: 6335768104532794597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r39c34
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe752c61a8b05110ac0299bd60c0a715
+      internalID: -111133817847131888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r40c28
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9f9fa2ceeb2528796974e60b7939d10
+      internalID: -1586962322781220217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r40c29
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a1d07fb079f517692a37b253f263e9c
+      internalID: 1881668994056802678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r40c30
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ef35785bc2a5d8f8643de9824ecb03f
+      internalID: 6841908490805075343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r40c31
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7c084bc75fb52cb8ae0e1a788c1cb64
+      internalID: -594329205844782389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r40c32
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c4cf88560ba5814a364f5f3911805d8
+      internalID: 7803885506063390740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r40c33
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b73ea4fe748c5aeaaca17bf2f71ced79
+      internalID: -5242571503428674838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r40c34
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00bcd176ce55560db1881af12c927325
+      internalID: 53147603819648525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r41c29
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03d7d5a6be385c13bbf5d1c2ec78fd7b
+      internalID: 276924814239226899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r41c30
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cf189ff1f365a60b819279b3fc91f74
+      internalID: 932678326675724896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r41c31
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8697ba6f04bc52708536054467a3c46b
+      internalID: -8748318765160312208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r41c32
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 260a0183c1b45b7c94b690173e438cd2
+      internalID: 2741004988610534268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r41c33
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f724dd7317d5d26a5eef61282c1e16a
+      internalID: 9183488176805469478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r41c34
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 325f5392bf205eee84fdec421724da60
+      internalID: 3629711714420809454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r41c35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1137e00939a9563eaa4e5226514b7669
+      internalID: 1240706552590587454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r42c29
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2953424b1cab51368bcb9e52f396d915
+      internalID: 2977796668992999734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r42c30
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a42b4d195cf5e1393ab866294c2e47a
+      internalID: 3045195110310436371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r42c31
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a9052f205a05d21abc38983bbd48685
+      internalID: 761199536455572769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r42c32
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 968e78514a565576aab1dfaafbf8d5da
+      internalID: -7598003230792592010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r42c33
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f6689e1fb435b4ba4dede764dc2e0e7
+      internalID: -6960724570378380469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r42c34
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e66133f2346549b9b2ccca1cc1058cc
+      internalID: 4496302439871698075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r42c35
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89e82b70381f584c9561b5d8b976cb85
+      internalID: -8509503734938642356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r42c36
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: faf6ffd5caf05664a303e126aa27e90a
+      internalID: -362821426258880924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r43c29
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d167b465b195c75bccac0a1a34ebd04
+      internalID: 5554762732514401397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r43c30
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b32fb0b892e85f2ab324084e2a188c9f
+      internalID: -5535011110229876950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r43c31
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 204025056b7a5d5a8a74dbd6e80f284b
+      internalID: 2323898112931421530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r43c32
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7abe04c7d5c6555b8bf315e59b57c8dc
+      internalID: 8844511974533780827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r43c33
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7aceaa6b0835f0bb60c61abee86d04d
+      internalID: -599846648700248309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r43c34
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60a11c0d49425532a283d76f4d05db93
+      internalID: 6962877342280734002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r43c35
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb747a7f9f735e578e614b16724373dc
+      internalID: -327502184336630185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r43c36
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c98225db1595f18a2ef7e752356aa38
+      internalID: 3213356119931576088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r44c29
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e099afb8253a5856adc5572ae0228813
+      internalID: -2262584132343539626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r44c30
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 795210250ca756f08d72382bb0206574
+      internalID: 8742067577991681776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r44c31
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 348c41f99a70559786ad86217a58bb00
+      internalID: 3786473927005459863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r44c32
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f14bb9c0c9358a0b7eb71346c440a12
+      internalID: 9157150221251336352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r44c33
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 399469334f8d5a78a54ee7790fde1a80
+      internalID: 4149056825813981816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r44c34
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9974156bc3825be7b53d826b0a6fd9c5
+      internalID: -7389257536022357017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r44c35
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d2ed29dcda9556eb7e0ec760ab77506
+      internalID: 9020378678871807342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_River_r44c36
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d199430136a5a32ae02684bb387bb9f
+      internalID: -7126502001132021198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: ba3ef3647bdf578a9a9c7a3ec77fabb5
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      03_River_r01c29: 1554005964553934242
+      03_River_r01c30: -6273203392267986161
+      03_River_r01c31: 4997004810801469409
+      03_River_r01c32: 4847605240781036984
+      03_River_r01c33: -5384895141510360726
+      03_River_r01c34: 1255262798418630279
+      03_River_r02c29: -7296756414568898674
+      03_River_r02c30: -6892942993858273282
+      03_River_r02c31: -3616406620863442105
+      03_River_r02c32: 1591322546180480163
+      03_River_r02c33: -8050449710399335295
+      03_River_r02c34: 8124865868776038255
+      03_River_r03c29: -4104090245604616831
+      03_River_r03c30: -2340552701498404432
+      03_River_r03c31: 7473185182852668503
+      03_River_r03c32: 7442101939820846938
+      03_River_r03c33: 1835324237766677176
+      03_River_r03c34: -3472099082391365413
+      03_River_r04c29: 8403174238495070072
+      03_River_r04c30: 9086371324692616367
+      03_River_r04c31: -794197548834008473
+      03_River_r04c32: 1722117683135340352
+      03_River_r04c33: 4787035124868079282
+      03_River_r04c34: 5444065946925292160
+      03_River_r05c29: 8329830878456405076
+      03_River_r05c30: -4601850050309170452
+      03_River_r05c31: -4255397757684458204
+      03_River_r05c32: 4503200167923834044
+      03_River_r05c33: -435561138256128299
+      03_River_r05c34: -2470642541917613904
+      03_River_r06c29: 6209852395944565173
+      03_River_r06c30: 4809773647354091136
+      03_River_r06c31: -8270923521540533813
+      03_River_r06c32: 3367224549616474216
+      03_River_r06c33: -8448066917372635960
+      03_River_r06c34: 5638966404977548179
+      03_River_r06c35: 4783862599533812466
+      03_River_r07c30: -4691193402421063500
+      03_River_r07c31: 5930876084367547389
+      03_River_r07c32: 24787963535512427
+      03_River_r07c33: -5147049000603789673
+      03_River_r07c34: 5958897572661449697
+      03_River_r07c35: 1638613863695275687
+      03_River_r08c31: 3037866961374236796
+      03_River_r08c32: 871045064338460784
+      03_River_r08c33: -1269110583617760344
+      03_River_r08c34: 380372219244007510
+      03_River_r08c35: 7251234636451958839
+      03_River_r08c36: -1672596869275692615
+      03_River_r09c32: 3242335906646938351
+      03_River_r09c33: -7284479899642537297
+      03_River_r09c34: 8901011275300034522
+      03_River_r09c35: -2924013064076241537
+      03_River_r09c36: 7079323657837958961
+      03_River_r09c37: -471065279110687853
+      03_River_r10c33: -4843787882705039159
+      03_River_r10c34: 2915678721636392885
+      03_River_r10c35: 4092402565384393635
+      03_River_r10c36: -4283860977170427303
+      03_River_r10c37: -5033611600459506632
+      03_River_r10c38: -8797920331728792201
+      03_River_r11c34: -2032861196671427643
+      03_River_r11c35: -1078149730204953154
+      03_River_r11c36: -3128470553440921248
+      03_River_r11c37: -61164217465218607
+      03_River_r11c38: 5997654766909283203
+      03_River_r11c39: 5270761966830637332
+      03_River_r12c35: -8077200257656464475
+      03_River_r12c36: -4647802695050175983
+      03_River_r12c37: 8903256023187939307
+      03_River_r12c38: -757247843276007266
+      03_River_r12c39: 2556551974562586557
+      03_River_r12c40: 7423549696892949332
+      03_River_r13c35: -5798975777441161420
+      03_River_r13c36: 6121666440821627019
+      03_River_r13c37: -3228778027615103769
+      03_River_r13c38: 7321124549405070142
+      03_River_r13c39: -827928678291645167
+      03_River_r13c40: 6772398107827199885
+      03_River_r13c41: 6925621707075573267
+      03_River_r14c36: 3887273229178198327
+      03_River_r14c37: -1947170005965973136
+      03_River_r14c38: -4450434073065595096
+      03_River_r14c39: 7033493622407386046
+      03_River_r14c40: 6615773201560785721
+      03_River_r14c41: 226879542950714068
+      03_River_r14c42: 6894161690384422880
+      03_River_r15c36: -31690816888611931
+      03_River_r15c37: 5815273979598884939
+      03_River_r15c38: 4135007544489432992
+      03_River_r15c39: -5549913389227223550
+      03_River_r15c40: -6736189061683650857
+      03_River_r15c41: 6140683592354519185
+      03_River_r15c42: 5995602658832178933
+      03_River_r15c43: -2343202906040280595
+      03_River_r16c36: -6334542262669255748
+      03_River_r16c37: 2210274516890309545
+      03_River_r16c38: -284049238853527729
+      03_River_r16c39: -2764240822313330898
+      03_River_r16c40: 1738130418965896107
+      03_River_r16c41: 9271591276728351
+      03_River_r16c42: -7375066181887307268
+      03_River_r16c43: -4533291780854951813
+      03_River_r17c36: -1627764965485355193
+      03_River_r17c37: 1256721956034467215
+      03_River_r17c38: 9221124652843882697
+      03_River_r17c39: 5813698019436158304
+      03_River_r17c40: 3061783437394468081
+      03_River_r17c41: 6377761387768927383
+      03_River_r17c42: -7347883161989851373
+      03_River_r17c43: -8886394019781323544
+      03_River_r18c35: 3259192636116587213
+      03_River_r18c36: -1339231909015300079
+      03_River_r18c37: 2817934479064653065
+      03_River_r18c38: 3504403825498084959
+      03_River_r18c39: -70530470993374512
+      03_River_r18c40: 4541188450930941931
+      03_River_r18c41: 3558661805242079412
+      03_River_r18c42: -6923403568770558155
+      03_River_r18c43: 8752511600739243496
+      03_River_r19c35: -9136438202078241702
+      03_River_r19c36: -4712885904463670582
+      03_River_r19c37: -3740210033439450153
+      03_River_r19c38: 7154976898967232471
+      03_River_r19c39: 2298180192567382419
+      03_River_r19c40: 2640780037082144137
+      03_River_r19c41: 3829635778495599576
+      03_River_r19c42: 1009182383218775843
+      03_River_r19c43: -626343514118335281
+      03_River_r20c34: -7455709321569608275
+      03_River_r20c35: 1490614522500241761
+      03_River_r20c36: -5899829120917155211
+      03_River_r20c37: -9151462912907783750
+      03_River_r20c38: -6068025595117282648
+      03_River_r20c39: 7241026578592061213
+      03_River_r20c40: 8850812444835926112
+      03_River_r20c41: -8966752993030940226
+      03_River_r20c42: 8532984537289218536
+      03_River_r20c43: -334488653701033353
+      03_River_r21c33: 7144884783301679106
+      03_River_r21c34: 3250083939609892562
+      03_River_r21c35: -2752257583294361465
+      03_River_r21c36: 786957598950119589
+      03_River_r21c37: -2176750489484437104
+      03_River_r21c38: 4833905305507487540
+      03_River_r21c39: 8626045549867783132
+      03_River_r21c40: 4457137375244540580
+      03_River_r21c41: -2948215927985908692
+      03_River_r21c42: 201048911711526814
+      03_River_r22c32: 3308618004888772316
+      03_River_r22c33: 4080675253365726709
+      03_River_r22c34: -3977187067248158536
+      03_River_r22c35: 982364024661104220
+      03_River_r22c36: 8104396822267777715
+      03_River_r22c37: -150143420572869638
+      03_River_r22c38: -8314600855372603872
+      03_River_r22c39: -5147728667183196996
+      03_River_r22c40: -4636187974307849750
+      03_River_r22c41: -1898231340261549745
+      03_River_r23c31: -824521146895410424
+      03_River_r23c32: 5964507759945077082
+      03_River_r23c33: -7696651255988792120
+      03_River_r23c34: 8173686579471342802
+      03_River_r23c35: -4099293141881433324
+      03_River_r23c36: -4127553790734740963
+      03_River_r23c37: 6820119755710551207
+      03_River_r23c38: -7872135833938796776
+      03_River_r23c39: 2285638433318590135
+      03_River_r24c30: 4945123995154404027
+      03_River_r24c31: 3734007350549303991
+      03_River_r24c32: -5178542199794476923
+      03_River_r24c33: -7518061421430155582
+      03_River_r24c34: 3333798165279494667
+      03_River_r24c35: -5198777716874518623
+      03_River_r24c36: -1250147479307724786
+      03_River_r24c37: 3215221780751079969
+      03_River_r25c29: 476728499100144053
+      03_River_r25c30: -3828240948082811773
+      03_River_r25c31: -7460061619874213129
+      03_River_r25c32: -4001119431471246380
+      03_River_r25c33: -4956338464278359919
+      03_River_r25c34: 2574728020917575257
+      03_River_r25c35: -31456731182116400
+      03_River_r26c29: -6617198351917035047
+      03_River_r26c30: 8900257749514410183
+      03_River_r26c31: -4061699904720383133
+      03_River_r26c32: -8761693721193064984
+      03_River_r26c33: -2726710459743841208
+      03_River_r26c34: -6198454549144383001
+      03_River_r27c28: -2160929781698962166
+      03_River_r27c29: -3074699682182373803
+      03_River_r27c30: -6914019302124989368
+      03_River_r27c31: 8945708517413967963
+      03_River_r27c32: 9006361407358720928
+      03_River_r27c33: 7674122578419077683
+      03_River_r28c28: 1863144470615317113
+      03_River_r28c29: -4043079152448482881
+      03_River_r28c30: -8847821622484772032
+      03_River_r28c31: -6393362811426352890
+      03_River_r28c32: 3348260316073122300
+      03_River_r29c26: -3978532205905686296
+      03_River_r29c27: -4192832645656651291
+      03_River_r29c28: 2255293569625314417
+      03_River_r29c29: -3623792385644144221
+      03_River_r29c30: -1046656346612150213
+      03_River_r29c31: -1642287603370926287
+      03_River_r29c32: -8827437141136224182
+      03_River_r30c26: 3066662083863401502
+      03_River_r30c27: -196086739887106470
+      03_River_r30c28: 3511871164273283
+      03_River_r30c29: 8812687663448612429
+      03_River_r30c30: 1952179446159269809
+      03_River_r30c31: -2847633577365972654
+      03_River_r31c25: 1036293345514708278
+      03_River_r31c26: 4528521667099122406
+      03_River_r31c27: -2163538327237930022
+      03_River_r31c28: -100229440811738398
+      03_River_r31c29: 1563328871677908139
+      03_River_r31c30: 7251270236629720397
+      03_River_r31c31: -6406971134032979721
+      03_River_r32c25: -2855123755555268413
+      03_River_r32c26: -3137814973403408772
+      03_River_r32c27: -1714589619660040193
+      03_River_r32c28: -889344539652565795
+      03_River_r32c29: 5156278740996806681
+      03_River_r32c30: 9080387135305834372
+      03_River_r32c31: 3786735945957659743
+      03_River_r33c25: -4729832035114461344
+      03_River_r33c26: -9080738999640040600
+      03_River_r33c27: 5146167191428553617
+      03_River_r33c28: -4324428788903289505
+      03_River_r33c29: 1742104622773917056
+      03_River_r33c30: -1476948409094680275
+      03_River_r33c31: 5918720767998056244
+      03_River_r34c25: 4266040158266153563
+      03_River_r34c26: 4928163843831913000
+      03_River_r34c27: -7124639973522451909
+      03_River_r34c28: 6439088371095132703
+      03_River_r34c29: 4921426619555995520
+      03_River_r34c30: 8364714043439600428
+      03_River_r34c31: 7609145672700482638
+      03_River_r35c26: -7662068724251731702
+      03_River_r35c27: 6930699033799187203
+      03_River_r35c28: -6454695908729266992
+      03_River_r35c29: -5408372739611798354
+      03_River_r35c30: 1980409438538719128
+      03_River_r35c31: 7560996277612795693
+      03_River_r36c26: 7288945477469822785
+      03_River_r36c27: -3404724813217900704
+      03_River_r36c28: 5288678945283267499
+      03_River_r36c29: 7548932327272764684
+      03_River_r36c30: 7383982817220713309
+      03_River_r36c31: -7108386151122772184
+      03_River_r36c32: 1022103653310486347
+      03_River_r37c27: 4963363253764644381
+      03_River_r37c28: 3725531102948184405
+      03_River_r37c29: 6841879395412431166
+      03_River_r37c30: 6020177870257282298
+      03_River_r37c31: 7685533863317297182
+      03_River_r37c32: 4233326179345716222
+      03_River_r38c27: -9064866334387251396
+      03_River_r38c28: -8039530452676158821
+      03_River_r38c29: 6795280185274423527
+      03_River_r38c30: 7426936820330877933
+      03_River_r38c31: 1050400568427896703
+      03_River_r38c32: -3871146325566727670
+      03_River_r38c33: 6905581442101957208
+      03_River_r39c27: 865229028835613908
+      03_River_r39c28: -7603528865627088345
+      03_River_r39c29: -9169314891035682853
+      03_River_r39c30: 5894852985354606949
+      03_River_r39c31: -6930695763617687285
+      03_River_r39c32: 5225476365065214405
+      03_River_r39c33: 6335768104532794597
+      03_River_r39c34: -111133817847131888
+      03_River_r40c28: -1586962322781220217
+      03_River_r40c29: 1881668994056802678
+      03_River_r40c30: 6841908490805075343
+      03_River_r40c31: -594329205844782389
+      03_River_r40c32: 7803885506063390740
+      03_River_r40c33: -5242571503428674838
+      03_River_r40c34: 53147603819648525
+      03_River_r41c29: 276924814239226899
+      03_River_r41c30: 932678326675724896
+      03_River_r41c31: -8748318765160312208
+      03_River_r41c32: 2741004988610534268
+      03_River_r41c33: 9183488176805469478
+      03_River_r41c34: 3629711714420809454
+      03_River_r41c35: 1240706552590587454
+      03_River_r42c29: 2977796668992999734
+      03_River_r42c30: 3045195110310436371
+      03_River_r42c31: 761199536455572769
+      03_River_r42c32: -7598003230792592010
+      03_River_r42c33: -6960724570378380469
+      03_River_r42c34: 4496302439871698075
+      03_River_r42c35: -8509503734938642356
+      03_River_r42c36: -362821426258880924
+      03_River_r43c29: 5554762732514401397
+      03_River_r43c30: -5535011110229876950
+      03_River_r43c31: 2323898112931421530
+      03_River_r43c32: 8844511974533780827
+      03_River_r43c33: -599846648700248309
+      03_River_r43c34: 6962877342280734002
+      03_River_r43c35: -327502184336630185
+      03_River_r43c36: 3213356119931576088
+      03_River_r44c29: -2262584132343539626
+      03_River_r44c30: 8742067577991681776
+      03_River_r44c31: 3786473927005459863
+      03_River_r44c32: 9157150221251336352
+      03_River_r44c33: 4149056825813981816
+      03_River_r44c34: -7389257536022357017
+      03_River_r44c35: 9020378678871807342
+      03_River_r44c36: -7126502001132021198
+  mipmapLimitGroupName:
+  userData:
+  assetBundleName:
+  assetBundleVariant:

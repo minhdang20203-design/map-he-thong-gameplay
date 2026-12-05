@@ -1,0 +1,4281 @@
+fileFormatVersion: 2
+guid: 01a7aac4d95a5256bc835ec0e5bc5cab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8597612500128016429
+    second: 04_Bank_r01c29
+  - first:
+      213: 1834382944528913346
+    second: 04_Bank_r01c33
+  - first:
+      213: -4198011624038508866
+    second: 04_Bank_r01c34
+  - first:
+      213: -1071926991264984458
+    second: 04_Bank_r02c28
+  - first:
+      213: 8350265272382544609
+    second: 04_Bank_r02c29
+  - first:
+      213: -5533803391807565352
+    second: 04_Bank_r02c33
+  - first:
+      213: 4620667010997507046
+    second: 04_Bank_r02c34
+  - first:
+      213: -491167986042642854
+    second: 04_Bank_r03c28
+  - first:
+      213: 3656743130662198691
+    second: 04_Bank_r03c29
+  - first:
+      213: 7244159174062200966
+    second: 04_Bank_r03c33
+  - first:
+      213: 7957472213175391930
+    second: 04_Bank_r03c34
+  - first:
+      213: 5095482957597528904
+    second: 04_Bank_r04c28
+  - first:
+      213: -3615977966353230578
+    second: 04_Bank_r04c29
+  - first:
+      213: 5281362087429951737
+    second: 04_Bank_r04c33
+  - first:
+      213: 1216718072595961646
+    second: 04_Bank_r04c34
+  - first:
+      213: -3492752727254543115
+    second: 04_Bank_r05c29
+  - first:
+      213: -3017133802517471795
+    second: 04_Bank_r05c34
+  - first:
+      213: -8616537426717484532
+    second: 04_Bank_r06c29
+  - first:
+      213: -3939011387382212404
+    second: 04_Bank_r06c30
+  - first:
+      213: 7694862712578006457
+    second: 04_Bank_r06c34
+  - first:
+      213: -2391499898278879930
+    second: 04_Bank_r06c35
+  - first:
+      213: 4516605184658593150
+    second: 04_Bank_r07c30
+  - first:
+      213: 2618905567392780475
+    second: 04_Bank_r07c31
+  - first:
+      213: 3441232362123058401
+    second: 04_Bank_r07c35
+  - first:
+      213: -8372253972131389932
+    second: 04_Bank_r08c30
+  - first:
+      213: 665508553580237666
+    second: 04_Bank_r08c31
+  - first:
+      213: -7503679857589135239
+    second: 04_Bank_r08c32
+  - first:
+      213: 3079828651250243033
+    second: 04_Bank_r08c35
+  - first:
+      213: -440704964437061366
+    second: 04_Bank_r08c36
+  - first:
+      213: -3589966439216293503
+    second: 04_Bank_r09c31
+  - first:
+      213: -8830848060867128818
+    second: 04_Bank_r09c32
+  - first:
+      213: -3955326538768163342
+    second: 04_Bank_r09c33
+  - first:
+      213: 3124006101040780413
+    second: 04_Bank_r09c36
+  - first:
+      213: -5061151073220143090
+    second: 04_Bank_r09c37
+  - first:
+      213: -688956389076150120
+    second: 04_Bank_r10c32
+  - first:
+      213: 3440562734056365996
+    second: 04_Bank_r10c33
+  - first:
+      213: -3541375262519828749
+    second: 04_Bank_r10c34
+  - first:
+      213: 7319169813217235508
+    second: 04_Bank_r10c36
+  - first:
+      213: -992205098708544063
+    second: 04_Bank_r10c37
+  - first:
+      213: 4572482188490137015
+    second: 04_Bank_r10c38
+  - first:
+      213: 8679454731136294462
+    second: 04_Bank_r11c33
+  - first:
+      213: -6750185311803846606
+    second: 04_Bank_r11c34
+  - first:
+      213: 4163146110946007252
+    second: 04_Bank_r11c35
+  - first:
+      213: -1643033020953700429
+    second: 04_Bank_r11c38
+  - first:
+      213: 749242138195352599
+    second: 04_Bank_r11c39
+  - first:
+      213: 7202817960433308853
+    second: 04_Bank_r12c34
+  - first:
+      213: -6819775342359257221
+    second: 04_Bank_r12c35
+  - first:
+      213: -3925126130682668082
+    second: 04_Bank_r12c39
+  - first:
+      213: 4378367425205000324
+    second: 04_Bank_r12c40
+  - first:
+      213: 6989714107934333498
+    second: 04_Bank_r14c36
+  - first:
+      213: 5171873525670107318
+    second: 04_Bank_r14c41
+  - first:
+      213: -1487426547670560494
+    second: 04_Bank_r14c42
+  - first:
+      213: 1445367391539517073
+    second: 04_Bank_r15c35
+  - first:
+      213: -7859971175260857498
+    second: 04_Bank_r15c36
+  - first:
+      213: 690923368066800898
+    second: 04_Bank_r15c42
+  - first:
+      213: -8223161059864653725
+    second: 04_Bank_r15c43
+  - first:
+      213: 1341392633081583945
+    second: 04_Bank_r16c36
+  - first:
+      213: -5563892670281523454
+    second: 04_Bank_r16c42
+  - first:
+      213: 2744215569856943037
+    second: 04_Bank_r16c43
+  - first:
+      213: 8939966525622015757
+    second: 04_Bank_r17c35
+  - first:
+      213: 4603062658145081802
+    second: 04_Bank_r17c36
+  - first:
+      213: -6806177794748164549
+    second: 04_Bank_r17c43
+  - first:
+      213: -9127387374604364764
+    second: 04_Bank_r17c44
+  - first:
+      213: -6502364593980024447
+    second: 04_Bank_r18c35
+  - first:
+      213: -8770531529173544513
+    second: 04_Bank_r18c36
+  - first:
+      213: 2843724743974411240
+    second: 04_Bank_r18c43
+  - first:
+      213: -3595149061805484982
+    second: 04_Bank_r18c44
+  - first:
+      213: 4905666871130872869
+    second: 04_Bank_r19c35
+  - first:
+      213: -8769311978008914433
+    second: 04_Bank_r19c43
+  - first:
+      213: -3242058682433972616
+    second: 04_Bank_r20c34
+  - first:
+      213: 1961333360137690837
+    second: 04_Bank_r20c35
+  - first:
+      213: 2517264526453659470
+    second: 04_Bank_r20c42
+  - first:
+      213: 850720844173432957
+    second: 04_Bank_r20c43
+  - first:
+      213: 4576785795963442480
+    second: 04_Bank_r21c33
+  - first:
+      213: -5405609957185659808
+    second: 04_Bank_r21c34
+  - first:
+      213: -2917401342749681339
+    second: 04_Bank_r21c41
+  - first:
+      213: 1309426434053069226
+    second: 04_Bank_r21c42
+  - first:
+      213: 3039479529057181568
+    second: 04_Bank_r22c32
+  - first:
+      213: 7272994110825518467
+    second: 04_Bank_r22c33
+  - first:
+      213: -7916396464625329847
+    second: 04_Bank_r22c38
+  - first:
+      213: 8478017536553341675
+    second: 04_Bank_r22c39
+  - first:
+      213: -3518809498201073012
+    second: 04_Bank_r22c40
+  - first:
+      213: -5004268631386728042
+    second: 04_Bank_r22c41
+  - first:
+      213: -740581214536314107
+    second: 04_Bank_r23c31
+  - first:
+      213: -8773712576902638098
+    second: 04_Bank_r23c32
+  - first:
+      213: 5275642478974425281
+    second: 04_Bank_r23c37
+  - first:
+      213: -6673518308434879441
+    second: 04_Bank_r23c38
+  - first:
+      213: -8883848754786250469
+    second: 04_Bank_r23c39
+  - first:
+      213: 8602030716655000427
+    second: 04_Bank_r24c30
+  - first:
+      213: 142388070919527367
+    second: 04_Bank_r24c31
+  - first:
+      213: 8023419620475360756
+    second: 04_Bank_r24c35
+  - first:
+      213: -7712360999476241064
+    second: 04_Bank_r24c36
+  - first:
+      213: 2771167882993226796
+    second: 04_Bank_r24c37
+  - first:
+      213: -2179099307967360610
+    second: 04_Bank_r25c29
+  - first:
+      213: -7144221478845196858
+    second: 04_Bank_r25c30
+  - first:
+      213: 2447032759012382575
+    second: 04_Bank_r25c34
+  - first:
+      213: 8091002721954518843
+    second: 04_Bank_r25c35
+  - first:
+      213: -277477243076979993
+    second: 04_Bank_r26c29
+  - first:
+      213: 2518688738182061742
+    second: 04_Bank_r26c33
+  - first:
+      213: -7297236555535657486
+    second: 04_Bank_r26c34
+  - first:
+      213: -7486422685487376224
+    second: 04_Bank_r27c28
+  - first:
+      213: -4774431477072241809
+    second: 04_Bank_r27c29
+  - first:
+      213: 1636324848405534270
+    second: 04_Bank_r27c32
+  - first:
+      213: -594243126253103117
+    second: 04_Bank_r27c33
+  - first:
+      213: -4433647574904973901
+    second: 04_Bank_r28c27
+  - first:
+      213: -2094026110756499230
+    second: 04_Bank_r28c28
+  - first:
+      213: -3934239423983102570
+    second: 04_Bank_r28c32
+  - first:
+      213: -2447812601180825233
+    second: 04_Bank_r29c26
+  - first:
+      213: -4093976375531580329
+    second: 04_Bank_r29c27
+  - first:
+      213: 9041422444813179645
+    second: 04_Bank_r29c28
+  - first:
+      213: -3758013427724952783
+    second: 04_Bank_r29c31
+  - first:
+      213: -4230268064880568880
+    second: 04_Bank_r29c32
+  - first:
+      213: -6445736894241547292
+    second: 04_Bank_r30c26
+  - first:
+      213: -950995946495911472
+    second: 04_Bank_r30c31
+  - first:
+      213: 7514669888295424662
+    second: 04_Bank_r30c32
+  - first:
+      213: -6977770990238016505
+    second: 04_Bank_r31c25
+  - first:
+      213: -6153408644079985458
+    second: 04_Bank_r31c26
+  - first:
+      213: -7319613654245548141
+    second: 04_Bank_r31c31
+  - first:
+      213: 8652334899100014665
+    second: 04_Bank_r31c32
+  - first:
+      213: -4731539053306292544
+    second: 04_Bank_r32c24
+  - first:
+      213: -7380017267788589130
+    second: 04_Bank_r32c25
+  - first:
+      213: 5285313711042679060
+    second: 04_Bank_r32c31
+  - first:
+      213: -8642416765340065898
+    second: 04_Bank_r32c32
+  - first:
+      213: 4032788698385110196
+    second: 04_Bank_r33c25
+  - first:
+      213: -6539346989934355062
+    second: 04_Bank_r33c31
+  - first:
+      213: 6950497337641360948
+    second: 04_Bank_r33c32
+  - first:
+      213: -9214359785308794497
+    second: 04_Bank_r34c25
+  - first:
+      213: 7457032760658712433
+    second: 04_Bank_r34c26
+  - first:
+      213: 3301572460371792970
+    second: 04_Bank_r34c31
+  - first:
+      213: 4395794098471917956
+    second: 04_Bank_r34c32
+  - first:
+      213: -1119380799853995535
+    second: 04_Bank_r35c25
+  - first:
+      213: 1069617180877020090
+    second: 04_Bank_r35c26
+  - first:
+      213: 5983387383255094933
+    second: 04_Bank_r35c31
+  - first:
+      213: 6662328054045495633
+    second: 04_Bank_r35c32
+  - first:
+      213: 8586271480288205594
+    second: 04_Bank_r36c26
+  - first:
+      213: 8405436110276746301
+    second: 04_Bank_r36c27
+  - first:
+      213: 3528589851685966459
+    second: 04_Bank_r36c31
+  - first:
+      213: -4356344489409752483
+    second: 04_Bank_r36c32
+  - first:
+      213: 5103906337056248491
+    second: 04_Bank_r37c26
+  - first:
+      213: -6978903215981963332
+    second: 04_Bank_r37c27
+  - first:
+      213: -5176827366926362868
+    second: 04_Bank_r37c31
+  - first:
+      213: 977772002841878161
+    second: 04_Bank_r37c32
+  - first:
+      213: 6938995340378987704
+    second: 04_Bank_r38c27
+  - first:
+      213: -432183848841359110
+    second: 04_Bank_r38c28
+  - first:
+      213: 1293766386304176341
+    second: 04_Bank_r38c32
+  - first:
+      213: -4855633481688262771
+    second: 04_Bank_r38c33
+  - first:
+      213: -2540886219080901453
+    second: 04_Bank_r39c27
+  - first:
+      213: 7645403660106227521
+    second: 04_Bank_r39c28
+  - first:
+      213: 8607603864438661023
+    second: 04_Bank_r39c32
+  - first:
+      213: 2028175282895150577
+    second: 04_Bank_r39c33
+  - first:
+      213: 6942376133088401668
+    second: 04_Bank_r39c34
+  - first:
+      213: -5635193874696546222
+    second: 04_Bank_r40c28
+  - first:
+      213: -111169071932222392
+    second: 04_Bank_r40c29
+  - first:
+      213: -1635165763498057977
+    second: 04_Bank_r40c33
+  - first:
+      213: 3074834973668954210
+    second: 04_Bank_r40c34
+  - first:
+      213: -3666445850765993065
+    second: 04_Bank_r41c28
+  - first:
+      213: 7023136424199085361
+    second: 04_Bank_r41c29
+  - first:
+      213: -687750431496252382
+    second: 04_Bank_r41c34
+  - first:
+      213: 2744160554668020270
+    second: 04_Bank_r41c35
+  - first:
+      213: -8383659541199433024
+    second: 04_Bank_r42c29
+  - first:
+      213: 2902218295647884346
+    second: 04_Bank_r42c35
+  - first:
+      213: -1208467010303009072
+    second: 04_Bank_r42c36
+  - first:
+      213: -405676543042429180
+    second: 04_Bank_r43c29
+  - first:
+      213: -2970134585273459038
+    second: 04_Bank_r43c35
+  - first:
+      213: -3399329366984466691
+    second: 04_Bank_r43c36
+  - first:
+      213: -5275078966380699956
+    second: 04_Bank_r44c28
+  - first:
+      213: 1816639632572242080
+    second: 04_Bank_r44c29
+  - first:
+      213: -2946301380396491990
+    second: 04_Bank_r44c35
+  - first:
+      213: -5625044744450056818
+    second: 04_Bank_r44c36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  streamingMipmaps: 0
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 04_Bank_r01c29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88af24fbb56957d3b89fadf8de5e4ea1
+      internalID: -8597612500128016429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r01c33
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19750991aeae53c299d8b3bae6e0a08d
+      internalID: 1834382944528913346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r01c34
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5bdaaab823956beb558a2f225f3e059
+      internalID: -4198011624038508866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r02c28
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f11fc014ac7f5276b3e422924ffcb03b
+      internalID: -1071926991264984458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r02c29
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73e21a060ca45ae183a77040d3937761
+      internalID: 8350265272382544609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r02c33
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b333fb226e7551d892abaf37d3c6c616
+      internalID: -5533803391807565352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r02c34
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 401fe82a47df53e6abfe3b93e408a509
+      internalID: 4620667010997507046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r03c28
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f92f0551aae25e5a90fcb6d43b48dfa6
+      internalID: -491167986042642854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r03c29
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32bf5c80c9f85da39f18a2c4f46ac0b5
+      internalID: 3656743130662198691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r03c33
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64886c633a5d588692fab2ab361ae1de
+      internalID: 7244159174062200966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r03c34
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e6e9ed1405c56ba9465f853f36d35f6
+      internalID: 7957472213175391930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r04c28
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46b6cac0bea85348b7dce24f339b8db1
+      internalID: 5095482957597528904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r04c29
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdd17732a7e0550ebbf3a3618c361165
+      internalID: -3615977966353230578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r04c33
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 494b2ad62f7a50f9afd8ca36733faf8c
+      internalID: 5281362087429951737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r04c34
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10e2a6a3fce1572e9e415941abe47dec
+      internalID: 1216718072595961646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r05c29
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf873fe663b754f5ab0c06c53ba314ab
+      internalID: -3492752727254543115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r05c34
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d620fccac51f5dcda64fd320e9d76cfa
+      internalID: -3017133802517471795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r06c29
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 886be8dcdea55a0c906406c1c1785577
+      internalID: -8616537426717484532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r06c30
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c955d20350dd58cc825643018d3f9e79
+      internalID: -3939011387382212404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r06c34
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ac9a4de329c5db9bf1840ef92be6251
+      internalID: 7694862712578006457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r06c35
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: decfaf8362b45d46944d77bdbeef9908
+      internalID: -2391499898278879930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r07c30
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3eae347c4643557e9f9dfdde04526f2d
+      internalID: 4516605184658593150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r07c31
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 245838bcecbd50bb9ba5c01d94ea54d7
+      internalID: 2618905567392780475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r07c35
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fc1b699d5ec5ce1bf243181a97856b0
+      internalID: 3441232362123058401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r08c30
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bcfc75ed5c15e14a5296253862eb2d4
+      internalID: -8372253972131389932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r08c31
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 093c5c80e32253629721910f7ce85637
+      internalID: 665508553580237666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r08c32
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97dd92ecfc255879ae4af149f7911d05
+      internalID: -7503679857589135239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r08c35
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2abdbfd736d755d9b406bc64cba70558
+      internalID: 3079828651250243033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r08c36
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9e24d2b77fa510a8298de77f47cc983
+      internalID: -440704964437061366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r09c31
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce2de08b42f05981b692618ad5f426d2
+      internalID: -3589966439216293503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r09c32
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85728679fa91520e888125f783de3c0a
+      internalID: -8830848060867128818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r09c33
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c91bdb781e0c5df283bd7f48185245b6
+      internalID: -3955326538768163342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r09c36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b5ab2ff48b0547d9ae12ce7b800fbcc
+      internalID: 3124006101040780413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r09c37
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9c32de9fe20580ead6d5dc58c6c3ff3
+      internalID: -5061151073220143090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r10c32
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f67055d07b61589880a054a2d0f20f40
+      internalID: -688956389076150120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r10c33
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fbf5593e6e05facbc1d0fcfb05c483d
+      internalID: 3440562734056365996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r10c34
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ceda81f635265ef3b76d272f75c05946
+      internalID: -3541375262519828749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r10c36
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6592ea2a9f9352348f9e66d8aa706411
+      internalID: 7319169813217235508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r10c37
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f23afab83b2555c1b49ff63bd0b7f493
+      internalID: -992205098708544063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r10c38
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f74b8530ac15db787451af5f2b30c06
+      internalID: 4572482188490137015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r11c33
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78739e179d765e3eabc40ac143875e27
+      internalID: 8679454731136294462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r11c34
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a252863911df50329beab2c9eac3c650
+      internalID: -6750185311803846606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r11c35
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39c67754a2fc58d48319cb69cbe48dd7
+      internalID: 4163146110946007252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r11c38
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e932c62c2fd157b3b2dc0355c0ee2ae9
+      internalID: -1643033020953700429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r11c39
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a65d7c149e35c17b529af0c3347e6e7
+      internalID: 749242138195352599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r12c34
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63f58cc5d96e54b5897c121bdc1297c4
+      internalID: 7202817960433308853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r12c35
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a15b4a7576b55f7b9447a46d9106caed
+      internalID: -6819775342359257221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r12c39
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9872694920e5bceaf7d65c7dc7b2a5c
+      internalID: -3925126130682668082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r12c40
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cc315f9c37c58849304adeb1a2436ec
+      internalID: 4378367425205000324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r14c36
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 610073f2b4f65a3a9c8cd7fc043b20f2
+      internalID: 6989714107934333498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r14c41
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47c62f91e0d058b69eac5ed312b9a061
+      internalID: 5171873525670107318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r14c42
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb5b996f849c5112bbadc496e124613e
+      internalID: -1487426547670560494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r15c35
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 140ef9fc16a55691a473f874b2692932
+      internalID: 1445367391539517073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r15c36
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92ebc5dc29c45b669258212bbe91b3bd
+      internalID: -7859971175260857498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r15c42
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0996a72480a35d0283f732c86104b414
+      internalID: 690923368066800898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r15c43
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8de176958ff15063af1489e083d58185
+      internalID: -8223161059864653725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r16c36
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 129d957e272759498e68a429803a7114
+      internalID: 1341392633081583945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r16c42
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2c915185b785f02945dcdadbaf2dbd3
+      internalID: -5563892670281523454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r16c43
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26156985746b53bdb1970f069c5f3c25
+      internalID: 2744215569856943037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r17c35
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c1124306795570d8b95cc1997bd301b
+      internalID: 8939966525622015757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r17c36
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fe15d19799a59ca950e505e62502979
+      internalID: 4603062658145081802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r17c43
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a18b995b39e2563b8fd10765e781d0aa
+      internalID: -6806177794748164549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r17c44
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8155018ab1525424a286759610407afa
+      internalID: -9127387374604364764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r18c35
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5c2f5da4fbe59818ef4fdb6c0bd70a5
+      internalID: -6502364593980024447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r18c36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8648d00ae03f51bfa9cc341f81eb7201
+      internalID: -8770531529173544513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r18c43
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2776f09683955be8ac13a095d424ae8d
+      internalID: 2843724743974411240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r18c44
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce1b76f9e881544a90431b346b2d72a0
+      internalID: -3595149061805484982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r19c35
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44146e0728285c258abb594ee6cf6721
+      internalID: 4905666871130872869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r19c43
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 864d2537c23355ffb006ca9a615c599e
+      internalID: -8769311978008914433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r20c34
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d301e4ce348d56788c170d27fed0577b
+      internalID: -3242058682433972616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r20c35
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b380e4ca9215ed58b5524162053a3b1
+      internalID: 1961333360137690837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r20c42
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22ef1ebff0f6574e81468be7592572e2
+      internalID: 2517264526453659470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r20c43
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bce5e19b7fa587db7252dd0d2a233c9
+      internalID: 850720844173432957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r21c33
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f84026ebd745530a5db7a63d247e691
+      internalID: 4576785795963442480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r21c34
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4fb6a6253a25c60af321dda530447d1
+      internalID: -5405609957185659808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r21c41
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7834eef92285945a6f19fd5e399e8d8
+      internalID: -2917401342749681339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r21c42
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 122c0467753d59aab4611d026d964f01
+      internalID: 1309426434053069226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r22c32
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a2e66871f865f808be6f78f64ca9ac8
+      internalID: 3039479529057181568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r22c33
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64eedd9c1d435583b37ae434a0471e42
+      internalID: 7272994110825518467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r22c38
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92234f5bb8d9594987a949725d1c9f91
+      internalID: -7916396464625329847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r22c39
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75a7f807f1cb52eb8cd346a20221869d
+      internalID: 8478017536553341675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r22c40
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf2aad67a3745a8cbaabecc0355765a1
+      internalID: -3518809498201073012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r22c41
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba8d4431899059969e519f018f62f763
+      internalID: -5004268631386728042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r23c31
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5b8ed4f243c53059112388bf8843ac9
+      internalID: -740581214536314107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r23c32
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 863d82e57c5755eeadae9f96d8ab1f6f
+      internalID: -8773712576902638098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r23c37
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4936d8e2113b58c1850cca191d1327ab
+      internalID: 5275642478974425281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r23c38
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a362e674cfac5c2fa04aa67cb7ded8fd
+      internalID: -6673518308434879441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r23c39
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84b63aa04cab511baf524789d9b8a3ac
+      internalID: -8883848754786250469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r24c30
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77608d5c7d385b6bbc4d9d40082a6e9c
+      internalID: 8602030716655000427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r24c31
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01f9dd3233695bc7b67e8bcecf7c29d0
+      internalID: 142388070919527367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r24c35
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f58e9a28a5555f49c509dc7fcbfccea
+      internalID: 8023419620475360756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r24c36
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94f8308866a45d58b96dbcba763f9646
+      internalID: -7712360999476241064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r24c37
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26752a81dec8542c8f4273338c8a5c9f
+      internalID: 2771167882993226796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r25c29
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1c248b98a4e519e84f2963148ce2ac5
+      internalID: -2179099307967360610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r25c30
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cdaa06aacb755c6a766faa91b83e0b7
+      internalID: -7144221478845196858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r25c34
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21f59b5452ad576f970f665dbfeecb12
+      internalID: 2447032759012382575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r25c35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7049041b8ed1573bae8fd3b16ac9de5e
+      internalID: 8091002721954518843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r26c29
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc2633eae52452e78fae720e61ed97b2
+      internalID: -277477243076979993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r26c33
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22f42e10131e5eaea6a6b9f209a961f5
+      internalID: 2518688738182061742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r26c34
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9abb0203e14d55f28c6a323fa32cf236
+      internalID: -7297236555535657486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r27c28
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 981ae23b791958a083a1ee91dab3fe65
+      internalID: -7486422685487376224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r27c29
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdbdcfde1caa5b6f841a0bcaf32459db
+      internalID: -4774431477072241809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r27c32
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16b564c7ae5b563e8eca845ed704a7c2
+      internalID: 1636324848405534270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r27c33
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7c0d3066d7757f39e66b1b64bd444c0
+      internalID: -594243126253103117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r28c27
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2788505668455b3b698349f857c8365
+      internalID: -4433647574904973901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r28c28
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2f08658cdf750e2aed283b2df71b779
+      internalID: -2094026110756499230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r28c32
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c966c616a0265596b892eae60f92871d
+      internalID: -3934239423983102570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r29c26
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de079f6885e4596fa78cba1d8cfd117a
+      internalID: -2447812601180825233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r29c27
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c72f462d61995457b7a35252d0a606db
+      internalID: -4093976375531580329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r29c28
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d7995cf5f555afd8dacbf49b2650193
+      internalID: 9041422444813179645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r29c31
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbd8dab2c34e5b31a73490c5859af18c
+      internalID: -3758013427724952783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r29c32
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c54b119ba01d55d088535df2e1702cc9
+      internalID: -4230268064880568880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r30c26
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a68c2472171a5be4b521aca5cc1f6165
+      internalID: -6445736894241547292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r30c31
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2cd6239aa4659d09b84960979edad6d
+      internalID: -950995946495911472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r30c32
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68497872f02c529686d47228bae57b59
+      internalID: 7514669888295424662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r31c25
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f29fa4112d65c07ac08aa6fead297bf
+      internalID: -6977770990238016505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r31c26
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa9ab370bbcb5cce8b7713faa3c6c662
+      internalID: -6153408644079985458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r31c31
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a6b822995985f93813f07992b1bb3bc
+      internalID: -7319613654245548141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r31c32
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 781344bfaa9258498cf087f2f0bec793
+      internalID: 8652334899100014665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r32c24
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be56324cbeca56c0b390bd4a3027e3c9
+      internalID: -4731539053306292544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r32c25
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9994e9655d3657b691301c3f3a81c147
+      internalID: -7380017267788589130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r32c31
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 495934d141335114bf0117f86ce57ab1
+      internalID: 5285313711042679060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r32c32
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 880ff7bdcd065f968cdff0f451ce12ae
+      internalID: -8642416765340065898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r33c25
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37f757f45d7454b4b30b3654b41eea9a
+      internalID: 4032788698385110196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r33c31
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a53f928f41f15d8a8624f666dacaad81
+      internalID: -6539346989934355062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r33c32
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60752080d6695e3488d018384757f134
+      internalID: 6950497337641360948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r34c25
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 802004985406517fb97928db85ec5e10
+      internalID: -9214359785308794497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r34c26
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 677cb3c969835771948c2c194c89f262
+      internalID: 7457032760658712433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r34c31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dd18aa904ac544a8963b4fc90c9cb91
+      internalID: 3301572460371792970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r34c32
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d00ff71512d5984a3e1e230cbc9c7a5
+      internalID: 4395794098471917956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r35c25
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0772917e04f59f1a0c8f06b48522e31
+      internalID: -1119380799853995535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r35c26
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ed80b28afd45bbaaa57e7f141e4b4ea
+      internalID: 1069617180877020090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r35c31
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5309431fac795695aa994922d60b5477
+      internalID: 5983387383255094933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r35c32
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c7558110e805151a6a9fa42bb15ac80
+      internalID: 6662328054045495633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r36c26
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7728906b57a55b1aa7ca3f169bec8305
+      internalID: 8586271480288205594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r36c27
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74a61b9bbf495c3db2eb343ee5721151
+      internalID: 8405436110276746301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r36c31
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30f811c65bca527ba6c435a92ff5dfdb
+      internalID: 3528589851685966459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r36c32
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c38b27c48d80525d9cce541cf25b24f4
+      internalID: -4356344489409752483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r37c26
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46d4b7c59b1a52abb2a1776fbcf4c46f
+      internalID: 5103906337056248491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r37c27
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f25f480399057bc83b1535629691c51
+      internalID: -6978903215981963332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r37c31
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b82836f012d5570cb2b09ee95c48d23d
+      internalID: -5176827366926362868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r37c32
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d91be74c4b65e91ada8b5f90452159f
+      internalID: 977772002841878161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r38c27
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 604c437f69615cb8b2750c2d6ee6f155
+      internalID: 6938995340378987704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r38c28
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa0093144c2650fa91a8f5a21e7299ef
+      internalID: -432183848841359110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r38c32
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11f461ac760050d5bea30fb100b0eb6c
+      internalID: 1293766386304176341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r38c33
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc9d53131c7a578daaee08ef82fdb9ff
+      internalID: -4855633481688262771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r39c27
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcbcf57228ff5cb3b4cc8bf9e14b37a1
+      internalID: -2540886219080901453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r39c28
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a19ee1f2d1a5f41b8e94707296732fa
+      internalID: 7645403660106227521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r39c32
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77745a1c13255f9f983d20474f17f218
+      internalID: 8607603864438661023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r39c33
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c2586ac8f315df198a04c55cc707f64
+      internalID: 2028175282895150577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r39c34
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6058464f8de25904aac02241a2abc93b
+      internalID: 6942376133088401668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r40c28
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1cbc5070a415852a27df002958a8afb
+      internalID: -5635193874696546222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r40c29
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe750c516d785448b28532ac788365fc
+      internalID: -111169071932222392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r40c33
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e94eb966cdd15f07996f9e29ab90e8ae
+      internalID: -1635165763498057977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r40c34
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aac021e0c7c5062b7ce481c8e3a0043
+      internalID: 3074834973668954210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r41c28
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd1e2aeca4e35b97bbb044e80619b2db
+      internalID: -3666445850765993065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r41c29
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6177315e1d7e5d318b876291d205d9f4
+      internalID: 7023136424199085361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r41c34
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6749ea05c8b5422a3feb71c52fb2985
+      internalID: -687750431496252382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r41c35
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2615377c3ba0522ead713f8fc21a6e18
+      internalID: 2744160554668020270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r42c29
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ba74210d8fe52c0bc474ba099bb3a10
+      internalID: -8383659541199433024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r42c35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2846c029ccbb543ab8d8633a727585f8
+      internalID: 2902218295647884346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r42c36
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef3aa9a8281c5ed0bc3afa0c83202a0d
+      internalID: -1208467010303009072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r43c29
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa5ebf555e3f5f04821ae9a45bbf9c8f
+      internalID: -405676543042429180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r43c35
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6c7f654c5ac5ea2bb8869825110e48c
+      internalID: -2970134585273459038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r43c36
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0d327f37e565efda190217a3397fd94
+      internalID: -3399329366984466691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r44c28
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6cb27a0eebe5eccb068605710d8111f
+      internalID: -5275078966380699956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r44c29
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1936001ef05d58a09da889d6e658282a
+      internalID: 1816639632572242080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r44c35
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d71ca28134395b2aa7286a3b37061f38
+      internalID: -2946301380396491990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_Bank_r44c36
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1efd39b91605d8e9635cd3432e6d0fb
+      internalID: -5625044744450056818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: ec5715018f1c55f496f0c6c1b31f9c38
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      04_Bank_r01c29: -8597612500128016429
+      04_Bank_r01c33: 1834382944528913346
+      04_Bank_r01c34: -4198011624038508866
+      04_Bank_r02c28: -1071926991264984458
+      04_Bank_r02c29: 8350265272382544609
+      04_Bank_r02c33: -5533803391807565352
+      04_Bank_r02c34: 4620667010997507046
+      04_Bank_r03c28: -491167986042642854
+      04_Bank_r03c29: 3656743130662198691
+      04_Bank_r03c33: 7244159174062200966
+      04_Bank_r03c34: 7957472213175391930
+      04_Bank_r04c28: 5095482957597528904
+      04_Bank_r04c29: -3615977966353230578
+      04_Bank_r04c33: 5281362087429951737
+      04_Bank_r04c34: 1216718072595961646
+      04_Bank_r05c29: -3492752727254543115
+      04_Bank_r05c34: -3017133802517471795
+      04_Bank_r06c29: -8616537426717484532
+      04_Bank_r06c30: -3939011387382212404
+      04_Bank_r06c34: 7694862712578006457
+      04_Bank_r06c35: -2391499898278879930
+      04_Bank_r07c30: 4516605184658593150
+      04_Bank_r07c31: 2618905567392780475
+      04_Bank_r07c35: 3441232362123058401
+      04_Bank_r08c30: -8372253972131389932
+      04_Bank_r08c31: 665508553580237666
+      04_Bank_r08c32: -7503679857589135239
+      04_Bank_r08c35: 3079828651250243033
+      04_Bank_r08c36: -440704964437061366
+      04_Bank_r09c31: -3589966439216293503
+      04_Bank_r09c32: -8830848060867128818
+      04_Bank_r09c33: -3955326538768163342
+      04_Bank_r09c36: 3124006101040780413
+      04_Bank_r09c37: -5061151073220143090
+      04_Bank_r10c32: -688956389076150120
+      04_Bank_r10c33: 3440562734056365996
+      04_Bank_r10c34: -3541375262519828749
+      04_Bank_r10c36: 7319169813217235508
+      04_Bank_r10c37: -992205098708544063
+      04_Bank_r10c38: 4572482188490137015
+      04_Bank_r11c33: 8679454731136294462
+      04_Bank_r11c34: -6750185311803846606
+      04_Bank_r11c35: 4163146110946007252
+      04_Bank_r11c38: -1643033020953700429
+      04_Bank_r11c39: 749242138195352599
+      04_Bank_r12c34: 7202817960433308853
+      04_Bank_r12c35: -6819775342359257221
+      04_Bank_r12c39: -3925126130682668082
+      04_Bank_r12c40: 4378367425205000324
+      04_Bank_r14c36: 6989714107934333498
+      04_Bank_r14c41: 5171873525670107318
+      04_Bank_r14c42: -1487426547670560494
+      04_Bank_r15c35: 1445367391539517073
+      04_Bank_r15c36: -7859971175260857498
+      04_Bank_r15c42: 690923368066800898
+      04_Bank_r15c43: -8223161059864653725
+      04_Bank_r16c36: 1341392633081583945
+      04_Bank_r16c42: -5563892670281523454
+      04_Bank_r16c43: 2744215569856943037
+      04_Bank_r17c35: 8939966525622015757
+      04_Bank_r17c36: 4603062658145081802
+      04_Bank_r17c43: -6806177794748164549
+      04_Bank_r17c44: -9127387374604364764
+      04_Bank_r18c35: -6502364593980024447
+      04_Bank_r18c36: -8770531529173544513
+      04_Bank_r18c43: 2843724743974411240
+      04_Bank_r18c44: -3595149061805484982
+      04_Bank_r19c35: 4905666871130872869
+      04_Bank_r19c43: -8769311978008914433
+      04_Bank_r20c34: -3242058682433972616
+      04_Bank_r20c35: 1961333360137690837
+      04_Bank_r20c42: 2517264526453659470
+      04_Bank_r20c43: 850720844173432957
+      04_Bank_r21c33: 4576785795963442480
+      04_Bank_r21c34: -5405609957185659808
+      04_Bank_r21c41: -2917401342749681339
+      04_Bank_r21c42: 1309426434053069226
+      04_Bank_r22c32: 3039479529057181568
+      04_Bank_r22c33: 7272994110825518467
+      04_Bank_r22c38: -7916396464625329847
+      04_Bank_r22c39: 8478017536553341675
+      04_Bank_r22c40: -3518809498201073012
+      04_Bank_r22c41: -5004268631386728042
+      04_Bank_r23c31: -740581214536314107
+      04_Bank_r23c32: -8773712576902638098
+      04_Bank_r23c37: 5275642478974425281
+      04_Bank_r23c38: -6673518308434879441
+      04_Bank_r23c39: -8883848754786250469
+      04_Bank_r24c30: 8602030716655000427
+      04_Bank_r24c31: 142388070919527367
+      04_Bank_r24c35: 8023419620475360756
+      04_Bank_r24c36: -7712360999476241064
+      04_Bank_r24c37: 2771167882993226796
+      04_Bank_r25c29: -2179099307967360610
+      04_Bank_r25c30: -7144221478845196858
+      04_Bank_r25c34: 2447032759012382575
+      04_Bank_r25c35: 8091002721954518843
+      04_Bank_r26c29: -277477243076979993
+      04_Bank_r26c33: 2518688738182061742
+      04_Bank_r26c34: -7297236555535657486
+      04_Bank_r27c28: -7486422685487376224
+      04_Bank_r27c29: -4774431477072241809
+      04_Bank_r27c32: 1636324848405534270
+      04_Bank_r27c33: -594243126253103117
+      04_Bank_r28c27: -4433647574904973901
+      04_Bank_r28c28: -2094026110756499230
+      04_Bank_r28c32: -3934239423983102570
+      04_Bank_r29c26: -2447812601180825233
+      04_Bank_r29c27: -4093976375531580329
+      04_Bank_r29c28: 9041422444813179645
+      04_Bank_r29c31: -3758013427724952783
+      04_Bank_r29c32: -4230268064880568880
+      04_Bank_r30c26: -6445736894241547292
+      04_Bank_r30c31: -950995946495911472
+      04_Bank_r30c32: 7514669888295424662
+      04_Bank_r31c25: -6977770990238016505
+      04_Bank_r31c26: -6153408644079985458
+      04_Bank_r31c31: -7319613654245548141
+      04_Bank_r31c32: 8652334899100014665
+      04_Bank_r32c24: -4731539053306292544
+      04_Bank_r32c25: -7380017267788589130
+      04_Bank_r32c31: 5285313711042679060
+      04_Bank_r32c32: -8642416765340065898
+      04_Bank_r33c25: 4032788698385110196
+      04_Bank_r33c31: -6539346989934355062
+      04_Bank_r33c32: 6950497337641360948
+      04_Bank_r34c25: -9214359785308794497
+      04_Bank_r34c26: 7457032760658712433
+      04_Bank_r34c31: 3301572460371792970
+      04_Bank_r34c32: 4395794098471917956
+      04_Bank_r35c25: -1119380799853995535
+      04_Bank_r35c26: 1069617180877020090
+      04_Bank_r35c31: 5983387383255094933
+      04_Bank_r35c32: 6662328054045495633
+      04_Bank_r36c26: 8586271480288205594
+      04_Bank_r36c27: 8405436110276746301
+      04_Bank_r36c31: 3528589851685966459
+      04_Bank_r36c32: -4356344489409752483
+      04_Bank_r37c26: 5103906337056248491
+      04_Bank_r37c27: -6978903215981963332
+      04_Bank_r37c31: -5176827366926362868
+      04_Bank_r37c32: 977772002841878161
+      04_Bank_r38c27: 6938995340378987704
+      04_Bank_r38c28: -432183848841359110
+      04_Bank_r38c32: 1293766386304176341
+      04_Bank_r38c33: -4855633481688262771
+      04_Bank_r39c27: -2540886219080901453
+      04_Bank_r39c28: 7645403660106227521
+      04_Bank_r39c32: 8607603864438661023
+      04_Bank_r39c33: 2028175282895150577
+      04_Bank_r39c34: 6942376133088401668
+      04_Bank_r40c28: -5635193874696546222
+      04_Bank_r40c29: -111169071932222392
+      04_Bank_r40c33: -1635165763498057977
+      04_Bank_r40c34: 3074834973668954210
+      04_Bank_r41c28: -3666445850765993065
+      04_Bank_r41c29: 7023136424199085361
+      04_Bank_r41c34: -687750431496252382
+      04_Bank_r41c35: 2744160554668020270
+      04_Bank_r42c29: -8383659541199433024
+      04_Bank_r42c35: 2902218295647884346
+      04_Bank_r42c36: -1208467010303009072
+      04_Bank_r43c29: -405676543042429180
+      04_Bank_r43c35: -2970134585273459038
+      04_Bank_r43c36: -3399329366984466691
+      04_Bank_r44c28: -5275078966380699956
+      04_Bank_r44c29: 1816639632572242080
+      04_Bank_r44c35: -2946301380396491990
+      04_Bank_r44c36: -5625044744450056818
+  mipmapLimitGroupName:
+  userData:
+  assetBundleName:
+  assetBundleVariant:

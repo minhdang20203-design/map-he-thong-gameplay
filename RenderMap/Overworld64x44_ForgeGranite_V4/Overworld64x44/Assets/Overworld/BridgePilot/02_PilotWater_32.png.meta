@@ -1,0 +1,531 @@
+fileFormatVersion: 2
+guid: f09f30bdd91556249a365e7aa7036833
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -568047572526673638
+    second: 02_PilotWater_26_27
+  - first:
+      213: -973308690230783662
+    second: 02_PilotWater_26_28
+  - first:
+      213: -6277595333075576961
+    second: 02_PilotWater_26_29
+  - first:
+      213: -7928373386262457438
+    second: 02_PilotWater_26_30
+  - first:
+      213: -8523457213937723822
+    second: 02_PilotWater_27_25
+  - first:
+      213: 1413862986874574024
+    second: 02_PilotWater_27_26
+  - first:
+      213: -2046409606784787846
+    second: 02_PilotWater_27_27
+  - first:
+      213: -8348780357646065941
+    second: 02_PilotWater_27_28
+  - first:
+      213: 2848685047975075011
+    second: 02_PilotWater_27_29
+  - first:
+      213: 4832520392829132570
+    second: 02_PilotWater_28_23
+  - first:
+      213: -4888703099367825838
+    second: 02_PilotWater_28_24
+  - first:
+      213: 4743278688874681040
+    second: 02_PilotWater_28_25
+  - first:
+      213: -947792399767480307
+    second: 02_PilotWater_28_26
+  - first:
+      213: 5186358514437217325
+    second: 02_PilotWater_28_27
+  - first:
+      213: 2536187232422809835
+    second: 02_PilotWater_28_28
+  - first:
+      213: 1155958053648028255
+    second: 02_PilotWater_29_25
+  - first:
+      213: -2481615528709301074
+    second: 02_PilotWater_29_26
+  - first:
+      213: -3858837538468962905
+    second: 02_PilotWater_29_27
+  - first:
+      213: 5597545090996196273
+    second: 02_PilotWater_29_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  streamingMipmaps: 0
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 02_PilotWater_26_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f81de3be1006511ab9d6fbd099ccc401
+      internalID: -568047572526673638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_PilotWater_26_28
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f27e1ce72dfe51528947fa96e7511399
+      internalID: -973308690230783662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_PilotWater_26_29
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8e1804e0061577fbc946c7f2de5bb06
+      internalID: -6277595333075576961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_PilotWater_26_30
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91f8c269592a53a2b0718712c8c68d89
+      internalID: -7928373386262457438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_PilotWater_27_25
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89b698d2b900565286aff7cdcfaf7654
+      internalID: -8523457213937723822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_PilotWater_27_26
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 139f0ce545bb54c8bae3d00632cdbb4a
+      internalID: 1413862986874574024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_PilotWater_27_27
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e399b14e12a55a7a995114e40a754e2b
+      internalID: -2046409606784787846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_PilotWater_27_28
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c232c7f9abf5eebad483cf3f46daf37
+      internalID: -8348780357646065941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_PilotWater_27_29
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27888ff549855cc3999f806d66bc8c2a
+      internalID: 2848685047975075011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_PilotWater_28_23
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43108fb188695f1abb6cdf3c25b71d0c
+      internalID: 4832520392829132570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_PilotWater_28_24
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc27d66ebdd45e5288fb6b74973b14a8
+      internalID: -4888703099367825838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_PilotWater_28_25
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41d382d6290e52d09cb2f30b553364a3
+      internalID: 4743278688874681040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_PilotWater_28_26
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2d8c3d5830b580db9f40b3ee2d4ffb9
+      internalID: -947792399767480307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_PilotWater_28_27
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47f9a59722da5c2d8e2808558f5457ec
+      internalID: 5186358514437217325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_PilotWater_28_28
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 233258d9c07150eb8ea58890fbabbf61
+      internalID: 2536187232422809835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_PilotWater_29_25
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 100ac9b9aaf1525fb7cc80e7666dcd46
+      internalID: 1155958053648028255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_PilotWater_29_26
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd8f87d326305cae869fe324c2887942
+      internalID: -2481615528709301074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_PilotWater_29_27
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca72a7b4299d5da79a170d7b3b764784
+      internalID: -3858837538468962905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_PilotWater_29_28
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dae799a6b0f53b1be13dc1bb0e4bea4
+      internalID: 5597545090996196273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 97b56c8e7add595fb804d48c80628237
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      02_PilotWater_26_27: -568047572526673638
+      02_PilotWater_26_28: -973308690230783662
+      02_PilotWater_26_29: -6277595333075576961
+      02_PilotWater_26_30: -7928373386262457438
+      02_PilotWater_27_25: -8523457213937723822
+      02_PilotWater_27_26: 1413862986874574024
+      02_PilotWater_27_27: -2046409606784787846
+      02_PilotWater_27_28: -8348780357646065941
+      02_PilotWater_27_29: 2848685047975075011
+      02_PilotWater_28_23: 4832520392829132570
+      02_PilotWater_28_24: -4888703099367825838
+      02_PilotWater_28_25: 4743278688874681040
+      02_PilotWater_28_26: -947792399767480307
+      02_PilotWater_28_27: 5186358514437217325
+      02_PilotWater_28_28: 2536187232422809835
+      02_PilotWater_29_25: 1155958053648028255
+      02_PilotWater_29_26: -2481615528709301074
+      02_PilotWater_29_27: -3858837538468962905
+      02_PilotWater_29_28: 5597545090996196273
+  mipmapLimitGroupName:
+  userData:
+  assetBundleName:
+  assetBundleVariant:

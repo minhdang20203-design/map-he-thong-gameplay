@@ -1,0 +1,65 @@
+Shader "Foothill/DaylightSprite"
+{
+    Properties
+    {
+        _MapBounds ("Map Origin XY and Size XY", Vector) = (0, 0, 64, 44)
+        _BankClear ("Bank Vegetation Clearance", 2D) = "black" {}
+        [PerRendererData] _MainTex ("Sprite Texture", 2D) = "white" {}
+        [HideInInspector] _Color ("Tint", Color) = (1,1,1,1)
+        _Response ("Sun Response", Range(0,1)) = 1
+    }
+    SubShader
+    {
+        Tags { "Queue"="Transparent" "RenderType"="Transparent" "RenderPipeline"="UniversalPipeline" }
+        Blend SrcAlpha OneMinusSrcAlpha, One OneMinusSrcAlpha
+        ZWrite Off
+        Cull Off
+        Pass
+        {
+            HLSLPROGRAM
+            #pragma vertex Vert
+            #pragma fragment Frag
+            #pragma multi_compile_instancing
+            #include "Packages/com.unity.render-pipelines.universal/Shaders/2D/Include/Core2D.hlsl"
+            struct Attributes
+            {
+                COMMON_2D_INPUTS
+                half4 color : COLOR;
+            };
+            struct Varyings
+            {
+                COMMON_2D_OUTPUTS
+                half4 color : COLOR;
+                float2 world : TEXCOORD2;
+            };
+            #include "Packages/com.unity.render-pipelines.universal/Shaders/2D/Include/2DCommon.hlsl"
+            CBUFFER_START(UnityPerMaterial)
+                float4 _MapBounds;
+                half4 _Color;
+                half _Response;
+            CBUFFER_END
+            #include "Daylight.hlsl"
+
+            Varyings Vert(Attributes input)
+            {
+                SetUpSpriteInstanceProperties();
+                input.positionOS = UnityFlipSprite(input.positionOS, unity_SpriteProps.xy);
+                Varyings output = CommonUnlitVertex(input);
+                output.color = input.color * _Color * unity_SpriteColor;
+                output.world = TransformObjectToWorld(input.positionOS).xy;
+                return output;
+            }
+
+            TEXTURE2D(_BankClear);
+            SAMPLER(sampler_BankClear);
+
+            half4 Frag(Varyings input) : SV_Target
+            {
+                half4 color = CommonUnlitFragment(input, input.color);
+                half clear = SAMPLE_TEXTURE2D(_BankClear, sampler_BankClear, (input.world - _MapBounds.xy) / max(_MapBounds.zw, float2(.001, .001))).r;
+                return half4(ApplyDaylight(color.rgb, input.world, _Response, 0), color.a*(1-clear));
+            }
+            ENDHLSL
+        }
+    }
+}

@@ -1,0 +1,181 @@
+fileFormatVersion: 2
+guid: e55780d2b0725032853b5b6920e610fe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1684723165429583872
+    second: 03_PilotLegacyBank_26_27
+  - first:
+      213: -8055351069254198448
+    second: 03_PilotLegacyBank_26_28
+  - first:
+      213: -1937198828322793795
+    second: 03_PilotLegacyBank_28_25
+  - first:
+      213: 5879373732881125836
+    second: 03_PilotLegacyBank_28_26
+  - first:
+      213: 4185076117121881133
+    second: 03_PilotLegacyBank_29_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  streamingMipmaps: 0
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 03_PilotLegacyBank_26_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 176156cafc4d5000a3eb1cfd5e4bce3c
+      internalID: 1684723165429583872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_PilotLegacyBank_26_28
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9035a4e1b00a5b508b06fb64d4729bb6
+      internalID: -8055351069254198448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_PilotLegacyBank_28_25
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e51dafedea8456bd863421d7910403bc
+      internalID: -1937198828322793795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_PilotLegacyBank_28_26
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5197bb42822451ccbff55d2788a32c7f
+      internalID: 5879373732881125836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_PilotLegacyBank_29_25
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a14608e1705542d832bb3ae59004c50
+      internalID: 4185076117121881133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 1dc8c5114c5f58b08ce14495d7d742ce
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      03_PilotLegacyBank_26_27: 1684723165429583872
+      03_PilotLegacyBank_26_28: -8055351069254198448
+      03_PilotLegacyBank_28_25: -1937198828322793795
+      03_PilotLegacyBank_28_26: 5879373732881125836
+      03_PilotLegacyBank_29_25: 4185076117121881133
+  mipmapLimitGroupName:
+  userData:
+  assetBundleName:
+  assetBundleVariant:
